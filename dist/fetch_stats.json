@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-11-23 10:14:27 UTC",
+  "fetched_at": "2026-11-30 10:59:03 UTC",
   "dry_run": false,
   "policy": {
     "max_per_source": 250,
@@ -10,39 +10,33 @@
   "sources": {
     "urlhaus": {
       "status": "ok",
-      "raw": 135,
-      "platform_skipped": 77076,
+      "raw": 133,
+      "platform_skipped": 12071,
       "platform_skipped_by_apex": {
-        "raw.githubusercontent.com": 31477,
-        "gitlab.com": 18,
+        "raw.githubusercontent.com": 8274,
+        "github.com": 3768,
+        "pages.dev": 2,
+        "gitlab.com": 14,
+        "drive.google.com": 7,
         "dropbox.com": 1,
-        "discordapp.com": 8,
-        "github.com": 45557,
-        "cloudapp.azure.com": 6,
-        "pages.dev": 1,
-        "drive.google.com": 3,
-        "firebasestorage.googleapis.com": 1,
-        "workers.dev": 2,
-        "vercel.app": 1,
-        "google.com": 1
+        "cloudapp.azure.com": 5
       },
-      "new": 55
+      "new": 66
     },
     "threatfox": {
       "status": "ok",
-      "raw": 1439,
-      "platform_skipped": 15,
+      "raw": 1225,
+      "platform_skipped": 8,
       "platform_skipped_by_apex": {
-        "t.me": 2,
+        "t.me": 1,
+        "pages.dev": 2,
+        "discordapp.com": 1,
         "workers.dev": 1,
-        "cloudapp.azure.com": 7,
-        "dropbox.com": 1,
-        "pages.dev": 1,
-        "discord.com": 1,
+        "cloudapp.azure.com": 1,
         "amazonaws.com": 1,
         "azurefd.net": 1
       },
-      "new": 45
+      "new": 34
     },
     "nocoin": {
       "status": "ok",
@@ -120,8 +114,8 @@
   "targets": {
     "malware": {
       "evicted_age": 0,
-      "evicted_not_in_feed": 41,
-      "evicted_fifo": 59,
+      "evicted_not_in_feed": 68,
+      "evicted_fifo": 32,
       "liveness_checked_sources": [
         "urlhaus"
       ],
