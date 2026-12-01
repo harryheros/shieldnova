@@ -2,6 +2,13 @@
 
 > Weekly threat-intelligence refreshes, newest first. Releases: [CHANGELOG.md](../CHANGELOG.md).
 
+## 2026-12-01
+
+- Threat intelligence refreshed (+200 new, -203 retired)
+- Total rules: -8
+- ✓ Release validation: passed
+
+---
 ## 2026-11-15
 
 - Threat intelligence refreshed (+202 new, -202 retired)
