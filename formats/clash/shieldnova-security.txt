@@ -1,7 +1,7 @@
 # ShieldNova - Security Protection
 # Homepage: https://github.com/harryheros/shieldnova
-# Built: 2026-11-30 10:59:10 UTC
-# Total: 1210
+# Built: 2026-12-01 00:39:50 UTC
+# Total: 1205
 payload:
   - DOMAIN-SUFFIX,16shop.co
   - DOMAIN-SUFFIX,logincdn.net
@@ -1090,7 +1090,6 @@ payload:
   - DOMAIN-SUFFIX,cryptoloot.pro
   - DOMAIN-SUFFIX,cryptonoter.com
   - DOMAIN-SUFFIX,datasecu.download
-  - DOMAIN-SUFFIX,dekoder.ws
   - DOMAIN-SUFFIX,devphp.org.ua
   - DOMAIN-SUFFIX,directprimal.com
   - DOMAIN-SUFFIX,dontbeevils.de
@@ -1126,7 +1125,6 @@ payload:
   - DOMAIN-SUFFIX,js.nahnoji.cz
   - DOMAIN-SUFFIX,jscdndel.com
   - DOMAIN-SUFFIX,jscoinminer.com
-  - DOMAIN-SUFFIX,kinokongo.cc
   - DOMAIN-SUFFIX,lags.win
   - DOMAIN-SUFFIX,laserveradedomaina.com
   - DOMAIN-SUFFIX,lightminer.co
@@ -1198,7 +1196,6 @@ payload:
   - DOMAIN-SUFFIX,verifier.live
   - DOMAIN-SUFFIX,vkcdnservice.com
   - DOMAIN-SUFFIX,vuryua.ru
-  - DOMAIN-SUFFIX,wallpoper.com
   - DOMAIN-SUFFIX,webapi.salamantex.com
   - DOMAIN-SUFFIX,webapi.staging.salamantex.com
   - DOMAIN-SUFFIX,webmine.cz
@@ -1211,5 +1208,3 @@ payload:
   - DOMAIN-SUFFIX,wtm.monitoringservice.co
   - DOMAIN-SUFFIX,xmr.cool
   - DOMAIN-SUFFIX,zlx.com.br
-  - DOMAIN-SUFFIX,ddns.net
-  - DOMAIN-SUFFIX,myeffect.net

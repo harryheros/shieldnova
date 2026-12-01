@@ -57,6 +57,7 @@ from pathlib import Path
 
 # Shared primitives (LABEL_RE, IPV4_RE, is_valid_domain).
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import _psl
 from _common import (  # noqa: E402
     __version__,
     is_valid_domain,
@@ -761,13 +762,28 @@ def parse_threatfox(content: str) -> tuple[set, dict]:
     return domains, skipped_by_platform
 
 
+# ||domain^ with nothing after it but options ($third-party, $websocket, ...).
+WHOLE_DOMAIN_RULE_RE = re.compile(r'^\|\|([^\^/*$|]+)\^(?:\$.*)?$')
+
+
+def nocoin_rule_domain(line: str) -> str:
+    """The domain an adblock rule blocks as a whole, or '' for a rule that
+    blocks only some addresses on it. `||ddns.net^*=ws://$third-party`
+    blocks mining proxies' websocket URLs on a dynamic DNS service, not the
+    service; 2.2.3 and before blocked all of ddns.net and myeffect.net
+    (every No-IP user), kinokongo.cc, wallpoper.com and dekoder.ws."""
+    m = WHOLE_DOMAIN_RULE_RE.match(line.strip())
+    return m.group(1).strip('.') if m else ''
+
+
 def parse_nocoin(content: str) -> tuple[set, dict]:
     """
     Parse adblock-nocoin-list (AdBlock syntax: ||domain^).
 
     Cryptojacking domains are almost always purpose-built malicious
     infrastructure, not hosted on legitimate platforms. Platform-hosting
-    check is still applied for correctness.
+    check is still applied for correctness. Rules that block only some
+    URLs on a domain (a path after the ^) are left out.
     """
     domains: set = set()
     skipped_by_platform: dict[str, int] = {}
@@ -775,10 +791,8 @@ def parse_nocoin(content: str) -> tuple[set, dict]:
         line = line.strip()
         if not line or line.startswith('!') or line.startswith('#'):
             continue
-        if line.startswith('||') and line.endswith('^'):
-            domain = line[2:-1]
-        elif line.startswith('||'):
-            domain = line[2:].split('^')[0]
+        if line.startswith('||'):
+            domain = nocoin_rule_domain(line)
         else:
             domain = extract_domain(line)
         if not domain:
@@ -829,10 +843,22 @@ def live_domains(content: str, source: str = '') -> set:
     out = set()
     lines = urlhaus_online_urls(content) if source == 'urlhaus' else content.splitlines()
     for line in lines:
-        d = extract_domain(line)
+        if source == 'nocoin' and line.strip().startswith('||'):
+            d = nocoin_rule_domain(line)  # as parse_nocoin reads it
+            d = d if is_valid_domain(d) else ''
+        else:
+            d = extract_domain(line)
         if d:
             out.add(d)
     return out
+
+
+def drop_public_suffixes(domains: set) -> tuple[set, list]:
+    """Never block a public suffix (Public Suffix List, both sections):
+    blocking `ddns.net` or `github.io` blocks every user under it.
+    -> (domains kept, public suffixes dropped)."""
+    dropped = sorted(d for d in domains if _psl.is_public_suffix(d))
+    return domains - set(dropped), dropped
 
 
 def _parse_date(value: str):
@@ -1044,6 +1070,9 @@ def main():
             stats['sources'][source_name] = {'status': 'fetch_failed', 'new': 0}
             continue
         eligible, platform_skipped = PARSERS[source_name](content)
+        eligible, suffixes = drop_public_suffixes(eligible)
+        if suffixes:
+            log(f'  Skipped {len(suffixes)} public suffix(es): {", ".join(suffixes[:10])}')
         live = live_domains(content, source_name) if source_name in LIVENESS_SOURCES else set()
         sane = len(live) >= MIN_FEED_SIZE.get(source_name, 0) if source_name in LIVENESS_SOURCES else True
         if source_name in LIVENESS_SOURCES and not sane:
@@ -1057,6 +1086,7 @@ def main():
             'raw': len(eligible),
             'platform_skipped': sum(platform_skipped.values()),
             'platform_skipped_by_apex': platform_skipped,
+            'public_suffix_skipped': suffixes,
             'new': 0,
         }
 

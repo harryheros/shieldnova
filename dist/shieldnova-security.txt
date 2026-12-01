@@ -4,9 +4,9 @@
 ! Homepage: https://github.com/harryheros/shieldnova
 ! License: CC BY-NC-SA 4.0
 ! Profile: Conservative / Compatibility-First
-! Built: 2026-11-30 10:59:10 UTC
-! Total: 1210
-! Breakdown: phishing=500, malware=500, cryptojacking=210, deduped_total=1210, allowlist_removed=0
+! Built: 2026-12-01 00:40:04 UTC
+! Total: 1205
+! Breakdown: phishing=500, malware=500, cryptojacking=205, deduped_total=1205, allowlist_removed=0
 
 ! ============================================================================
 ! ShieldNova - Security / Phishing
@@ -15,521 +15,528 @@
 ! ============================================================================
 
 ! --- Phishing-as-a-service platforms ---
-||16shop.co^                                ! 16Shop - phishing kit distribution platform
+! 16Shop - phishing kit distribution platform
+||16shop.co^
 
 ! --- Fake login page infrastructure ---
-||logincdn.net^                             ! Fake login page CDN infrastructure
+! Fake login page CDN infrastructure
+||logincdn.net^
 
 ! are NOT blocked. Many users rely on them for home server remote access.
 ! Many forums and download sites use them for legitimate links.
 
 ! --- Auto-fetched from phishing_database (2026-11-09) ---
-||13d63975-3697-4b32-bd95-0db7996247a1.usrfiles.com^ ! auto: phishing_database
-||23gewffffff.blogspot.tw^                  ! auto: phishing_database
-||289439.304394.repl.co^                    ! auto: phishing_database
-||35fc276d.ngrok.io^                        ! auto: phishing_database
-||3v6i5p04.xyz^                             ! auto: phishing_database
-||4r1un.app.link^                           ! auto: phishing_database
-||511500555.com^                            ! auto: phishing_database
-||582122.selcdn.ru^                         ! auto: phishing_database
-||6ykt.icu^                                 ! auto: phishing_database
-||9984.000webhostapp.com^                   ! auto: phishing_database
-||a.sspl.com.au^                            ! auto: phishing_database
-||aave-onchain-verification.nexera.id^      ! auto: phishing_database
-||adobeflashplayer.ir^                      ! auto: phishing_database
-||aeon-vatauiop.com^                        ! auto: phishing_database
-||afrozamath.buet.ac.bd^                    ! auto: phishing_database
-||allegro-oplata6.e-kei.pl^                 ! auto: phishing_database
-||allegroscn.cc^                            ! auto: phishing_database
-||amaozn.ssyffs.com^                        ! auto: phishing_database
-||amazon.adservercai.cn^                    ! auto: phishing_database
-||app-koch.vub3kphd4o-ewl6ny9dm352.p.temp-site.link^ ! auto: phishing_database
-||apple.ncr9paper.com^                      ! auto: phishing_database
-||artesymanualidadesxliuabcfest.filesusr.com^ ! auto: phishing_database
-||asianmember25.duckdns.org^                ! auto: phishing_database
-||asunweelsuan.cf^                          ! auto: phishing_database
-||att-101235-102268.square.site^            ! auto: phishing_database
-||att-104853.weeblysite.com^                ! auto: phishing_database
-||att-109667-107452.weeblysite.com^         ! auto: phishing_database
-||att-siginprolog.square.site^              ! auto: phishing_database
-||auth.tglegiam.vip^                        ! auto: phishing_database
-||ayyanartpt.com^                           ! auto: phishing_database
-||bafkreigz2m6nu7izakvpoajdcvmt3hpwatynginqtslepagucz4pxvxzom.ipfs.dweb.link^ ! auto: phishing_database
-||battlegroundmobilerewards.in^             ! auto: phishing_database
-||bicorn-arches.000webhostapp.com^          ! auto: phishing_database
-||bundel-cobragratis2022.duckdns.org^       ! auto: phishing_database
-||c0nf1rm4t10n-3m41ls3cur3.000webhostapp.com^ ! auto: phishing_database
-||chatwhatsapp.2waky.com^                   ! auto: phishing_database
-||claimskinml62.zyns.com^                   ! auto: phishing_database
-||coinbase-dashboard-login.typedream.app^   ! auto: phishing_database
-||coming.index09.repl.co^                   ! auto: phishing_database
-||connectullc.com^                          ! auto: phishing_database
-||danaindoneesia.layanaan-resmi.top^        ! auto: phishing_database
-||e9ce30af2876.godaddysites.com^            ! auto: phishing_database
-||eklfjewljflw.ga^                          ! auto: phishing_database
-||erin-viral-video-bugis.t-mee.com^         ! auto: phishing_database
-||evliye.click^                             ! auto: phishing_database
-||ezdrivsfy.top^                            ! auto: phishing_database
-||faqs-infrared-reservoir-sanyo.trycloudflare.com^ ! auto: phishing_database
-||fb-adsmanager.gbe.com.my^                 ! auto: phishing_database
-||fbgcz.blogspot.fi^                        ! auto: phishing_database
-||fbloginr1pjw.sennuk.com^                  ! auto: phishing_database
-||geiminilogonz.gitbook.io^                 ! auto: phishing_database
-||godzillakong-material.com^                ! auto: phishing_database
-||gogglebox-wideo.waw.pl^                   ! auto: phishing_database
-||gpkdl.residencia-blestgana.cl^            ! auto: phishing_database
-||gruppo.isp.176-10-111-31.cprapid.com^     ! auto: phishing_database
-||halifax-authorize-payee.com^              ! auto: phishing_database
-||harbornotes.com^                          ! auto: phishing_database
-||hardcore-payne.5-180-185-145.plesk.page^  ! auto: phishing_database
-||help-metasmase.gitbook.io^                ! auto: phishing_database
-||helvsat.com^                              ! auto: phishing_database
-||hidepost-ukuooqlc.provenzaparrucchieri.it^ ! auto: phishing_database
-||hsbc.cancel-personal-web.com^             ! auto: phishing_database
-||i4toolszzsd.top^                          ! auto: phishing_database
-||join.jamesolldteam.world^                 ! auto: phishing_database
-||joingrupwa2828.duckdns.org^               ! auto: phishing_database
-||judo-saint-junien.fr^                     ! auto: phishing_database
-||kjvitlnfeponrpr2hnl66w.we9ixzz.co^        ! auto: phishing_database
-||leboncoin.page214868.shop^                ! auto: phishing_database
-||llvk.ru^                                  ! auto: phishing_database
-||loginmlcrosoftonline365irco.com.verifyex.com^ ! auto: phishing_database
-||mail.pemblokirancrbvtgz.vwk.my.id^        ! auto: phishing_database
-||markpay.shop^                             ! auto: phishing_database
-||maznijewels.my^                           ! auto: phishing_database
-||mfdgn.blogspot.bg^                        ! auto: phishing_database
-||microsoft365ecommerce.com^                ! auto: phishing_database
-||mohammadjani.ir^                          ! auto: phishing_database
-||myth.bet^                                 ! auto: phishing_database
-||n26-particuluar-n26-personal-own.boxofbusinessblogs.com^ ! auto: phishing_database
-||netflixadult.tk^                          ! auto: phishing_database
-||oirqpmi.lakshtattoostudio.com^            ! auto: phishing_database
-||opsensea-web3.com^                        ! auto: phishing_database
-||oussetylows.v6.army^                      ! auto: phishing_database
-||package2021.blogspot.hk^                  ! auto: phishing_database
-||plasticscoop.net^                         ! auto: phishing_database
-||plc-12081389.hgps.ie^                     ! auto: phishing_database
-||policies.soffttek.com^                    ! auto: phishing_database
-||priswalther.com^                          ! auto: phishing_database
-||pub-344c4154a324430abb5be6e396a9b1d9.r2.dev^ ! auto: phishing_database
-||pub-40788e030eee4e159dbef0b51f237482.r2.dev^ ! auto: phishing_database
-||pub-988ef8d98d4b4dc68ff5ab14084ce51d.r2.dev^ ! auto: phishing_database
-||pub-fbbe318dbc994ca1a49eaf6564351296.r2.dev^ ! auto: phishing_database
-||pubgworldevent.com^                       ! auto: phishing_database
-||rbtekivv.xdk8ax.cn^                       ! auto: phishing_database
-||reseller-233.mco2.hostdime.com^           ! auto: phishing_database
-||rooms-airbnb-longterm.3524526722-safe.top^ ! auto: phishing_database
-||rv0hz0w12.top^                            ! auto: phishing_database
-||saoa3-vyaaa-aaaad-qdsja-cai.raw.ic0.app^  ! auto: phishing_database
-||tkshop4io.top^                            ! auto: phishing_database
+! auto: phishing_database
+||13d63975-3697-4b32-bd95-0db7996247a1.usrfiles.com^
+||23gewffffff.blogspot.tw^
+||289439.304394.repl.co^
+||35fc276d.ngrok.io^
+||3v6i5p04.xyz^
+||4r1un.app.link^
+||511500555.com^
+||582122.selcdn.ru^
+||6ykt.icu^
+||9984.000webhostapp.com^
+||a.sspl.com.au^
+||aave-onchain-verification.nexera.id^
+||adobeflashplayer.ir^
+||aeon-vatauiop.com^
+||afrozamath.buet.ac.bd^
+||allegro-oplata6.e-kei.pl^
+||allegroscn.cc^
+||amaozn.ssyffs.com^
+||amazon.adservercai.cn^
+||app-koch.vub3kphd4o-ewl6ny9dm352.p.temp-site.link^
+||apple.ncr9paper.com^
+||artesymanualidadesxliuabcfest.filesusr.com^
+||asianmember25.duckdns.org^
+||asunweelsuan.cf^
+||att-101235-102268.square.site^
+||att-104853.weeblysite.com^
+||att-109667-107452.weeblysite.com^
+||att-siginprolog.square.site^
+||auth.tglegiam.vip^
+||ayyanartpt.com^
+||bafkreigz2m6nu7izakvpoajdcvmt3hpwatynginqtslepagucz4pxvxzom.ipfs.dweb.link^
+||battlegroundmobilerewards.in^
+||bicorn-arches.000webhostapp.com^
+||bundel-cobragratis2022.duckdns.org^
+||c0nf1rm4t10n-3m41ls3cur3.000webhostapp.com^
+||chatwhatsapp.2waky.com^
+||claimskinml62.zyns.com^
+||coinbase-dashboard-login.typedream.app^
+||coming.index09.repl.co^
+||connectullc.com^
+||danaindoneesia.layanaan-resmi.top^
+||e9ce30af2876.godaddysites.com^
+||eklfjewljflw.ga^
+||erin-viral-video-bugis.t-mee.com^
+||evliye.click^
+||ezdrivsfy.top^
+||faqs-infrared-reservoir-sanyo.trycloudflare.com^
+||fb-adsmanager.gbe.com.my^
+||fbgcz.blogspot.fi^
+||fbloginr1pjw.sennuk.com^
+||geiminilogonz.gitbook.io^
+||godzillakong-material.com^
+||gogglebox-wideo.waw.pl^
+||gpkdl.residencia-blestgana.cl^
+||gruppo.isp.176-10-111-31.cprapid.com^
+||halifax-authorize-payee.com^
+||harbornotes.com^
+||hardcore-payne.5-180-185-145.plesk.page^
+||help-metasmase.gitbook.io^
+||helvsat.com^
+||hidepost-ukuooqlc.provenzaparrucchieri.it^
+||hsbc.cancel-personal-web.com^
+||i4toolszzsd.top^
+||join.jamesolldteam.world^
+||joingrupwa2828.duckdns.org^
+||judo-saint-junien.fr^
+||kjvitlnfeponrpr2hnl66w.we9ixzz.co^
+||leboncoin.page214868.shop^
+||llvk.ru^
+||loginmlcrosoftonline365irco.com.verifyex.com^
+||mail.pemblokirancrbvtgz.vwk.my.id^
+||markpay.shop^
+||maznijewels.my^
+||mfdgn.blogspot.bg^
+||microsoft365ecommerce.com^
+||mohammadjani.ir^
+||myth.bet^
+||n26-particuluar-n26-personal-own.boxofbusinessblogs.com^
+||netflixadult.tk^
+||oirqpmi.lakshtattoostudio.com^
+||opsensea-web3.com^
+||oussetylows.v6.army^
+||package2021.blogspot.hk^
+||plasticscoop.net^
+||plc-12081389.hgps.ie^
+||policies.soffttek.com^
+||priswalther.com^
+||pub-344c4154a324430abb5be6e396a9b1d9.r2.dev^
+||pub-40788e030eee4e159dbef0b51f237482.r2.dev^
+||pub-988ef8d98d4b4dc68ff5ab14084ce51d.r2.dev^
+||pub-fbbe318dbc994ca1a49eaf6564351296.r2.dev^
+||pubgworldevent.com^
+||rbtekivv.xdk8ax.cn^
+||reseller-233.mco2.hostdime.com^
+||rooms-airbnb-longterm.3524526722-safe.top^
+||rv0hz0w12.top^
+||saoa3-vyaaa-aaaad-qdsja-cai.raw.ic0.app^
+||tkshop4io.top^
 
 ! --- Auto-fetched from phishing_database (2026-11-15) ---
-||16022022docu-sign142948doc02830docu000sign.s3.nl-ams.scw.cloud^ ! auto: phishing_database
-||365.505-606-707-808-909.canvbot.cn^       ! auto: phishing_database
-||365oko.com^                               ! auto: phishing_database
-||9jsbj9h.xxoht18.cn^                       ! auto: phishing_database
-||a9684791.bmed12.shop^                     ! auto: phishing_database
-||abn.app-list-97197.casa^                  ! auto: phishing_database
-||acc0.unt-help.com^                        ! auto: phishing_database
-||account-update.amazon.co.jp.anbvouiytcvbm13uyt.tokyo^ ! auto: phishing_database
-||agendadefenders.buzz^                     ! auto: phishing_database
-||anshuldalua.com^                          ! auto: phishing_database
-||aqua-denyse-30.tiiny.site^                ! auto: phishing_database
-||askmyvet.com.au^                          ! auto: phishing_database
-||aslmentors.com^                           ! auto: phishing_database
-||att-02-07-2025.typedream.app^             ! auto: phishing_database
-||att-107078.weeblysite.com^                ! auto: phishing_database
-||att-108217.weeblysite.com^                ! auto: phishing_database
-||att-yahoo-mail-107029.square.site^        ! auto: phishing_database
-||bafybeicwmvnfhbxxziorz64m6yjg3k7x5sexz7rigzckixjbkxgfrmrxri.ipfs.dweb.link^ ! auto: phishing_database
-||bafybeidhs5exphtww5uirikj2hilblnshvijjml64x6dyldu3ddobwldcm.ipfs.dweb.link^ ! auto: phishing_database
-||bafybeiek47vwscpdulfuo5lyzzs4sruvpmaqohanmf2cfxzz7ig3zv5ese.ipfs.dweb.link^ ! auto: phishing_database
-||bet63ss.com^                              ! auto: phishing_database
-||bitlink.gg^                               ! auto: phishing_database
-||blessmore.000webhostapp.com^              ! auto: phishing_database
-||branponders.com^                          ! auto: phishing_database
-||btbroadband-106742.weeblysite.com^        ! auto: phishing_database
-||caixa.homelogin.ga^                       ! auto: phishing_database
-||ccptacna.org.pe^                          ! auto: phishing_database
-||cgginc.duckdns.org^                       ! auto: phishing_database
-||cj94899.tw1.ru^                           ! auto: phishing_database
-||claimskinz-nowg4.cf^                      ! auto: phishing_database
-||coilnbasselogiin.godaddysites.com^        ! auto: phishing_database
-||com-portal.info^                          ! auto: phishing_database
-||dakuql.gulfhirings.com^                   ! auto: phishing_database
-||dev-pmplokijjh.pantheonsite.io^           ! auto: phishing_database
-||dev-po09876.pantheonsite.io^              ! auto: phishing_database
-||domain-skip-aur7.surge.sh^                ! auto: phishing_database
-||dowasenybu.duckdns.org^                   ! auto: phishing_database
-||ecologic.ky^                              ! auto: phishing_database
-||epolead.com^                              ! auto: phishing_database
-||esgmanutencaoehidraulica.com.br^          ! auto: phishing_database
-||facebook-checkpoint-policy-violation-social-network48.ml^ ! auto: phishing_database
-||facebookcolor5.pubguc.world^              ! auto: phishing_database
-||fakty24wmiesice.eu^                       ! auto: phishing_database
-||faktynazywo24.eu^                         ! auto: phishing_database
-||fervent-khayyam.45-88-108-231.plesk.page^ ! auto: phishing_database
-||firstcapitalgym.org^                      ! auto: phishing_database
-||flaexpr.cc^                               ! auto: phishing_database
-||flde-1lity.cyou^                          ! auto: phishing_database
-||frcaracoltv.hs-sites-eul.comcarla-burllngtonchamber.marciojs.com.br^ ! auto: phishing_database
-||gguor.by^                                 ! auto: phishing_database
-||goldenstarkos.gr^                         ! auto: phishing_database
-||greathealthtoday.net^                     ! auto: phishing_database
-||grup-ewetante18.duckdns.org^              ! auto: phishing_database
-||heartsmud.com^                            ! auto: phishing_database
-||hiknet.webnode.com^                       ! auto: phishing_database
-||hotelamrevergreen.com^                    ! auto: phishing_database
-||imtokentprov2.com^                        ! auto: phishing_database
-||investors.spotify.com.sg5.wuush.us.kg^    ! auto: phishing_database
-||jayanathbucket1.s3.eu-de.cloud-object-storage.appdomain.cloud^ ! auto: phishing_database
-||join-group-wa.duckdns.org^                ! auto: phishing_database
-||jp-amazon.s-8.top^                        ! auto: phishing_database
-||jppost-ku.top^                            ! auto: phishing_database
-||jwidchy.wix.com.usrfiles.com^             ! auto: phishing_database
-||kingjohnsontransportation.com^            ! auto: phishing_database
-||log-post.atwebpages.com^                  ! auto: phishing_database
-||loginmlcrosoftonline365.tatacommunications.com.parkettaaruhaz.hu^ ! auto: phishing_database
-||mail.customers-web.business-minagne.com^  ! auto: phishing_database
-||mail.siurgd.c505.net^                     ! auto: phishing_database
-||mailer.ingenova.com.au^                   ! auto: phishing_database
-||marketplace-item-details-67459198.zya.me^ ! auto: phishing_database
-||maticchainconnect.com^                    ! auto: phishing_database
-||memorablevied.tk^                         ! auto: phishing_database
-||metamaskdesk.info^                        ! auto: phishing_database
-||minhquan.pages.net.br^                    ! auto: phishing_database
-||mlcrosoftofflce.hopto.org^                ! auto: phishing_database
-||mobile.free.fr-moncompte.c1700552.ferozo.com^ ! auto: phishing_database
-||mobile.pages-com-help.0rgkdwx0er-yjr3ow2zz41m.p.runcloud.link^ ! auto: phishing_database
-||mobilefb-wpmxlp9m.88live.tv^              ! auto: phishing_database
-||mtiglobal.co.id^                          ! auto: phishing_database
-||my-business-106320-104630.square.site^    ! auto: phishing_database
-||nngrz.blogspot.fi^                        ! auto: phishing_database
-||off-85607385.emergencychemstore.com^      ! auto: phishing_database
-||okeq.xyz^                                 ! auto: phishing_database
-||opuzx.vestusiab.com^                      ! auto: phishing_database
-||paulettemitts.com^                        ! auto: phishing_database
-||paypaldesign.com^                         ! auto: phishing_database
-||posts-c0rh79k3l7.filmisches-berlin.de^    ! auto: phishing_database
-||praticidadesegurancasempre.club^          ! auto: phishing_database
-||publicspeakingcoursesinsingapore.com^     ! auto: phishing_database
-||refined-tiger-gigantic.on-fleek.app^      ! auto: phishing_database
-||reloadsyncpages.xyz^                      ! auto: phishing_database
-||rn.iie-uran.ru^                           ! auto: phishing_database
-||rsi.com.ua^                               ! auto: phishing_database
-||rust-moose-5918.typedream.app^            ! auto: phishing_database
-||rvw-fb-92379871.ezstreet.lt^              ! auto: phishing_database
-||sangahqw1.ultimatefreehost.in^            ! auto: phishing_database
-||tslconsultores.es^                        ! auto: phishing_database
-||whats-zrx.vip^                            ! auto: phishing_database
-||whatsaap.xyz^                             ! auto: phishing_database
-||zihemedia.com^                            ! auto: phishing_database
+! auto: phishing_database
+||16022022docu-sign142948doc02830docu000sign.s3.nl-ams.scw.cloud^
+||365.505-606-707-808-909.canvbot.cn^
+||365oko.com^
+||9jsbj9h.xxoht18.cn^
+||a9684791.bmed12.shop^
+||abn.app-list-97197.casa^
+||acc0.unt-help.com^
+||account-update.amazon.co.jp.anbvouiytcvbm13uyt.tokyo^
+||agendadefenders.buzz^
+||anshuldalua.com^
+||aqua-denyse-30.tiiny.site^
+||askmyvet.com.au^
+||aslmentors.com^
+||att-02-07-2025.typedream.app^
+||att-107078.weeblysite.com^
+||att-108217.weeblysite.com^
+||att-yahoo-mail-107029.square.site^
+||bafybeicwmvnfhbxxziorz64m6yjg3k7x5sexz7rigzckixjbkxgfrmrxri.ipfs.dweb.link^
+||bafybeidhs5exphtww5uirikj2hilblnshvijjml64x6dyldu3ddobwldcm.ipfs.dweb.link^
+||bafybeiek47vwscpdulfuo5lyzzs4sruvpmaqohanmf2cfxzz7ig3zv5ese.ipfs.dweb.link^
+||bet63ss.com^
+||bitlink.gg^
+||blessmore.000webhostapp.com^
+||branponders.com^
+||btbroadband-106742.weeblysite.com^
+||caixa.homelogin.ga^
+||ccptacna.org.pe^
+||cgginc.duckdns.org^
+||cj94899.tw1.ru^
+||claimskinz-nowg4.cf^
+||coilnbasselogiin.godaddysites.com^
+||com-portal.info^
+||dakuql.gulfhirings.com^
+||dev-pmplokijjh.pantheonsite.io^
+||dev-po09876.pantheonsite.io^
+||domain-skip-aur7.surge.sh^
+||dowasenybu.duckdns.org^
+||ecologic.ky^
+||epolead.com^
+||esgmanutencaoehidraulica.com.br^
+||facebook-checkpoint-policy-violation-social-network48.ml^
+||facebookcolor5.pubguc.world^
+||fakty24wmiesice.eu^
+||faktynazywo24.eu^
+||fervent-khayyam.45-88-108-231.plesk.page^
+||firstcapitalgym.org^
+||flaexpr.cc^
+||flde-1lity.cyou^
+||frcaracoltv.hs-sites-eul.comcarla-burllngtonchamber.marciojs.com.br^
+||gguor.by^
+||goldenstarkos.gr^
+||greathealthtoday.net^
+||grup-ewetante18.duckdns.org^
+||heartsmud.com^
+||hiknet.webnode.com^
+||hotelamrevergreen.com^
+||imtokentprov2.com^
+||investors.spotify.com.sg5.wuush.us.kg^
+||jayanathbucket1.s3.eu-de.cloud-object-storage.appdomain.cloud^
+||join-group-wa.duckdns.org^
+||jp-amazon.s-8.top^
+||jppost-ku.top^
+||jwidchy.wix.com.usrfiles.com^
+||kingjohnsontransportation.com^
+||log-post.atwebpages.com^
+||loginmlcrosoftonline365.tatacommunications.com.parkettaaruhaz.hu^
+||mail.customers-web.business-minagne.com^
+||mail.siurgd.c505.net^
+||mailer.ingenova.com.au^
+||marketplace-item-details-67459198.zya.me^
+||maticchainconnect.com^
+||memorablevied.tk^
+||metamaskdesk.info^
+||minhquan.pages.net.br^
+||mlcrosoftofflce.hopto.org^
+||mobile.free.fr-moncompte.c1700552.ferozo.com^
+||mobile.pages-com-help.0rgkdwx0er-yjr3ow2zz41m.p.runcloud.link^
+||mobilefb-wpmxlp9m.88live.tv^
+||mtiglobal.co.id^
+||my-business-106320-104630.square.site^
+||nngrz.blogspot.fi^
+||off-85607385.emergencychemstore.com^
+||okeq.xyz^
+||opuzx.vestusiab.com^
+||paulettemitts.com^
+||paypaldesign.com^
+||posts-c0rh79k3l7.filmisches-berlin.de^
+||praticidadesegurancasempre.club^
+||publicspeakingcoursesinsingapore.com^
+||refined-tiger-gigantic.on-fleek.app^
+||reloadsyncpages.xyz^
+||rn.iie-uran.ru^
+||rsi.com.ua^
+||rust-moose-5918.typedream.app^
+||rvw-fb-92379871.ezstreet.lt^
+||sangahqw1.ultimatefreehost.in^
+||tslconsultores.es^
+||whats-zrx.vip^
+||whatsaap.xyz^
+||zihemedia.com^
 
 ! --- Auto-fetched from phishing_database (2026-11-16) ---
-||09348540.hostfree.pw^                     ! auto: phishing_database
-||1stepdatabase.com^                        ! auto: phishing_database
-||3guq.sap29233fk.cc^                       ! auto: phishing_database
-||4f14be19-bb79-4f90-9a9a-fbbeb5c29cfa.usrfiles.com^ ! auto: phishing_database
-||67c632aa.ilekdfjcxm.shop^                 ! auto: phishing_database
-||752rlrad0z9rm71g.xyz^                     ! auto: phishing_database
-||a1frames.co.uk^                           ! auto: phishing_database
-||a4v.8f0.myftpupload.com^                  ! auto: phishing_database
-||aa.3657hvd.cc^                            ! auto: phishing_database
-||account.protection-policy-ads.com^        ! auto: phishing_database
-||accountsrecovery.online.oxfordeditorials.com^ ! auto: phishing_database
-||adminuser.tgmyz.org^                      ! auto: phishing_database
-||alphaonehire.com.au^                      ! auto: phishing_database
-||amaozn.akkkj.com^                         ! auto: phishing_database
-||ameglobal.store^                          ! auto: phishing_database
-||andrewfallaize.com^                       ! auto: phishing_database
-||aol-109728.weeblysite.com^                ! auto: phishing_database
-||aplusd.top^                               ! auto: phishing_database
-||app.factuel.pe^                           ! auto: phishing_database
-||app19dwe024.top^                          ! auto: phishing_database
-||assimilationsoftware.com^                 ! auto: phishing_database
-||att-101290.weeblysite.com^                ! auto: phishing_database
-||auth154claim.com^                         ! auto: phishing_database
-||bafybeiafrb3vvztsi6bg2qdb3andgl2l2ldyxot4cuklqvdyu7vsp3efvm.ipfs.dweb.link^ ! auto: phishing_database
-||bafybeiffb2gep6rbma7qub5baccz5glsy7bqrzosi2r4d6vllxkjecx54e.ipfs.w3s.link^ ! auto: phishing_database
-||balajiuniform.com^                        ! auto: phishing_database
-||bda.nfp.mybluehost.me^                    ! auto: phishing_database
-||bikes-ot-disabled-souls.trycloudflare.com^ ! auto: phishing_database
-||blockchnilogai.godaddysites.com^          ! auto: phishing_database
-||brt-pacco.20-19-37-230.cprapid.com^       ! auto: phishing_database
-||bscgroup.co^                              ! auto: phishing_database
-||btc-changer.ru^                           ! auto: phishing_database
-||captaloneeautonfirm.hopto.org^            ! auto: phishing_database
-||cc82728.tw1.ru^                           ! auto: phishing_database
-||cicivibes.site^                           ! auto: phishing_database
-||clownfish-app-c23cl.ondigitalocean.app^   ! auto: phishing_database
-||contolladati.agency^                      ! auto: phishing_database
-||cptl.ixq.shadamstoncollege.co.za^         ! auto: phishing_database
-||cts.projectdevelopment.co^                ! auto: phishing_database
-||descontosluiza.com^                       ! auto: phishing_database
-||dgfip-economie.online^                    ! auto: phishing_database
-||disablepayee-account.com^                 ! auto: phishing_database
-||ebay.billingfail.com^                     ! auto: phishing_database
-||ejrawkporwg.001www.com^                   ! auto: phishing_database
-||entregadepaps.com^                        ! auto: phishing_database
-||ethereum-mixer.io^                        ! auto: phishing_database
-||facebookus-mfqxm505xw.shenmonepal.com^    ! auto: phishing_database
-||fazew.com^                                ! auto: phishing_database
-||fbookcom-11970470.kayaclinic.ir^          ! auto: phishing_database
-||ffbdx.blogspot.sn^                        ! auto: phishing_database
-||finansnmgolf.com^                         ! auto: phishing_database
-||fortepierre.com^                          ! auto: phishing_database
-||freefree51.000webhostapp.com^             ! auto: phishing_database
-||gneral-65623.atwebpages.com^              ! auto: phishing_database
-||grout-guru.com.au^                        ! auto: phishing_database
-||grub-berbagi-bokep.duckdns.org^           ! auto: phishing_database
-||grubviralterbaru06v.duckdns.org^          ! auto: phishing_database
-||grup-bokep-l4youu.duckdns.org^            ! auto: phishing_database
-||gysdnvrghtb.ink^                          ! auto: phishing_database
-||helping-reportpage92310.000webhostapp.com^ ! auto: phishing_database
-||home-104751.weeblysite.com^               ! auto: phishing_database
-||imtoken-ds.fyi^                           ! auto: phishing_database
-||informed.deliveryxt.top^                  ! auto: phishing_database
-||ioisnagqskaf.com^                         ! auto: phishing_database
-||jawerxcv3.duckdns.org^                    ! auto: phishing_database
-||jppost-ane.com^                           ! auto: phishing_database
-||kpzmxvutx.wcnv20.cn^                      ! auto: phishing_database
-||laurenlorberbaum.com^                     ! auto: phishing_database
-||lcloud-flndmyiphone.com^                  ! auto: phishing_database
-||load09.ddns.net^                          ! auto: phishing_database
-||lowimz18xcjbuexs.buzz^                    ! auto: phishing_database
-||luxurystockplans.com^                     ! auto: phishing_database
-||ma.mbrnpf4.za.com^                        ! auto: phishing_database
-||metamask-wallett.blogspot.com.cy^         ! auto: phishing_database
-||mtb2-sec.com^                             ! auto: phishing_database
-||mtbconnect.selfip.com^                    ! auto: phishing_database
-||myjcb.stpouyasq.com^                      ! auto: phishing_database
-||nsacc.co.za^                              ! auto: phishing_database
-||ofertas-de-fabrica.site^                  ! auto: phishing_database
-||office.toyyibah.com^                      ! auto: phishing_database
-||olgkkvs.cn^                               ! auto: phishing_database
-||online.personal.revoke-newlogin.live^     ! auto: phishing_database
-||p365444.com^                              ! auto: phishing_database
-||pabnfounbonturse.com^                     ! auto: phishing_database
-||paypalzkawyv0.blogspot.am^                ! auto: phishing_database
-||pipedreamzstpete.com^                     ! auto: phishing_database
-||policies-fb-1nqhksjb.star-shop.uz^        ! auto: phishing_database
-||polskaporwania.com.pl^                    ! auto: phishing_database
-||posteclientbox.xyz^                       ! auto: phishing_database
-||posts-rwt8rywoy.splashof.life^            ! auto: phishing_database
-||pub-40d60878b2bd4833ac9e7af6998eb3bd.r2.dev^ ! auto: phishing_database
-||pub-dff39bb890434a6594f91f1436356ac3.r2.dev^ ! auto: phishing_database
-||reaj-hosting.com.ve^                      ! auto: phishing_database
-||recaldepropiedades.com.ar^                ! auto: phishing_database
-||royalmail.parcelfees.com^                 ! auto: phishing_database
-||saifulx.blogspot.sg^                      ! auto: phishing_database
-||saigonweeklyonline.com^                   ! auto: phishing_database
-||sato30.net^                               ! auto: phishing_database
-||up-hold-login-secure-faq.typedream.app^   ! auto: phishing_database
-||wackytodacfreemyip-10fc023.ingress-erytho.ewp.live^ ! auto: phishing_database
+! auto: phishing_database
+||09348540.hostfree.pw^
+||1stepdatabase.com^
+||3guq.sap29233fk.cc^
+||4f14be19-bb79-4f90-9a9a-fbbeb5c29cfa.usrfiles.com^
+||67c632aa.ilekdfjcxm.shop^
+||752rlrad0z9rm71g.xyz^
+||a1frames.co.uk^
+||a4v.8f0.myftpupload.com^
+||aa.3657hvd.cc^
+||account.protection-policy-ads.com^
+||accountsrecovery.online.oxfordeditorials.com^
+||adminuser.tgmyz.org^
+||alphaonehire.com.au^
+||amaozn.akkkj.com^
+||ameglobal.store^
+||andrewfallaize.com^
+||aol-109728.weeblysite.com^
+||aplusd.top^
+||app.factuel.pe^
+||app19dwe024.top^
+||assimilationsoftware.com^
+||att-101290.weeblysite.com^
+||auth154claim.com^
+||bafybeiafrb3vvztsi6bg2qdb3andgl2l2ldyxot4cuklqvdyu7vsp3efvm.ipfs.dweb.link^
+||bafybeiffb2gep6rbma7qub5baccz5glsy7bqrzosi2r4d6vllxkjecx54e.ipfs.w3s.link^
+||balajiuniform.com^
+||bda.nfp.mybluehost.me^
+||bikes-ot-disabled-souls.trycloudflare.com^
+||blockchnilogai.godaddysites.com^
+||brt-pacco.20-19-37-230.cprapid.com^
+||bscgroup.co^
+||btc-changer.ru^
+||captaloneeautonfirm.hopto.org^
+||cc82728.tw1.ru^
+||cicivibes.site^
+||clownfish-app-c23cl.ondigitalocean.app^
+||contolladati.agency^
+||cptl.ixq.shadamstoncollege.co.za^
+||cts.projectdevelopment.co^
+||descontosluiza.com^
+||dgfip-economie.online^
+||disablepayee-account.com^
+||ebay.billingfail.com^
+||ejrawkporwg.001www.com^
+||entregadepaps.com^
+||ethereum-mixer.io^
+||facebookus-mfqxm505xw.shenmonepal.com^
+||fazew.com^
+||fbookcom-11970470.kayaclinic.ir^
+||ffbdx.blogspot.sn^
+||finansnmgolf.com^
+||fortepierre.com^
+||freefree51.000webhostapp.com^
+||gneral-65623.atwebpages.com^
+||grout-guru.com.au^
+||grub-berbagi-bokep.duckdns.org^
+||grubviralterbaru06v.duckdns.org^
+||grup-bokep-l4youu.duckdns.org^
+||gysdnvrghtb.ink^
+||helping-reportpage92310.000webhostapp.com^
+||home-104751.weeblysite.com^
+||imtoken-ds.fyi^
+||informed.deliveryxt.top^
+||ioisnagqskaf.com^
+||jawerxcv3.duckdns.org^
+||jppost-ane.com^
+||kpzmxvutx.wcnv20.cn^
+||laurenlorberbaum.com^
+||lcloud-flndmyiphone.com^
+||load09.ddns.net^
+||lowimz18xcjbuexs.buzz^
+||luxurystockplans.com^
+||ma.mbrnpf4.za.com^
+||metamask-wallett.blogspot.com.cy^
+||mtb2-sec.com^
+||mtbconnect.selfip.com^
+||myjcb.stpouyasq.com^
+||nsacc.co.za^
+||ofertas-de-fabrica.site^
+||office.toyyibah.com^
+||olgkkvs.cn^
+||online.personal.revoke-newlogin.live^
+||p365444.com^
+||pabnfounbonturse.com^
+||paypalzkawyv0.blogspot.am^
+||pipedreamzstpete.com^
+||policies-fb-1nqhksjb.star-shop.uz^
+||polskaporwania.com.pl^
+||posteclientbox.xyz^
+||posts-rwt8rywoy.splashof.life^
+||pub-40d60878b2bd4833ac9e7af6998eb3bd.r2.dev^
+||pub-dff39bb890434a6594f91f1436356ac3.r2.dev^
+||reaj-hosting.com.ve^
+||recaldepropiedades.com.ar^
+||royalmail.parcelfees.com^
+||saifulx.blogspot.sg^
+||saigonweeklyonline.com^
+||sato30.net^
+||up-hold-login-secure-faq.typedream.app^
+||wackytodacfreemyip-10fc023.ingress-erytho.ewp.live^
 
 ! --- Auto-fetched from phishing_database (2026-11-23) ---
-||09da5ac.rcomhost.com^                     ! auto: phishing_database
-||3adsfchretfayiklf.xyz^                    ! auto: phishing_database
-||43427dbk.page.link^                       ! auto: phishing_database
-||5fgfgg4g4h4hfgg4.blogspot.is^             ! auto: phishing_database
-||65927.cn^                                 ! auto: phishing_database
-||6b984680-b960-46de-abf5-8105f6c23637-00-3a16qtqqh16qp.riker.replit.dev^ ! auto: phishing_database
-||70bd36c9.sd3hj-uw.shop^                   ! auto: phishing_database
-||a0404678.xsph.ru^                         ! auto: phishing_database
-||a0632235.xsph.ru^                         ! auto: phishing_database
-||acikdenizbasvurumonline22k1.209-38-246-220.plesk.page^ ! auto: phishing_database
-||admin.amazon.fy43.gq^                     ! auto: phishing_database
-||agency8282.com^                           ! auto: phishing_database
-||agreenewrules24786.com^                   ! auto: phishing_database
-||anonimmo.000webhostapp.com^               ! auto: phishing_database
-||apkcoleta.online^                         ! auto: phishing_database
-||att-102183.weeblysite.com^                ! auto: phishing_database
-||att-102246.square.site^                   ! auto: phishing_database
-||att-109171.weeblysite.com^                ! auto: phishing_database
-||att-109884-101719.weeblysite.com^         ! auto: phishing_database
-||att.iotscoe.att.com.zss.p.ttf.p3c.xyz^    ! auto: phishing_database
-||authwells.myftp.org^                      ! auto: phishing_database
-||avoo0shfc2xf.qwo231sdx.club^              ! auto: phishing_database
-||badola-sklep.pl^                          ! auto: phishing_database
-||blackberry11079761.brizy.site^            ! auto: phishing_database
-||bnddfc.com^                               ! auto: phishing_database
-||bokep20-viral.duckdns.org^                ! auto: phishing_database
-||brokebitchescashinout.com^                ! auto: phishing_database
-||bt-103972.weeblysite.com^                 ! auto: phishing_database
-||chatamilire.cz^                           ! auto: phishing_database
-||claimeventspin.duckdns.org^               ! auto: phishing_database
-||clayish-hatchets.000webhostapp.com^       ! auto: phishing_database
-||cox.com-6159368de39251d7a-login.id-107sbtd9cbhsbtd5d80a13c0db1f546757jnq9j5754675741482540.kylelierman.com^ ! auto: phishing_database
-||cw50034.tmweb.ru^                         ! auto: phishing_database
-||diazcampaigns.com^                        ! auto: phishing_database
-||divyamehta.co.in^                         ! auto: phishing_database
-||docs-waletconnectt.gitbook.io^            ! auto: phishing_database
-||douwaooryahairoupsp-be5e38.ingress-baronn.ewp.live^ ! auto: phishing_database
-||drole-d-image-facbook.000webhostapp.com^  ! auto: phishing_database
-||dtamq.zahranasri.ir^                      ! auto: phishing_database
-||dubaiyachts24x7.com^                      ! auto: phishing_database
-||eplmasters.com^                           ! auto: phishing_database
-||esophagusmedicine.co.kr^                  ! auto: phishing_database
-||ezdrive.com-yg39.xin^                     ! auto: phishing_database
-||f106t.xyz^                                ! auto: phishing_database
-||fbcous-42402725.alfalschools.com^         ! auto: phishing_database
-||fjkres.ga^                                ! auto: phishing_database
-||g3ewdf222.blogspot.tw^                    ! auto: phishing_database
-||grubindo-vterbaru18.duckdns.org^          ! auto: phishing_database
-||grubx-bokep2022.duckdns.org^              ! auto: phishing_database
-||gruo-wa-okep-dewasa-2022.duckdns.org^     ! auto: phishing_database
-||grup-simontok-viral-2022.duckdns.org^     ! auto: phishing_database
-||grup-whatsap89.duckdns.org^               ! auto: phishing_database
-||gt7pp9hbb.cc.rs6.net^                     ! auto: phishing_database
-||hali-payee-security.com^                  ! auto: phishing_database
-||heji38.cc^                                ! auto: phishing_database
-||help.pass-google.tk^                      ! auto: phishing_database
-||hgsilos.com^                              ! auto: phishing_database
-||hjg.didiantai.cn^                         ! auto: phishing_database
-||iahrw.com^                                ! auto: phishing_database
-||interac1.org^                             ! auto: phishing_database
-||ironsky.angelfire.com^                    ! auto: phishing_database
-||jp-rakuten.c1p.top^                       ! auto: phishing_database
-||jtdxco.com^                               ! auto: phishing_database
-||kleinanzeigen.kleide-market5.com^         ! auto: phishing_database
-||korogationer.com^                         ! auto: phishing_database
-||kumpulanbokep6.duckdns.org^               ! auto: phishing_database
-||lactonic.me^                              ! auto: phishing_database
-||laude.ink^                                ! auto: phishing_database
-||law.puc.edu.kh^                           ! auto: phishing_database
-||mail-101469.weeblysite.com^               ! auto: phishing_database
-||mail.mypayee-login.com^                   ! auto: phishing_database
-||mail.tothenextlevel.com^                  ! auto: phishing_database
-||mainebrides.com^                          ! auto: phishing_database
-||marttowntododia.com^                      ! auto: phishing_database
-||mutiaracahayaplastindo.com^               ! auto: phishing_database
-||my-fbook.000webhostapp.com^               ! auto: phishing_database
-||mygovupdate.life^                         ! auto: phishing_database
-||netfliixnewsletter.com^                   ! auto: phishing_database
-||no5.le.ahkfoundation.org.bd^              ! auto: phishing_database
-||nossomundo-ml.preview-domain.com^         ! auto: phishing_database
-||nwghtq.1myall.com^                        ! auto: phishing_database
-||package2021.blogspot.ch^                  ! auto: phishing_database
-||paypsl.info^                              ! auto: phishing_database
-||peopleleadership.academy^                 ! auto: phishing_database
-||postalse11.temp.swtest.ru^                ! auto: phishing_database
-||ppsecuresafenet.com^                      ! auto: phishing_database
-||progresivosbrokenbeard.es^                ! auto: phishing_database
-||pub-25b8fe4b449649eaa0d8f1da683e6624.r2.dev^ ! auto: phishing_database
-||pub-887b04f9865d441eb72667c445935aca.r2.dev^ ! auto: phishing_database
-||pub-93694d9b147e489ea2393d502af444cc.r2.dev^ ! auto: phishing_database
-||pubgturnamens18.ygto.com^                 ! auto: phishing_database
-||ram-southafrica.brightdeal.nl^            ! auto: phishing_database
-||rbxx2025k.blogspot.com.br^                ! auto: phishing_database
-||renew-suggus.v6.rocks^                    ! auto: phishing_database
-||rocksun.life^                             ! auto: phishing_database
-||rvalzieikar.cloudaccess.host^             ! auto: phishing_database
-||sanuer.crfozd.cn^                         ! auto: phishing_database
-||savannahout.com^                          ! auto: phishing_database
-||sudonova.com^                             ! auto: phishing_database
-||usps.com-trackwwx.top^                    ! auto: phishing_database
+! auto: phishing_database
+||09da5ac.rcomhost.com^
+||3adsfchretfayiklf.xyz^
+||43427dbk.page.link^
+||5fgfgg4g4h4hfgg4.blogspot.is^
+||65927.cn^
+||6b984680-b960-46de-abf5-8105f6c23637-00-3a16qtqqh16qp.riker.replit.dev^
+||70bd36c9.sd3hj-uw.shop^
+||a0404678.xsph.ru^
+||a0632235.xsph.ru^
+||acikdenizbasvurumonline22k1.209-38-246-220.plesk.page^
+||admin.amazon.fy43.gq^
+||agency8282.com^
+||agreenewrules24786.com^
+||anonimmo.000webhostapp.com^
+||apkcoleta.online^
+||att-102183.weeblysite.com^
+||att-102246.square.site^
+||att-109171.weeblysite.com^
+||att-109884-101719.weeblysite.com^
+||att.iotscoe.att.com.zss.p.ttf.p3c.xyz^
+||authwells.myftp.org^
+||avoo0shfc2xf.qwo231sdx.club^
+||badola-sklep.pl^
+||blackberry11079761.brizy.site^
+||bnddfc.com^
+||bokep20-viral.duckdns.org^
+||brokebitchescashinout.com^
+||bt-103972.weeblysite.com^
+||chatamilire.cz^
+||claimeventspin.duckdns.org^
+||clayish-hatchets.000webhostapp.com^
+||cox.com-6159368de39251d7a-login.id-107sbtd9cbhsbtd5d80a13c0db1f546757jnq9j5754675741482540.kylelierman.com^
+||cw50034.tmweb.ru^
+||diazcampaigns.com^
+||divyamehta.co.in^
+||docs-waletconnectt.gitbook.io^
+||douwaooryahairoupsp-be5e38.ingress-baronn.ewp.live^
+||drole-d-image-facbook.000webhostapp.com^
+||dtamq.zahranasri.ir^
+||dubaiyachts24x7.com^
+||eplmasters.com^
+||esophagusmedicine.co.kr^
+||ezdrive.com-yg39.xin^
+||f106t.xyz^
+||fbcous-42402725.alfalschools.com^
+||fjkres.ga^
+||g3ewdf222.blogspot.tw^
+||grubindo-vterbaru18.duckdns.org^
+||grubx-bokep2022.duckdns.org^
+||gruo-wa-okep-dewasa-2022.duckdns.org^
+||grup-simontok-viral-2022.duckdns.org^
+||grup-whatsap89.duckdns.org^
+||gt7pp9hbb.cc.rs6.net^
+||hali-payee-security.com^
+||heji38.cc^
+||help.pass-google.tk^
+||hgsilos.com^
+||hjg.didiantai.cn^
+||iahrw.com^
+||interac1.org^
+||ironsky.angelfire.com^
+||jp-rakuten.c1p.top^
+||jtdxco.com^
+||kleinanzeigen.kleide-market5.com^
+||korogationer.com^
+||kumpulanbokep6.duckdns.org^
+||lactonic.me^
+||laude.ink^
+||law.puc.edu.kh^
+||mail-101469.weeblysite.com^
+||mail.mypayee-login.com^
+||mail.tothenextlevel.com^
+||mainebrides.com^
+||marttowntododia.com^
+||mutiaracahayaplastindo.com^
+||my-fbook.000webhostapp.com^
+||mygovupdate.life^
+||netfliixnewsletter.com^
+||no5.le.ahkfoundation.org.bd^
+||nossomundo-ml.preview-domain.com^
+||nwghtq.1myall.com^
+||package2021.blogspot.ch^
+||paypsl.info^
+||peopleleadership.academy^
+||postalse11.temp.swtest.ru^
+||ppsecuresafenet.com^
+||progresivosbrokenbeard.es^
+||pub-25b8fe4b449649eaa0d8f1da683e6624.r2.dev^
+||pub-887b04f9865d441eb72667c445935aca.r2.dev^
+||pub-93694d9b147e489ea2393d502af444cc.r2.dev^
+||pubgturnamens18.ygto.com^
+||ram-southafrica.brightdeal.nl^
+||rbxx2025k.blogspot.com.br^
+||renew-suggus.v6.rocks^
+||rocksun.life^
+||rvalzieikar.cloudaccess.host^
+||sanuer.crfozd.cn^
+||savannahout.com^
+||sudonova.com^
+||usps.com-trackwwx.top^
 
 ! --- Auto-fetched from phishing_database (2026-11-30) ---
-||1ukpjm.cyou^                              ! auto: phishing_database
-||246401010845776865578536310213226167.hanefra7bikiemta.com^ ! auto: phishing_database
-||633420676003173696369669608049612908.hanefra7bikiemta.com^ ! auto: phishing_database
-||8.bantuan-dana.my.id^                     ! auto: phishing_database
-||9f5cd832-verify-maii-app-ab33-f5cd-9832-fe9c-40f7-05e18e89a155.cleverapps.io^ ! auto: phishing_database
-||9spotify.com^                             ! auto: phishing_database
-||ac-06187367.benaiahgeneration.com^        ! auto: phishing_database
-||allegrolokalnie.pl-ogloszenie-954059692.top^ ! auto: phishing_database
-||amazon.co.jp.katou.live^                  ! auto: phishing_database
-||anasanzcoach.com^                         ! auto: phishing_database
-||arcdmarc.com^                             ! auto: phishing_database
-||arenda13130.000webhostapp.com^            ! auto: phishing_database
-||ashianaispat.in^                          ! auto: phishing_database
-||att-102175-100112.square.site^            ! auto: phishing_database
-||att-uid.org^                              ! auto: phishing_database
-||attcom-104553.square.site^                ! auto: phishing_database
-||au.12xlwin5f.com^                         ! auto: phishing_database
-||auditmaster-to.com^                       ! auto: phishing_database
-||aujmgfpl.wcnv20.cn^                       ! auto: phishing_database
-||authenticationcatrust.xyz^                ! auto: phishing_database
-||auwgvxmfrs.duckdns.org^                   ! auto: phishing_database
-||axisbankioclbenefits.com^                 ! auto: phishing_database
-||axsiiz.cn^                                ! auto: phishing_database
-||azacon.sonyzao-amcse.club^                ! auto: phishing_database
-||azrvsz.000webhostapp.com^                 ! auto: phishing_database
-||bafybeidfwnfww3hhzczb3q6yyrwr7obohqapgsx2arsbmhflaogn4to5bi.ipfs.dweb.link^ ! auto: phishing_database
-||bbnybvn.club^                             ! auto: phishing_database
-||bedadmit.com^                             ! auto: phishing_database
-||beepollinators.com^                       ! auto: phishing_database
-||bncrfikzparvafgxijafqfvznuxnvadpjakbwpgeyumarbm.66ghz.com^ ! auto: phishing_database
-||britniajohnson.com^                       ! auto: phishing_database
-||cloud-object-storage-et-cos-static-web-hosting-j56.s3.us-east.cloud-object-storage.appdomain.cloud^ ! auto: phishing_database
-||cn.man257.com^                            ! auto: phishing_database
-||comm.web-app2fa.com^                      ! auto: phishing_database
-||coragricol.temp.swtest.ru^                ! auto: phishing_database
-||cr345.shop^                               ! auto: phishing_database
-||dbb.vashonlove.com^                       ! auto: phishing_database
-||dcard-ghdfy.com^                          ! auto: phishing_database
-||dcard-xpote.com^                          ! auto: phishing_database
-||dczlzypogzv.xin^                          ! auto: phishing_database
-||dfgretgg.blogspot.com.ee^                 ! auto: phishing_database
-||dms65hm.cn^                               ! auto: phishing_database
-||dr-haghbin.info^                          ! auto: phishing_database
-||ebay.co.uk.12314358311.kim^               ! auto: phishing_database
-||ekeout.co.uk^                             ! auto: phishing_database
-||enthodex.online^                          ! auto: phishing_database
-||event82827.duckdns.org^                   ! auto: phishing_database
-||eventdetail113.nhely.hu^                  ! auto: phishing_database
-||exuitlegend.com^                          ! auto: phishing_database
-||fabriceyan.temp.swtest.ru^                ! auto: phishing_database
-||fb.com-43517431.jaynerenault.co^          ! auto: phishing_database
-||fgred.kosnid.com^                         ! auto: phishing_database
-||foundations-admin-10000005546884952.ml^   ! auto: phishing_database
-||frigobridge.com^                          ! auto: phishing_database
-||fuerstenberg-porzellan-9398680771.rumahtahfidzmhrq.com^ ! auto: phishing_database
-||fy1delityx.cc^                            ! auto: phishing_database
-||gelo.krafton-news.com^                    ! auto: phishing_database
-||grup-watxns.terbaru-2023.com^             ! auto: phishing_database
-||grup-wazys3.terbaru-2023.com^             ! auto: phishing_database
-||grupp-viralsidisnijoin8k.duckdns.org^     ! auto: phishing_database
-||hntngln1.com^                             ! auto: phishing_database
-||htrehjtredhtrh.blogspot.sn^               ! auto: phishing_database
-||janalight.net^                            ! auto: phishing_database
-||janvewua.duckdns.org^                     ! auto: phishing_database
-||join-grupnya-disini.duckdns.org^          ! auto: phishing_database
-||kashmir-packages.com^                     ! auto: phishing_database
-||keit1on.net^                              ! auto: phishing_database
-||kerjaonlineofficial.id^                   ! auto: phishing_database
-||konkukiuta.anakembok.de^                  ! auto: phishing_database
-||lnstagram-com-add-vote-page-blogs.blogspot.sn^ ! auto: phishing_database
-||login-microsoft.eoswatches.org^           ! auto: phishing_database
-||masa-gajoin.ddns.net^                     ! auto: phishing_database
-||metamask.io.merge.arthaoceanlight.com^    ! auto: phishing_database
-||mofajiang.cn^                             ! auto: phishing_database
-||mostinsa.com^                             ! auto: phishing_database
-||myjaaba.com^                              ! auto: phishing_database
-||nano.bip39recovery.com^                   ! auto: phishing_database
-||network-solution-2025-ehuc9qvr.4everland.app^ ! auto: phishing_database
-||newtest.goafli.com^                       ! auto: phishing_database
-||nitidd.com^                               ! auto: phishing_database
-||oshquality.com^                           ! auto: phishing_database
-||outlorklve.com^                           ! auto: phishing_database
-||owa.onlinepurchases.info^                 ! auto: phishing_database
-||p86p.xyz^                                 ! auto: phishing_database
-||page.utali.eu.org^                        ! auto: phishing_database
-||pancakeswap.hengchen.cc^                  ! auto: phishing_database
-||paypal-accountcheck.serveirc.com^         ! auto: phishing_database
-||procedura.standardd2024.141-98-10-71.cprapid.com^ ! auto: phishing_database
-||pub-f999e6985832468cba41a76c63254f25.r2.dev^ ! auto: phishing_database
-||raptorshield.com^                         ! auto: phishing_database
-||rbcroyalbank.ca-web1.com^                 ! auto: phishing_database
-||rbx255k.blogspot.pt^                      ! auto: phishing_database
-||rouxx90.blogspot.com.mt^                  ! auto: phishing_database
-||saillite.com^                             ! auto: phishing_database
-||santander.co.uk.authentication-report.app^ ! auto: phishing_database
-||sbc-104862.weeblysite.com^                ! auto: phishing_database
-||suiwallet.cc^                             ! auto: phishing_database
-||tr.creativered7.com^                      ! auto: phishing_database
-||trackingfao.life^                         ! auto: phishing_database
-||zihkjk0.cn^                               ! auto: phishing_database
+! auto: phishing_database
+||1ukpjm.cyou^
+||246401010845776865578536310213226167.hanefra7bikiemta.com^
+||633420676003173696369669608049612908.hanefra7bikiemta.com^
+||8.bantuan-dana.my.id^
+||9f5cd832-verify-maii-app-ab33-f5cd-9832-fe9c-40f7-05e18e89a155.cleverapps.io^
+||9spotify.com^
+||ac-06187367.benaiahgeneration.com^
+||allegrolokalnie.pl-ogloszenie-954059692.top^
+||amazon.co.jp.katou.live^
+||anasanzcoach.com^
+||arcdmarc.com^
+||arenda13130.000webhostapp.com^
+||ashianaispat.in^
+||att-102175-100112.square.site^
+||att-uid.org^
+||attcom-104553.square.site^
+||au.12xlwin5f.com^
+||auditmaster-to.com^
+||aujmgfpl.wcnv20.cn^
+||authenticationcatrust.xyz^
+||auwgvxmfrs.duckdns.org^
+||axisbankioclbenefits.com^
+||axsiiz.cn^
+||azacon.sonyzao-amcse.club^
+||azrvsz.000webhostapp.com^
+||bafybeidfwnfww3hhzczb3q6yyrwr7obohqapgsx2arsbmhflaogn4to5bi.ipfs.dweb.link^
+||bbnybvn.club^
+||bedadmit.com^
+||beepollinators.com^
+||bncrfikzparvafgxijafqfvznuxnvadpjakbwpgeyumarbm.66ghz.com^
+||britniajohnson.com^
+||cloud-object-storage-et-cos-static-web-hosting-j56.s3.us-east.cloud-object-storage.appdomain.cloud^
+||cn.man257.com^
+||comm.web-app2fa.com^
+||coragricol.temp.swtest.ru^
+||cr345.shop^
+||dbb.vashonlove.com^
+||dcard-ghdfy.com^
+||dcard-xpote.com^
+||dczlzypogzv.xin^
+||dfgretgg.blogspot.com.ee^
+||dms65hm.cn^
+||dr-haghbin.info^
+||ebay.co.uk.12314358311.kim^
+||ekeout.co.uk^
+||enthodex.online^
+||event82827.duckdns.org^
+||eventdetail113.nhely.hu^
+||exuitlegend.com^
+||fabriceyan.temp.swtest.ru^
+||fb.com-43517431.jaynerenault.co^
+||fgred.kosnid.com^
+||foundations-admin-10000005546884952.ml^
+||frigobridge.com^
+||fuerstenberg-porzellan-9398680771.rumahtahfidzmhrq.com^
+||fy1delityx.cc^
+||gelo.krafton-news.com^
+||grup-watxns.terbaru-2023.com^
+||grup-wazys3.terbaru-2023.com^
+||grupp-viralsidisnijoin8k.duckdns.org^
+||hntngln1.com^
+||htrehjtredhtrh.blogspot.sn^
+||janalight.net^
+||janvewua.duckdns.org^
+||join-grupnya-disini.duckdns.org^
+||kashmir-packages.com^
+||keit1on.net^
+||kerjaonlineofficial.id^
+||konkukiuta.anakembok.de^
+||lnstagram-com-add-vote-page-blogs.blogspot.sn^
+||login-microsoft.eoswatches.org^
+||masa-gajoin.ddns.net^
+||metamask.io.merge.arthaoceanlight.com^
+||mofajiang.cn^
+||mostinsa.com^
+||myjaaba.com^
+||nano.bip39recovery.com^
+||network-solution-2025-ehuc9qvr.4everland.app^
+||newtest.goafli.com^
+||nitidd.com^
+||oshquality.com^
+||outlorklve.com^
+||owa.onlinepurchases.info^
+||p86p.xyz^
+||page.utali.eu.org^
+||pancakeswap.hengchen.cc^
+||paypal-accountcheck.serveirc.com^
+||procedura.standardd2024.141-98-10-71.cprapid.com^
+||pub-f999e6985832468cba41a76c63254f25.r2.dev^
+||raptorshield.com^
+||rbcroyalbank.ca-web1.com^
+||rbx255k.blogspot.pt^
+||rouxx90.blogspot.com.mt^
+||saillite.com^
+||santander.co.uk.authentication-report.app^
+||sbc-104862.weeblysite.com^
+||suiwallet.cc^
+||tr.creativered7.com^
+||trackingfao.life^
+||zihkjk0.cn^
 ! ============================================================================
 ! ShieldNova - Security / Malware
 ! Malware distribution infrastructure with ZERO legitimate use cases.
@@ -537,534 +544,552 @@
 ! ============================================================================
 
 ! --- Malicious redirect chains ---
-||onclkds.com^                              ! Malware click redirect chain
-||clksite.com^                              ! Malware click redirect chain
-||clkrev.com^                               ! Malware click redirect chain
+! Malware click redirect chain
+||onclkds.com^
+||clksite.com^
+||clkrev.com^
 
 ! --- PUP/Adware bundler platforms ---
-||installcore.net^                          ! InstallCore - PUP/adware bundler
-||amonetize.com^                            ! Amonetize - PUP/adware bundler
-||outbrowse.com^                            ! OutBrowse - adware installer platform
-||somoto.com^                               ! Somoto - PUP/adware distribution
+! InstallCore - PUP/adware bundler
+||installcore.net^
+! Amonetize - PUP/adware bundler
+||amonetize.com^
+! OutBrowse - adware installer platform
+||outbrowse.com^
+! Somoto - PUP/adware distribution
+||somoto.com^
 
 ! --- Auto-fetched from threatfox (2026-10-28) ---
-||ewufape.com^                              ! auto: threatfox
-||fennelcanticle.co^                        ! auto: threatfox
-||fsamon.com^                               ! auto: threatfox
-||ga.adwgamestore.org^                      ! auto: threatfox
-||gluckambiental.com.br^                    ! auto: threatfox
-||happylens-co.crosswalkfund.com^           ! auto: threatfox
-||harmonycarpetcare.com^                    ! auto: threatfox
-||i8uuptbx.georgelounge.com^                ! auto: threatfox
-||justqeuus.com^                            ! auto: threatfox
-||karpikgnc.com.ar^                         ! auto: threatfox
-||kostastina.com^                           ! auto: threatfox
-||letisserin.org^                           ! auto: threatfox
-||lgbtqplusfriendlydomain.com^              ! auto: threatfox
-||lifegothistory.com^                       ! auto: threatfox
-||lkol.dyn^                                 ! auto: threatfox
-||lolutow.com^                              ! auto: threatfox
-||mahkotampan.cyou^                         ! auto: threatfox
-||maxwinquhnih.quest^                       ! auto: threatfox
-||mysqlserver.org^                          ! auto: threatfox
-||n1.google-analytcis.com^                  ! auto: threatfox
-||nisosadvisors.com^                        ! auto: threatfox
-||ns2.akawowfast.com^                       ! auto: threatfox
-||nyaralogondozo.hu^                        ! auto: threatfox
-||oq.agng11.org^                            ! auto: threatfox
-||portal.countypress9.lol^                  ! auto: threatfox
-||project7.thedivineprojecthouse.co.za^     ! auto: threatfox
-||reebons.com^                              ! auto: threatfox
-||rj9fhzwl.antava.store^                    ! auto: threatfox
-||senebuvuyi.com^                           ! auto: threatfox
-||serviceapp1.com^                          ! auto: threatfox
-||shebei.sellingate.com^                    ! auto: threatfox
-||shrekf.art^                               ! auto: threatfox
-||sparkspay.io^                             ! auto: threatfox
-||sportouverte.ch^                          ! auto: threatfox
-||staging.lisadegen.de^                     ! auto: threatfox
-||stratpringl.com^                          ! auto: threatfox
-||sunwu.world^                              ! auto: threatfox
-||svcshosvt.com^                            ! auto: threatfox
-||swgnj9q0.mon-iam-espace-esa-lia.online^   ! auto: threatfox
-||theinfoinc.com^                           ! auto: threatfox
-||unitechdb.com^                            ! auto: threatfox
-||update.inteldrives.com^                   ! auto: threatfox
-||utolapu.com^                              ! auto: threatfox
-||uvozami.com^                              ! auto: threatfox
-||uxodivi.com^                              ! auto: threatfox
-||verifyidentrob01.cc^                      ! auto: threatfox
-||vgroz.icu^                                ! auto: threatfox
-||visualstudioapp.com^                      ! auto: threatfox
-||vs.exactcloud.info^                       ! auto: threatfox
-||whyzup.com^                               ! auto: threatfox
-||wtxservice.net^                           ! auto: threatfox
-||www.eyefinancemonitor.com^                ! auto: threatfox
-||www.idn15r69vh3fwhzclfoeuaoy.today^       ! auto: threatfox
-||www.japaneseknifeguide.com^               ! auto: threatfox
-||www.salesf0rce.club^                      ! auto: threatfox
-||www.shanecrossweb.com^                    ! auto: threatfox
-||xu.aguan11.org^                           ! auto: threatfox
-||zipo-cons.com^                            ! auto: threatfox
+! auto: threatfox
+||ewufape.com^
+||fennelcanticle.co^
+||fsamon.com^
+||ga.adwgamestore.org^
+||gluckambiental.com.br^
+||happylens-co.crosswalkfund.com^
+||harmonycarpetcare.com^
+||i8uuptbx.georgelounge.com^
+||justqeuus.com^
+||karpikgnc.com.ar^
+||kostastina.com^
+||letisserin.org^
+||lgbtqplusfriendlydomain.com^
+||lifegothistory.com^
+||lkol.dyn^
+||lolutow.com^
+||mahkotampan.cyou^
+||maxwinquhnih.quest^
+||mysqlserver.org^
+||n1.google-analytcis.com^
+||nisosadvisors.com^
+||ns2.akawowfast.com^
+||nyaralogondozo.hu^
+||oq.agng11.org^
+||portal.countypress9.lol^
+||project7.thedivineprojecthouse.co.za^
+||reebons.com^
+||rj9fhzwl.antava.store^
+||senebuvuyi.com^
+||serviceapp1.com^
+||shebei.sellingate.com^
+||shrekf.art^
+||sparkspay.io^
+||sportouverte.ch^
+||staging.lisadegen.de^
+||stratpringl.com^
+||sunwu.world^
+||svcshosvt.com^
+||swgnj9q0.mon-iam-espace-esa-lia.online^
+||theinfoinc.com^
+||unitechdb.com^
+||update.inteldrives.com^
+||utolapu.com^
+||uvozami.com^
+||uxodivi.com^
+||verifyidentrob01.cc^
+||vgroz.icu^
+||visualstudioapp.com^
+||vs.exactcloud.info^
+||whyzup.com^
+||wtxservice.net^
+||www.eyefinancemonitor.com^
+||www.idn15r69vh3fwhzclfoeuaoy.today^
+||www.japaneseknifeguide.com^
+||www.salesf0rce.club^
+||www.shanecrossweb.com^
+||xu.aguan11.org^
+||zipo-cons.com^
 
 ! --- Auto-fetched from urlhaus (2026-11-02) ---
-||kral.shaderzone.org^                      ! auto: urlhaus
-||pub-ef44c35b13984ebc836b5bb28bb93c95.r2.dev^ ! auto: urlhaus
-||ymbbbklz4w24ikhj.public.blob.vercel-storage.com^ ! auto: urlhaus
+! auto: urlhaus
+||kral.shaderzone.org^
+||pub-ef44c35b13984ebc836b5bb28bb93c95.r2.dev^
+||ymbbbklz4w24ikhj.public.blob.vercel-storage.com^
 
 ! --- Auto-fetched from threatfox (2026-11-02) ---
-||37e.lat^                                  ! auto: threatfox
-||armeh.com.tr^                             ! auto: threatfox
-||articstone.africa^                        ! auto: threatfox
-||aschamp79sh.com^                          ! auto: threatfox
-||ateliernow.net^                           ! auto: threatfox
-||bbets.fi^                                 ! auto: threatfox
-||bluelineentartainment.com^                ! auto: threatfox
-||blueprism-campaignexpress.com^            ! auto: threatfox
-||bnsdaily.com^                             ! auto: threatfox
-||boombarriers.co.za^                       ! auto: threatfox
-||britishway.lk^                            ! auto: threatfox
-||captionskill.online^                      ! auto: threatfox
-||conhosst.com^                             ! auto: threatfox
-||cordo.archi^                              ! auto: threatfox
-||dekaprogetti.com^                         ! auto: threatfox
-||diannevenetta.com^                        ! auto: threatfox
-||drjanetlittlespeaks.com^                  ! auto: threatfox
-||drone.hiphop^                             ! auto: threatfox
-||dxrhigh.forum^                            ! auto: threatfox
-||epsteleco.com^                            ! auto: threatfox
-||esoftwareupdates.com^                     ! auto: threatfox
-||fashiontrendybd.com^                      ! auto: threatfox
-||gravyblicus.com^                          ! auto: threatfox
-||hochk.se^                                 ! auto: threatfox
-||hockeysmall.com^                          ! auto: threatfox
-||iatms-eg.org^                             ! auto: threatfox
-||jahazigraphics.co.ke^                     ! auto: threatfox
-||kastouncollins.info^                      ! auto: threatfox
-||kim88.world^                              ! auto: threatfox
-||livialiverani.it^                         ! auto: threatfox
-||megamixindustria.com.br^                  ! auto: threatfox
-||openarquitectos.com^                      ! auto: threatfox
-||padarobuildersinc.com^                    ! auto: threatfox
-||pakearn.pk^                               ! auto: threatfox
-||pittsburghcontingency.org^                ! auto: threatfox
-||processdec.com^                           ! auto: threatfox
-||pwsh.ws^                                  ! auto: threatfox
-||redjaxfire.com^                           ! auto: threatfox
-||skinlandaestheticclinic.com^              ! auto: threatfox
-||sunrisegolf.com^                          ! auto: threatfox
-||techtifiedsolutions.com^                  ! auto: threatfox
-||texapelfabrics.com^                       ! auto: threatfox
-||thegoodelectric.com^                      ! auto: threatfox
-||themanestudiopa.com^                      ! auto: threatfox
-||vivid-flicker-anvil-creoen.pro^           ! auto: threatfox
-||westtherr.com^                            ! auto: threatfox
-||www.9adhity.com^                          ! auto: threatfox
-||www.altacorporacion.com^                  ! auto: threatfox
-||www.build-graphic.com^                    ! auto: threatfox
-||www.ecopestcontrolperth.com.au^           ! auto: threatfox
-||www.gruppoiuliano.it^                     ! auto: threatfox
-||www.nickbrownart.net^                     ! auto: threatfox
-||www.viaggidiffusi.com^                    ! auto: threatfox
-||youtogs.com^                              ! auto: threatfox
+! auto: threatfox
+||37e.lat^
+||armeh.com.tr^
+||articstone.africa^
+||aschamp79sh.com^
+||ateliernow.net^
+||bbets.fi^
+||bluelineentartainment.com^
+||blueprism-campaignexpress.com^
+||bnsdaily.com^
+||boombarriers.co.za^
+||britishway.lk^
+||captionskill.online^
+||conhosst.com^
+||cordo.archi^
+||dekaprogetti.com^
+||diannevenetta.com^
+||drjanetlittlespeaks.com^
+||drone.hiphop^
+||dxrhigh.forum^
+||epsteleco.com^
+||esoftwareupdates.com^
+||fashiontrendybd.com^
+||gravyblicus.com^
+||hochk.se^
+||hockeysmall.com^
+||iatms-eg.org^
+||jahazigraphics.co.ke^
+||kastouncollins.info^
+||kim88.world^
+||livialiverani.it^
+||megamixindustria.com.br^
+||openarquitectos.com^
+||padarobuildersinc.com^
+||pakearn.pk^
+||pittsburghcontingency.org^
+||processdec.com^
+||pwsh.ws^
+||redjaxfire.com^
+||skinlandaestheticclinic.com^
+||sunrisegolf.com^
+||techtifiedsolutions.com^
+||texapelfabrics.com^
+||thegoodelectric.com^
+||themanestudiopa.com^
+||vivid-flicker-anvil-creoen.pro^
+||westtherr.com^
+||www.9adhity.com^
+||www.altacorporacion.com^
+||www.build-graphic.com^
+||www.ecopestcontrolperth.com.au^
+||www.gruppoiuliano.it^
+||www.nickbrownart.net^
+||www.viaggidiffusi.com^
+||youtogs.com^
 
 ! --- Auto-fetched from urlhaus (2026-11-09) ---
-||6ae7d77987027fb6113ab10c.imgix.net^       ! auto: urlhaus
-||anvil13.com^                              ! auto: urlhaus
-||argon-client.com^                         ! auto: urlhaus
-||crm.lanhsin.eu^                           ! auto: urlhaus
-||cube-60.com^                              ! auto: urlhaus
-||dsfojsofsdofijdsofjisdofjisdofijsdfijsdiojsdo.com^ ! auto: urlhaus
-||kryptonv2-v1.lovable.app^                 ! auto: urlhaus
-||lake-90.com^                              ! auto: urlhaus
-||mc.heyiwei.net^                           ! auto: urlhaus
-||pub-45a83f302a1943ed8d62418c2af947ef.r2.dev^ ! auto: urlhaus
-||quill-95.com^                             ! auto: urlhaus
-||schemaleap1.com^                          ! auto: urlhaus
+! auto: urlhaus
+||6ae7d77987027fb6113ab10c.imgix.net^
+||anvil13.com^
+||argon-client.com^
+||crm.lanhsin.eu^
+||cube-60.com^
+||dsfojsofsdofijdsofjisdofjisdofijsdfijsdiojsdo.com^
+||kryptonv2-v1.lovable.app^
+||lake-90.com^
+||mc.heyiwei.net^
+||pub-45a83f302a1943ed8d62418c2af947ef.r2.dev^
+||quill-95.com^
+||schemaleap1.com^
 
 ! --- Auto-fetched from threatfox (2026-11-09) ---
-||4bng6wh7.esmaymedia.com^                  ! auto: threatfox
-||agenciavecina.org^                        ! auto: threatfox
-||apkprox.com^                              ! auto: threatfox
-||ark-me.com^                               ! auto: threatfox
-||avarani.us^                               ! auto: threatfox
-||barviola.it^                              ! auto: threatfox
-||bctechnol.com^                            ! auto: threatfox
-||brpharmaceuticals.uk^                     ! auto: threatfox
-||buynet.digital^                           ! auto: threatfox
-||c2s9xs3f.levoya.store^                    ! auto: threatfox
-||cehocihit.com^                            ! auto: threatfox
-||cmdatabase.com^                           ! auto: threatfox
-||coachshanti.com^                          ! auto: threatfox
-||davinci-cc.com^                           ! auto: threatfox
-||eragam.in^                                ! auto: threatfox
-||evalueight.ai^                            ! auto: threatfox
-||evil.ritademo.io.vn^                      ! auto: threatfox
-||falconwarriorstkd.com^                    ! auto: threatfox
-||fancyparivahan.in.net^                    ! auto: threatfox
-||fantasy-parc.fr^                          ! auto: threatfox
-||fastcrimescenecleanupchicago.com^         ! auto: threatfox
-||freecasinogift.com^                       ! auto: threatfox
-||gorillagaz.com^                           ! auto: threatfox
-||hakel.info^                               ! auto: threatfox
-||infinitycine.online^                      ! auto: threatfox
-||ki.amanbet99.net^                         ! auto: threatfox
-||knossosdiagnosis.gr^                      ! auto: threatfox
-||kurahaastudios.com^                       ! auto: threatfox
-||leyka.store^                              ! auto: threatfox
-||linkkedin.life^                           ! auto: threatfox
-||louismagicien.be^                         ! auto: threatfox
-||lumare.com.tr^                            ! auto: threatfox
-||nakit-yok.org^                            ! auto: threatfox
-||narayanibuildhome.com^                    ! auto: threatfox
-||nishpakshkhabar.in^                       ! auto: threatfox
-||onelivemusicshop.com^                     ! auto: threatfox
-||onestepstar.com^                          ! auto: threatfox
-||onlyfansapk.se^                           ! auto: threatfox
-||panel.strong-men.icu^                     ! auto: threatfox
-||psychotherapiepraxis-schmeink.de^         ! auto: threatfox
-||pumpadmin.fun^                            ! auto: threatfox
-||quantumlane.biz.id^                       ! auto: threatfox
-||rufinopastor.com.ar^                      ! auto: threatfox
-||samratech.com^                            ! auto: threatfox
-||schinner.icu^                             ! auto: threatfox
-||service-rchqbzvz-1301033415.sh.tencentapigw.com^ ! auto: threatfox
-||snaptube.lol^                             ! auto: threatfox
-||ssyxl35z.fadiatalahoud.com^               ! auto: threatfox
-||thconnewfoot.org^                         ! auto: threatfox
-||tjsmedical.com^                           ! auto: threatfox
-||transform-id21.com.sg^                    ! auto: threatfox
-||usgrim.com^                               ! auto: threatfox
-||www.cardinfoods.com^                      ! auto: threatfox
-||www.mobilicassara.com^                    ! auto: threatfox
-||www.northwestsaltwateradventures.ca^      ! auto: threatfox
-||www.somalicomputer.com^                   ! auto: threatfox
-||yw2204.shop^                              ! auto: threatfox
+! auto: threatfox
+||4bng6wh7.esmaymedia.com^
+||agenciavecina.org^
+||apkprox.com^
+||ark-me.com^
+||avarani.us^
+||barviola.it^
+||bctechnol.com^
+||brpharmaceuticals.uk^
+||buynet.digital^
+||c2s9xs3f.levoya.store^
+||cehocihit.com^
+||cmdatabase.com^
+||coachshanti.com^
+||davinci-cc.com^
+||eragam.in^
+||evalueight.ai^
+||evil.ritademo.io.vn^
+||falconwarriorstkd.com^
+||fancyparivahan.in.net^
+||fantasy-parc.fr^
+||fastcrimescenecleanupchicago.com^
+||freecasinogift.com^
+||gorillagaz.com^
+||hakel.info^
+||infinitycine.online^
+||ki.amanbet99.net^
+||knossosdiagnosis.gr^
+||kurahaastudios.com^
+||leyka.store^
+||linkkedin.life^
+||louismagicien.be^
+||lumare.com.tr^
+||nakit-yok.org^
+||narayanibuildhome.com^
+||nishpakshkhabar.in^
+||onelivemusicshop.com^
+||onestepstar.com^
+||onlyfansapk.se^
+||panel.strong-men.icu^
+||psychotherapiepraxis-schmeink.de^
+||pumpadmin.fun^
+||quantumlane.biz.id^
+||rufinopastor.com.ar^
+||samratech.com^
+||schinner.icu^
+||service-rchqbzvz-1301033415.sh.tencentapigw.com^
+||snaptube.lol^
+||ssyxl35z.fadiatalahoud.com^
+||thconnewfoot.org^
+||tjsmedical.com^
+||transform-id21.com.sg^
+||usgrim.com^
+||www.cardinfoods.com^
+||www.mobilicassara.com^
+||www.northwestsaltwateradventures.ca^
+||www.somalicomputer.com^
+||yw2204.shop^
 
 ! --- Auto-fetched from urlhaus (2026-11-15) ---
-||1wvfp73huh.ufs.sh^                        ! auto: urlhaus
-||deltaoutline8.com^                        ! auto: urlhaus
-||dh.1121103.xyz^                           ! auto: urlhaus
-||feedweave14.com^                          ! auto: urlhaus
-||get.activiated.win^                       ! auto: urlhaus
-||goobaaclient.lovable.app^                 ! auto: urlhaus
-||goodlandfp.com^                           ! auto: urlhaus
-||happynewyearhehe.com^                     ! auto: urlhaus
-||humaneanimalpartner.screenconnect.com^    ! auto: urlhaus
-||repo.huaweicloud.com^                     ! auto: urlhaus
-||runelitepluginhub.net^                    ! auto: urlhaus
-||sugarfreedcup.co.za^                      ! auto: urlhaus
-||tmcksa.com^                               ! auto: urlhaus
-||websenorllc.com^                          ! auto: urlhaus
-||yifayiapp.oss-cn-hongkong.aliyuncs.com^   ! auto: urlhaus
+! auto: urlhaus
+||1wvfp73huh.ufs.sh^
+||deltaoutline8.com^
+||dh.1121103.xyz^
+||feedweave14.com^
+||get.activiated.win^
+||goobaaclient.lovable.app^
+||goodlandfp.com^
+||happynewyearhehe.com^
+||humaneanimalpartner.screenconnect.com^
+||repo.huaweicloud.com^
+||runelitepluginhub.net^
+||sugarfreedcup.co.za^
+||tmcksa.com^
+||websenorllc.com^
+||yifayiapp.oss-cn-hongkong.aliyuncs.com^
 
 ! --- Auto-fetched from threatfox (2026-11-15) ---
-||a8f2aac37385.xyz^                         ! auto: threatfox
-||agriculturemachineries.com^               ! auto: threatfox
-||amazonclouds.link^                        ! auto: threatfox
-||artis214sh.com^                           ! auto: threatfox
-||azurecloudfire.com^                       ! auto: threatfox
-||bk.antres138.org^                         ! auto: threatfox
-||bornoporichoy.com^                        ! auto: threatfox
-||evna.store^                               ! auto: threatfox
-||gfsert.com^                               ! auto: threatfox
-||goupdatemic.online^                       ! auto: threatfox
-||imperial-impex.com^                       ! auto: threatfox
-||insideborneo.com^                         ! auto: threatfox
-||khairkhawarelieffoundation.org^           ! auto: threatfox
-||kientrucabad.com^                         ! auto: threatfox
-||lamisandhanna.net^                        ! auto: threatfox
-||lataragroup.com^                          ! auto: threatfox
-||niramisa.com^                             ! auto: threatfox
-||nordo.store^                              ! auto: threatfox
-||onesecondservice.com^                     ! auto: threatfox
-||rosendalshallon.se^                       ! auto: threatfox
-||rotomoldeomx.com^                         ! auto: threatfox
-||sandtownlogistics.com^                    ! auto: threatfox
-||sinjoan.com^                              ! auto: threatfox
-||sndm-sndm.com^                            ! auto: threatfox
-||thenbkgroup.com^                          ! auto: threatfox
-||tyroky.cc^                                ! auto: threatfox
-||update.microsofthk.com^                   ! auto: threatfox
-||vamocomigo.com^                           ! auto: threatfox
-||virtual-video-session.com^                ! auto: threatfox
-||wcltransportation.com^                    ! auto: threatfox
-||whatsaplus.co^                            ! auto: threatfox
-||www.attorneycollectionservices.com^       ! auto: threatfox
+! auto: threatfox
+||a8f2aac37385.xyz^
+||agriculturemachineries.com^
+||amazonclouds.link^
+||artis214sh.com^
+||azurecloudfire.com^
+||bk.antres138.org^
+||bornoporichoy.com^
+||evna.store^
+||gfsert.com^
+||goupdatemic.online^
+||imperial-impex.com^
+||insideborneo.com^
+||khairkhawarelieffoundation.org^
+||kientrucabad.com^
+||lamisandhanna.net^
+||lataragroup.com^
+||niramisa.com^
+||nordo.store^
+||onesecondservice.com^
+||rosendalshallon.se^
+||rotomoldeomx.com^
+||sandtownlogistics.com^
+||sinjoan.com^
+||sndm-sndm.com^
+||thenbkgroup.com^
+||tyroky.cc^
+||update.microsofthk.com^
+||vamocomigo.com^
+||virtual-video-session.com^
+||wcltransportation.com^
+||whatsaplus.co^
+||www.attorneycollectionservices.com^
 
 ! --- Auto-fetched from urlhaus (2026-11-16) ---
-||atomicplanets.cc^                         ! auto: urlhaus
-||boost-19.com^                             ! auto: urlhaus
-||casasmediterraneas.com^                   ! auto: urlhaus
-||imperia243.com^                           ! auto: urlhaus
-||raster15.com^                             ! auto: urlhaus
-||sourcemirrors.org^                        ! auto: urlhaus
-||v120733.dpvps.com.au^                     ! auto: urlhaus
-||windo.oss-cn-hongkong.aliyuncs.com^       ! auto: urlhaus
+! auto: urlhaus
+||atomicplanets.cc^
+||boost-19.com^
+||casasmediterraneas.com^
+||imperia243.com^
+||raster15.com^
+||sourcemirrors.org^
+||v120733.dpvps.com.au^
+||windo.oss-cn-hongkong.aliyuncs.com^
 
 ! --- Auto-fetched from threatfox (2026-11-16) ---
-||180oneeightyclinic.com^                   ! auto: threatfox
-||3room.co.uk^                              ! auto: threatfox
-||66clubb.online^                           ! auto: threatfox
-||apacheorg.wiki^                           ! auto: threatfox
-||api.office-updates.org^                   ! auto: threatfox
-||appleservicecentreindirapuram.com^        ! auto: threatfox
-||aradi777.org^                             ! auto: threatfox
-||astra4512.startdedicated.com^             ! auto: threatfox
-||australiansuper.xyz^                      ! auto: threatfox
-||bymamase.co.za^                           ! auto: threatfox
-||c4.appel88.org^                           ! auto: threatfox
-||carltd.com^                               ! auto: threatfox
-||cloudvault-app.com^                       ! auto: threatfox
-||clubtripta.com^                           ! auto: threatfox
-||costacancordia.com^                       ! auto: threatfox
-||creditscore.usbankcreditcards.com^        ! auto: threatfox
-||csou.link^                                ! auto: threatfox
-||danapharmacy.com^                         ! auto: threatfox
-||debug.sablecroft.cc^                      ! auto: threatfox
-||devoinnanote.com^                         ! auto: threatfox
-||dpctech.net^                              ! auto: threatfox
-||drovlix.com^                              ! auto: threatfox
-||ecommunicate.biz^                         ! auto: threatfox
-||getcompare.in^                            ! auto: threatfox
-||gotroops.online^                          ! auto: threatfox
-||gug.anka69.org^                           ! auto: threatfox
-||holtfarmersmarket.org^                    ! auto: threatfox
-||instalatorilfov.ro^                       ! auto: threatfox
-||jl.apibet99.net^                          ! auto: threatfox
-||jquerymaingame.com^                       ! auto: threatfox
-||just-findncall.com^                       ! auto: threatfox
-||kayapinar-haber.com.tr^                   ! auto: threatfox
-||malangfoto360.com^                        ! auto: threatfox
-||micorsoft.cloud^                          ! auto: threatfox
-||myuniversetravel.com^                     ! auto: threatfox
-||okrinowatch.com^                          ! auto: threatfox
-||olip-international.at^                    ! auto: threatfox
-||oscarnavarromusic.com^                    ! auto: threatfox
-||p-inimitable.net^                         ! auto: threatfox
-||palerospm.gr^                             ! auto: threatfox
-||parlamentopai.com^                        ! auto: threatfox
-||procuregh.com^                            ! auto: threatfox
-||projectconnect.viz4good.io^               ! auto: threatfox
-||propertynewsclub.com^                     ! auto: threatfox
-||prozakx.com^                              ! auto: threatfox
-||qualitytvmounting.com^                    ! auto: threatfox
-||quickaccestwo.com^                        ! auto: threatfox
-||rednoseza.co.za^                          ! auto: threatfox
-||rentaboatkrk.hr^                          ! auto: threatfox
-||retrieverarbeit.ch^                       ! auto: threatfox
-||saofera6lakog0.duckdns.org^               ! auto: threatfox
-||service1app.com^                          ! auto: threatfox
-||seyalancamp.com^                          ! auto: threatfox
-||shiyicaster.com^                          ! auto: threatfox
-||sopranovsky.com^                          ! auto: threatfox
-||sslandscapingny.com^                      ! auto: threatfox
-||ssttower.com^                             ! auto: threatfox
-||studiolegalemcp.it^                       ! auto: threatfox
-||stylivspaces.com^                         ! auto: threatfox
-||syncorporation.com^                       ! auto: threatfox
-||taha121.com^                              ! auto: threatfox
-||tajmahalluxurytour.com^                   ! auto: threatfox
-||tbmesquire.com^                           ! auto: threatfox
-||techsyscloud.com^                         ! auto: threatfox
-||txggled.curium.su^                        ! auto: threatfox
-||unaster.com.tw^                           ! auto: threatfox
-||v9.apaljitu.org^                          ! auto: threatfox
-||vuchicpidar.cc^                           ! auto: threatfox
-||webyoutubeshop.com^                       ! auto: threatfox
-||weedstealer.xyz^                          ! auto: threatfox
-||www.annesophie-montpied.fr^               ! auto: threatfox
-||www.chinagasholdings.space^               ! auto: threatfox
-||www.espacoluzenergia.com.br^              ! auto: threatfox
-||www.findmyperfecthome.co.uk^              ! auto: threatfox
-||www.kurbad-st-leonhard.de^                ! auto: threatfox
-||www.medtacglobal.org^                     ! auto: threatfox
-||www.tampilkan.com^                        ! auto: threatfox
-||www.theokanegroup.com^                    ! auto: threatfox
-||www.ung-videre.dk^                        ! auto: threatfox
-||xn--42cga1id4d9c7co1e.com^                ! auto: threatfox
-||zahrasoft.com^                            ! auto: threatfox
+! auto: threatfox
+||180oneeightyclinic.com^
+||3room.co.uk^
+||66clubb.online^
+||apacheorg.wiki^
+||api.office-updates.org^
+||appleservicecentreindirapuram.com^
+||aradi777.org^
+||astra4512.startdedicated.com^
+||australiansuper.xyz^
+||bymamase.co.za^
+||c4.appel88.org^
+||carltd.com^
+||cloudvault-app.com^
+||clubtripta.com^
+||costacancordia.com^
+||creditscore.usbankcreditcards.com^
+||csou.link^
+||danapharmacy.com^
+||debug.sablecroft.cc^
+||devoinnanote.com^
+||dpctech.net^
+||drovlix.com^
+||ecommunicate.biz^
+||getcompare.in^
+||gotroops.online^
+||gug.anka69.org^
+||holtfarmersmarket.org^
+||instalatorilfov.ro^
+||jl.apibet99.net^
+||jquerymaingame.com^
+||just-findncall.com^
+||kayapinar-haber.com.tr^
+||malangfoto360.com^
+||micorsoft.cloud^
+||myuniversetravel.com^
+||okrinowatch.com^
+||olip-international.at^
+||oscarnavarromusic.com^
+||p-inimitable.net^
+||palerospm.gr^
+||parlamentopai.com^
+||procuregh.com^
+||projectconnect.viz4good.io^
+||propertynewsclub.com^
+||prozakx.com^
+||qualitytvmounting.com^
+||quickaccestwo.com^
+||rednoseza.co.za^
+||rentaboatkrk.hr^
+||retrieverarbeit.ch^
+||saofera6lakog0.duckdns.org^
+||service1app.com^
+||seyalancamp.com^
+||shiyicaster.com^
+||sopranovsky.com^
+||sslandscapingny.com^
+||ssttower.com^
+||studiolegalemcp.it^
+||stylivspaces.com^
+||syncorporation.com^
+||taha121.com^
+||tajmahalluxurytour.com^
+||tbmesquire.com^
+||techsyscloud.com^
+||txggled.curium.su^
+||unaster.com.tw^
+||v9.apaljitu.org^
+||vuchicpidar.cc^
+||webyoutubeshop.com^
+||weedstealer.xyz^
+||www.annesophie-montpied.fr^
+||www.chinagasholdings.space^
+||www.espacoluzenergia.com.br^
+||www.findmyperfecthome.co.uk^
+||www.kurbad-st-leonhard.de^
+||www.medtacglobal.org^
+||www.tampilkan.com^
+||www.theokanegroup.com^
+||www.ung-videre.dk^
+||xn--42cga1id4d9c7co1e.com^
+||zahrasoft.com^
 
 ! --- Auto-fetched from urlhaus (2026-11-23) ---
-||adcentral.com.mx^                         ! auto: urlhaus
-||allegro.wicreset.pl^                      ! auto: urlhaus
-||antibotchecker.pro^                       ! auto: urlhaus
-||bloombertrading.com^                      ! auto: urlhaus
-||bonboncraft.com^                          ! auto: urlhaus
-||boramar.es^                               ! auto: urlhaus
-||bosfiles.net^                             ! auto: urlhaus
-||dashijie2026.oss-ap-southeast-7.aliyuncs.com^ ! auto: urlhaus
-||donutsmpclient.net^                       ! auto: urlhaus
-||fcitantibot.pro^                          ! auto: urlhaus
-||ftp.vietnam852.com^                       ! auto: urlhaus
-||havenleaf3.com^                           ! auto: urlhaus
-||hll912-1484535448.cos.ap-hongkong.myqcloud.com^ ! auto: urlhaus
-||jcsncorp.screenconnect.com^               ! auto: urlhaus
-||kafeprog7.com^                            ! auto: urlhaus
-||kkam.download^                            ! auto: urlhaus
-||meadow-facet.com^                         ! auto: urlhaus
-||mm2027.oss-cn-hangzhou.aliyuncs.com^      ! auto: urlhaus
-||outline-willow.com^                       ! auto: urlhaus
-||pub-ad86ac82a03a47edba1b8c889708a32d.r2.dev^ ! auto: urlhaus
-||runelite.ch^                              ! auto: urlhaus
-||s6k.hypstock.info^                        ! auto: urlhaus
-||site.hfgjjkrewjk.com^                     ! auto: urlhaus
-||site.vietnam852.com^                      ! auto: urlhaus
-||www.unlinedsound.com^                     ! auto: urlhaus
-||xaerosminimap.com^                        ! auto: urlhaus
-||yy-1511015798.cos.ap-guangzhou.myqcloud.com^ ! auto: urlhaus
-||zuawjtuceszhrdvkgsrd.supabase.co^         ! auto: urlhaus
+! auto: urlhaus
+||adcentral.com.mx^
+||allegro.wicreset.pl^
+||antibotchecker.pro^
+||bloombertrading.com^
+||bonboncraft.com^
+||boramar.es^
+||bosfiles.net^
+||dashijie2026.oss-ap-southeast-7.aliyuncs.com^
+||donutsmpclient.net^
+||fcitantibot.pro^
+||ftp.vietnam852.com^
+||havenleaf3.com^
+||hll912-1484535448.cos.ap-hongkong.myqcloud.com^
+||jcsncorp.screenconnect.com^
+||kafeprog7.com^
+||kkam.download^
+||meadow-facet.com^
+||mm2027.oss-cn-hangzhou.aliyuncs.com^
+||outline-willow.com^
+||pub-ad86ac82a03a47edba1b8c889708a32d.r2.dev^
+||runelite.ch^
+||s6k.hypstock.info^
+||site.hfgjjkrewjk.com^
+||site.vietnam852.com^
+||www.unlinedsound.com^
+||xaerosminimap.com^
+||yy-1511015798.cos.ap-guangzhou.myqcloud.com^
+||zuawjtuceszhrdvkgsrd.supabase.co^
 
 ! --- Auto-fetched from threatfox (2026-11-23) ---
-||755beta.net.br^                           ! auto: threatfox
-||agsamad.com^                              ! auto: threatfox
-||alfuhin.com^                              ! auto: threatfox
-||allowedcloud.com^                         ! auto: threatfox
-||bartiba.com^                              ! auto: threatfox
-||bluetechsupply.com^                       ! auto: threatfox
-||ceoinsurancecorp.com^                     ! auto: threatfox
-||cloudgrab.cc^                             ! auto: threatfox
-||cornptia.org^                             ! auto: threatfox
-||creditofiel.com^                          ! auto: threatfox
-||ddllsearch.site^                          ! auto: threatfox
-||dedication-opponent.tun.ply.gg^           ! auto: threatfox
-||easykurier.ch^                            ! auto: threatfox
-||entspannungsheld.de^                      ! auto: threatfox
-||farzaneganamin1.com^                      ! auto: threatfox
-||fedij.com^                                ! auto: threatfox
-||freshdentalfl.com^                        ! auto: threatfox
-||giabiobo.com^                             ! auto: threatfox
-||hooijo.site.transip.me^                   ! auto: threatfox
-||innhanhvinh.vn^                           ! auto: threatfox
-||itertwuy.com^                             ! auto: threatfox
-||kiln-bruiyn-ncuas.pro^                    ! auto: threatfox
-||lapsusareskids.world^                     ! auto: threatfox
-||lectricelfuel.com^                        ! auto: threatfox
-||lm.aton108.net^                           ! auto: threatfox
-||log.travelvault.today^                    ! auto: threatfox
-||londopas.com^                             ! auto: threatfox
-||m.707timebet.com^                         ! auto: threatfox
-||madegsly.com^                             ! auto: threatfox
-||marjoramscriptorium.net^                  ! auto: threatfox
-||nsnosi-48450.portmap.host^                ! auto: threatfox
-||pagestatix.icu^                           ! auto: threatfox
-||parskhorasan.com^                         ! auto: threatfox
-||ping.forest-haven.wiki^                   ! auto: threatfox
-||pr.atlas198.net^                          ! auto: threatfox
-||ruyan.sbs^                                ! auto: threatfox
-||seo.codesmithsystems.com^                 ! auto: threatfox
-||skynet-i.asuscomm.com^                    ! auto: threatfox
-||softsupdate.com^                          ! auto: threatfox
-||staging.detectors-shop.com^               ! auto: threatfox
-||technizer.com^                            ! auto: threatfox
-||tigerdoor.tigerwoodfloor.com^             ! auto: threatfox
-||verdenzanaturalis.com^                    ! auto: threatfox
-||vigaforte.com.br^                         ! auto: threatfox
-||webtracelab.icu^                          ! auto: threatfox
+! auto: threatfox
+||755beta.net.br^
+||agsamad.com^
+||alfuhin.com^
+||allowedcloud.com^
+||bartiba.com^
+||bluetechsupply.com^
+||ceoinsurancecorp.com^
+||cloudgrab.cc^
+||cornptia.org^
+||creditofiel.com^
+||ddllsearch.site^
+||dedication-opponent.tun.ply.gg^
+||easykurier.ch^
+||entspannungsheld.de^
+||farzaneganamin1.com^
+||fedij.com^
+||freshdentalfl.com^
+||giabiobo.com^
+||hooijo.site.transip.me^
+||innhanhvinh.vn^
+||itertwuy.com^
+||kiln-bruiyn-ncuas.pro^
+||lapsusareskids.world^
+||lectricelfuel.com^
+||lm.aton108.net^
+||log.travelvault.today^
+||londopas.com^
+||m.707timebet.com^
+||madegsly.com^
+||marjoramscriptorium.net^
+||nsnosi-48450.portmap.host^
+||pagestatix.icu^
+||parskhorasan.com^
+||ping.forest-haven.wiki^
+||pr.atlas198.net^
+||ruyan.sbs^
+||seo.codesmithsystems.com^
+||skynet-i.asuscomm.com^
+||softsupdate.com^
+||staging.detectors-shop.com^
+||technizer.com^
+||tigerdoor.tigerwoodfloor.com^
+||verdenzanaturalis.com^
+||vigaforte.com.br^
+||webtracelab.icu^
 
 ! --- Auto-fetched from urlhaus (2026-11-30) ---
-||abgabenportal.de^                         ! auto: urlhaus
-||aceovercomers.screenconnect.com^          ! auto: urlhaus
-||amcchina.com^                             ! auto: urlhaus
-||busybox.net^                              ! auto: urlhaus
-||cdhp.mergeps.icu^                         ! auto: urlhaus
-||checkinidadd.com^                         ! auto: urlhaus
-||codeberg.org^                             ! auto: urlhaus
-||dd.feelkls.icu^                           ! auto: urlhaus
-||download.go-xlr.com^                      ! auto: urlhaus
-||elwqelwqele.duckdns.org^                  ! auto: urlhaus
-||ern-register.de^                          ! auto: urlhaus
-||ern-system.de^                            ! auto: urlhaus
-||globaloneassist.com^                      ! auto: urlhaus
-||goxlr.store^                              ! auto: urlhaus
-||gyp.hyperseqk.icu^                        ! auto: urlhaus
-||hhautoinvestment.co.tz^                   ! auto: urlhaus
-||hollingsworthkelley.com^                  ! auto: urlhaus
-||hp.mergeps.icu^                           ! auto: urlhaus
-||hpp.duxlip.icu^                           ! auto: urlhaus
-||ilangademolition.co.za^                   ! auto: urlhaus
-||importexportsgenius.com^                  ! auto: urlhaus
-||ipfs.filebase.io^                         ! auto: urlhaus
-||k.vietnam852.com^                         ! auto: urlhaus
-||kanzleikotz.de^                           ! auto: urlhaus
-||kommunal-vergabe.de^                      ! auto: urlhaus
-||kplks.hypstok.info^                       ! auto: urlhaus
-||kplkss.hypstok.info^                      ! auto: urlhaus
-||lvr-system.de^                            ! auto: urlhaus
-||lvz-system.de^                            ! auto: urlhaus
-||matlabworks.com^                          ! auto: urlhaus
-||mebel-leningradka.ru^                     ! auto: urlhaus
-||muniebiz.com^                             ! auto: urlhaus
-||nkrnl.cfd^                                ! auto: urlhaus
-||noithaticon.vn^                           ! auto: urlhaus
-||post-49.com^                              ! auto: urlhaus
-||pub-37f3a615586d47f4996e932bf6df7670.r2.dev^ ! auto: urlhaus
-||pub-9f713b44098e49fc88246a955a24dd58.r2.dev^ ! auto: urlhaus
-||qqqwww2222222.tos-cn-shanghai.volces.com^ ! auto: urlhaus
-||render-96.com^                            ! auto: urlhaus
-||reshow35.com^                             ! auto: urlhaus
-||runeliteplus.net^                         ! auto: urlhaus
-||runewild.org^                             ! auto: urlhaus
-||scope68.com^                              ! auto: urlhaus
-||screenconnect.pro^                        ! auto: urlhaus
-||sear-baustoffe.de^                        ! auto: urlhaus
-||sear-recycling.de^                        ! auto: urlhaus
-||sear-stahl.de^                            ! auto: urlhaus
-||spaceware.to^                             ! auto: urlhaus
-||static.filecr.com^                        ! auto: urlhaus
-||studiogioeli.it^                          ! auto: urlhaus
-||taunahi.st^                               ! auto: urlhaus
-||teambounder.com^                          ! auto: urlhaus
-||thegeneralipsscanner.co^                  ! auto: urlhaus
-||tk-1500200614.cos.ap-guangzhou.myqcloud.com^ ! auto: urlhaus
-||trek40.com^                               ! auto: urlhaus
-||tribot.co.uk^                             ! auto: urlhaus
-||tunnel-latest.cc^                         ! auto: urlhaus
-||updpkg.net^                               ! auto: urlhaus
-||vergabe-zentral.de^                       ! auto: urlhaus
-||wehrbedarf.de^                            ! auto: urlhaus
-||wehrvergabe.de^                           ! auto: urlhaus
-||www.hollingsworthkelley.com^              ! auto: urlhaus
-||www.kanzleikotz.de^                       ! auto: urlhaus
-||www.nb1d5v.com^                           ! auto: urlhaus
-||www.wehrbedarf.de^                        ! auto: urlhaus
-||www.wehrvergabe.de^                       ! auto: urlhaus
+! auto: urlhaus
+||abgabenportal.de^
+||aceovercomers.screenconnect.com^
+||amcchina.com^
+||busybox.net^
+||cdhp.mergeps.icu^
+||checkinidadd.com^
+||codeberg.org^
+||dd.feelkls.icu^
+||download.go-xlr.com^
+||elwqelwqele.duckdns.org^
+||ern-register.de^
+||ern-system.de^
+||globaloneassist.com^
+||goxlr.store^
+||gyp.hyperseqk.icu^
+||hhautoinvestment.co.tz^
+||hollingsworthkelley.com^
+||hp.mergeps.icu^
+||hpp.duxlip.icu^
+||ilangademolition.co.za^
+||importexportsgenius.com^
+||ipfs.filebase.io^
+||k.vietnam852.com^
+||kanzleikotz.de^
+||kommunal-vergabe.de^
+||kplks.hypstok.info^
+||kplkss.hypstok.info^
+||lvr-system.de^
+||lvz-system.de^
+||matlabworks.com^
+||mebel-leningradka.ru^
+||muniebiz.com^
+||nkrnl.cfd^
+||noithaticon.vn^
+||post-49.com^
+||pub-37f3a615586d47f4996e932bf6df7670.r2.dev^
+||pub-9f713b44098e49fc88246a955a24dd58.r2.dev^
+||qqqwww2222222.tos-cn-shanghai.volces.com^
+||render-96.com^
+||reshow35.com^
+||runeliteplus.net^
+||runewild.org^
+||scope68.com^
+||screenconnect.pro^
+||sear-baustoffe.de^
+||sear-recycling.de^
+||sear-stahl.de^
+||spaceware.to^
+||static.filecr.com^
+||studiogioeli.it^
+||taunahi.st^
+||teambounder.com^
+||thegeneralipsscanner.co^
+||tk-1500200614.cos.ap-guangzhou.myqcloud.com^
+||trek40.com^
+||tribot.co.uk^
+||tunnel-latest.cc^
+||updpkg.net^
+||vergabe-zentral.de^
+||wehrbedarf.de^
+||wehrvergabe.de^
+||www.hollingsworthkelley.com^
+||www.kanzleikotz.de^
+||www.nb1d5v.com^
+||www.wehrbedarf.de^
+||www.wehrvergabe.de^
 
 ! --- Auto-fetched from threatfox (2026-11-30) ---
-||antariscapital.com^                       ! auto: threatfox
-||asasyz.com^                               ! auto: threatfox
-||ascasdsh.com^                             ! auto: threatfox
-||aseleeeksh.com^                           ! auto: threatfox
-||avasecurityservices.com^                  ! auto: threatfox
-||baidenfree.com^                           ! auto: threatfox
-||bluerace.ch^                              ! auto: threatfox
-||bulanimlek.it.com^                        ! auto: threatfox
-||cagohufe.com^                             ! auto: threatfox
-||caixas.link^                              ! auto: threatfox
-||classgum.com^                             ! auto: threatfox
-||cookieholder.com^                         ! auto: threatfox
-||empaquesbalcer.com^                       ! auto: threatfox
-||expoglobalservice.com^                    ! auto: threatfox
-||galspost.com^                             ! auto: threatfox
-||grwithin.homes^                           ! auto: threatfox
-||gukgs8gl.aafimabume.org^                  ! auto: threatfox
-||integrated-security.net^                  ! auto: threatfox
-||ksplsoft.com^                             ! auto: threatfox
-||mssfr.icu^                                ! auto: threatfox
-||ngrety.com^                               ! auto: threatfox
-||ns1.kcsc.tf^                              ! auto: threatfox
-||ns2.microoosoft.com^                      ! auto: threatfox
-||panel.dazegu36.xyz^                       ! auto: threatfox
-||phoneqwert.cc^                            ! auto: threatfox
-||qqdd4drbvk3yuocystnqyonb26yo7kosfraotartvdcro6i57ausykqd.onion^ ! auto: threatfox
-||rainqor.com^                              ! auto: threatfox
-||secure-update-1.online^                   ! auto: threatfox
-||site.dev.hutechweb.com^                   ! auto: threatfox
-||teystyjeem.com^                           ! auto: threatfox
-||trilliot6776.icu^                         ! auto: threatfox
-||webgleam.info^                            ! auto: threatfox
-||worldsgates.com^                          ! auto: threatfox
-||zendriol.com^                             ! auto: threatfox
+! auto: threatfox
+||antariscapital.com^
+||asasyz.com^
+||ascasdsh.com^
+||aseleeeksh.com^
+||avasecurityservices.com^
+||baidenfree.com^
+||bluerace.ch^
+||bulanimlek.it.com^
+||cagohufe.com^
+||caixas.link^
+||classgum.com^
+||cookieholder.com^
+||empaquesbalcer.com^
+||expoglobalservice.com^
+||galspost.com^
+||grwithin.homes^
+||gukgs8gl.aafimabume.org^
+||integrated-security.net^
+||ksplsoft.com^
+||mssfr.icu^
+||ngrety.com^
+||ns1.kcsc.tf^
+||ns2.microoosoft.com^
+||panel.dazegu36.xyz^
+||phoneqwert.cc^
+||qqdd4drbvk3yuocystnqyonb26yo7kosfraotartvdcro6i57ausykqd.onion^
+||rainqor.com^
+||secure-update-1.online^
+||site.dev.hutechweb.com^
+||teystyjeem.com^
+||trilliot6776.icu^
+||webgleam.info^
+||worldsgates.com^
+||zendriol.com^
 ! ============================================================================
 ! ShieldNova - Security / Cryptojacking
 ! Conservative blocklist for well-known browser mining infrastructure.
@@ -1074,225 +1099,250 @@
 ! ============================================================================
 
 ! --- Coinhive & related (defunct but still requested by infected sites) ---
-||coinhive.com^                             ! Coinhive - browser crypto miner (defunct)
-||coinhiveproxy.com^                        ! Coinhive - proxy endpoint
-||authedmine.com^                           ! Coinhive - opt-in miner variant
-||authedmine.eu^                            ! Coinhive - opt-in miner (EU)
-||authedwebmine.cz^                         ! AuthedWebMine - Coinhive fork
-||cnhv.co^                                  ! Coinhive - short link / miner redirect
-||wsservices.org^                           ! Coinhive - websocket endpoint
+! Coinhive - browser crypto miner (defunct)
+||coinhive.com^
+! Coinhive - proxy endpoint
+||coinhiveproxy.com^
+! Coinhive - opt-in miner variant
+||authedmine.com^
+! Coinhive - opt-in miner (EU)
+||authedmine.eu^
+! AuthedWebMine - Coinhive fork
+||authedwebmine.cz^
+! Coinhive - short link / miner redirect
+||cnhv.co^
+! Coinhive - websocket endpoint
+||wsservices.org^
 
 ! --- CryptoLoot ---
-||crypto-loot.com^                          ! CryptoLoot - Coinhive alternative
-||crypto-loot.org^                          ! CryptoLoot - alternative domain
-||cryptaloot.pro^                           ! CryptoLoot - proxy domain
+! CryptoLoot - Coinhive alternative
+||crypto-loot.com^
+! CryptoLoot - alternative domain
+||crypto-loot.org^
+! CryptoLoot - proxy domain
+||cryptaloot.pro^
 
 ! --- CoinImp ---
-||coinimp.com^                              ! CoinImp - browser mining service
-||coinimp.net^                              ! CoinImp - delivery network
-||freecontent.date^                         ! CoinImp - content delivery alias
-||freecontent.stream^                       ! CoinImp - content delivery alias
-||freecontent.live^                         ! CoinImp - content delivery alias
-||hostcontent.live^                         ! CoinImp - content delivery alias
-||hostingcloud.racing^                      ! CoinImp - hosting alias
-||hostingcloud.party^                       ! CoinImp - hosting alias
+! CoinImp - browser mining service
+||coinimp.com^
+! CoinImp - delivery network
+||coinimp.net^
+! CoinImp - content delivery alias
+||freecontent.date^
+||freecontent.stream^
+||freecontent.live^
+||hostcontent.live^
+! CoinImp - hosting alias
+||hostingcloud.racing^
+||hostingcloud.party^
 
 ! --- Other mining services ---
-||jsecoin.com^                              ! JSEcoin - browser mining platform
-||mineralt.io^                              ! Mineralt - browser mining service
-||webminepool.com^                          ! WebMinePool - browser mining pool
-||browsermine.com^                          ! BrowserMine - browser mining service
-||nerohut.com^                              ! NeroHut - browser mining service
-||papoto.com^                               ! Papoto - browser mining service
-||monerominer.rocks^                        ! MoneroMiner - browser Monero miner
-||minero.cc^                                ! Minero - browser mining
-||inwemo.com^                               ! InWemo - browser mining service
-||minescripts.info^                         ! MineScripts - mining script host
-||ad-miner.com^                             ! Ad-Miner - browser mining service
-||afminer.com^                              ! AFMiner - browser mining service
-||coin-service.com^                         ! CoinNebula - mining service domain
-||webassembly.stream^                       ! WebAssembly mining payload delivery
-||wasm.stream^                              ! WASM mining payload delivery
-||adless.io^                                ! Adless - mining-as-ad-replacement
+! JSEcoin - browser mining platform
+||jsecoin.com^
+! Mineralt - browser mining service
+||mineralt.io^
+! WebMinePool - browser mining pool
+||webminepool.com^
+! BrowserMine - browser mining service
+||browsermine.com^
+! NeroHut - browser mining service
+||nerohut.com^
+! Papoto - browser mining service
+||papoto.com^
+! MoneroMiner - browser Monero miner
+||monerominer.rocks^
+! Minero - browser mining
+||minero.cc^
+! InWemo - browser mining service
+||inwemo.com^
+! MineScripts - mining script host
+||minescripts.info^
+! Ad-Miner - browser mining service
+||ad-miner.com^
+! AFMiner - browser mining service
+||afminer.com^
+! CoinNebula - mining service domain
+||coin-service.com^
+! WebAssembly mining payload delivery
+||webassembly.stream^
+! WASM mining payload delivery
+||wasm.stream^
+! Adless - mining-as-ad-replacement
+||adless.io^
 
 ! --- Auto-fetched from nocoin (2026-10-28) ---
-||2miners.com^                              ! auto: nocoin
-||a-calc.de^                                ! auto: nocoin
-||acbp0020171456.page.tl^                   ! auto: nocoin
-||adminer.com^                              ! auto: nocoin
-||aeros02.tk^                               ! auto: nocoin
-||aeros12.tk^                               ! auto: nocoin
-||analytics.blue^                           ! auto: nocoin
-||andlache.com^                             ! auto: nocoin
-||api.nyda.pro^                             ! auto: nocoin
-||aptal.pro^                                ! auto: nocoin
-||ashgrrwt.click^                           ! auto: nocoin
-||bablace.com^                              ! auto: nocoin
-||bafybeidravcab5p3acvthxtwosm4rfpl4yypwwm52s7sazgxaezfzn5xn4.ipfs.infura-ipfs.io^ ! auto: nocoin
-||baiduccdn1.com^                           ! auto: nocoin
-||becanium.com^                             ! auto: nocoin
-||belicimo.pw^                              ! auto: nocoin
-||besocial.online^                          ! auto: nocoin
-||bestcoinsignals.com^                      ! auto: nocoin
-||bestsrv.de^                               ! auto: nocoin
-||bewaslac.com^                             ! auto: nocoin
-||bhzejltg.info^                            ! auto: nocoin
-||biberukalap.com^                          ! auto: nocoin
-||binarybusiness.de^                        ! auto: nocoin
-||bitcoin-cashcard.com^                     ! auto: nocoin
-||bmcm.pw^                                  ! auto: nocoin
-||bmnr.pw^                                  ! auto: nocoin
-||bmst.pw^                                  ! auto: nocoin
-||broadcastt.xyz^                           ! auto: nocoin
-||brominer.com^                             ! auto: nocoin
-||candid.zone^                              ! auto: nocoin
-||cashbeet.com^                             ! auto: nocoin
-||cdn.cloudcoins.co^                        ! auto: nocoin
-||cdn1.pebx.pl^                             ! auto: nocoin
-||cfcdist.gdn^                              ! auto: nocoin
-||clgserv.pro^                              ! auto: nocoin
-||cloud-miner.de^                           ! auto: nocoin
-||cloud-miner.eu^                           ! auto: nocoin
-||cloudcdn.gdn^                             ! auto: nocoin
-||cloudflane.com^                           ! auto: nocoin
-||coin-have.com^                            ! auto: nocoin
-||coinblind.com^                            ! auto: nocoin
-||coinerra.com^                             ! auto: nocoin
-||coinnebula.com^                           ! auto: nocoin
-||coinpirate.cf^                            ! auto: nocoin
-||coinpot.co^                               ! auto: nocoin
-||coinrail.io^                              ! auto: nocoin
-||cpufan.club^                              ! auto: nocoin
-||crypto-webminer.com^                      ! auto: nocoin
-||crypto.csgocpu.com^                       ! auto: nocoin
-||cryptobara.com^                           ! auto: nocoin
+! auto: nocoin
+||2miners.com^
+||a-calc.de^
+||acbp0020171456.page.tl^
+||adminer.com^
+||aeros02.tk^
+||aeros12.tk^
+||analytics.blue^
+||andlache.com^
+||api.nyda.pro^
+||aptal.pro^
+||ashgrrwt.click^
+||bablace.com^
+||bafybeidravcab5p3acvthxtwosm4rfpl4yypwwm52s7sazgxaezfzn5xn4.ipfs.infura-ipfs.io^
+||baiduccdn1.com^
+||becanium.com^
+||belicimo.pw^
+||besocial.online^
+||bestcoinsignals.com^
+||bestsrv.de^
+||bewaslac.com^
+||bhzejltg.info^
+||biberukalap.com^
+||binarybusiness.de^
+||bitcoin-cashcard.com^
+||bmcm.pw^
+||bmnr.pw^
+||bmst.pw^
+||broadcastt.xyz^
+||brominer.com^
+||candid.zone^
+||cashbeet.com^
+||cdn.cloudcoins.co^
+||cdn1.pebx.pl^
+||cfcdist.gdn^
+||clgserv.pro^
+||cloud-miner.de^
+||cloud-miner.eu^
+||cloudcdn.gdn^
+||cloudflane.com^
+||coin-have.com^
+||coinblind.com^
+||coinerra.com^
+||coinnebula.com^
+||coinpirate.cf^
+||coinpot.co^
+||coinrail.io^
+||cpufan.club^
+||crypto-webminer.com^
+||crypto.csgocpu.com^
+||cryptobara.com^
 
 ! --- Auto-fetched from nocoin (2026-11-02) ---
-||cryptoloot.pro^                           ! auto: nocoin
-||cryptonoter.com^                          ! auto: nocoin
-||datasecu.download^                        ! auto: nocoin
-||dekoder.ws^                               ! auto: nocoin
-||devphp.org.ua^                            ! auto: nocoin
-||directprimal.com^                         ! auto: nocoin
-||dontbeevils.de^                           ! auto: nocoin
-||donttbeevils.de^                          ! auto: nocoin
-||easyhash.de^                              ! auto: nocoin
-||eth-pocket.com^                           ! auto: nocoin
-||eth-pocket.de^                            ! auto: nocoin
-||ethereum-cashcard.com^                    ! auto: nocoin
-||ethereum-pocket.com^                      ! auto: nocoin
-||eucsoft.com^                              ! auto: nocoin
-||evilsbedont.de^                           ! auto: nocoin
-||f1tbit.com^                               ! auto: nocoin
-||filmoljupci.com^                          ! auto: nocoin
-||flare-analytics.com^                      ! auto: nocoin
-||flightsy.win^                             ! auto: nocoin
-||flightzy.date^                            ! auto: nocoin
-||formulawire.com^                          ! auto: nocoin
-||g1thub.com^                               ! auto: nocoin
-||gay-hotvideo.net^                         ! auto: nocoin
-||go.bestmobiworld.com^                     ! auto: nocoin
-||go.megabanners.cf^                        ! auto: nocoin
-||grf.easyhash.io^                          ! auto: nocoin
-||gridiogrid.com^                           ! auto: nocoin
-||gxbrowser.net^                            ! auto: nocoin
-||hashing.win^                              ! auto: nocoin
-||hemnes.win^                               ! auto: nocoin
-||herominers.com^                           ! auto: nocoin
-||hive.tubetitties.com^                     ! auto: nocoin
-||igrid.org^                                ! auto: nocoin
-||ijfcm7bu6ocerxsfq56ka3dtdanunyp4ytwk745b54agtravj2wr2qqd.onion.pet^ ! auto: nocoin
-||intelserviceupdate.com^                   ! auto: nocoin
-||jqwww.download^                           ! auto: nocoin
-||js.nahnoji.cz^                            ! auto: nocoin
-||jscdndel.com^                             ! auto: nocoin
-||jscoinminer.com^                          ! auto: nocoin
-||kinokongo.cc^                             ! auto: nocoin
-||lags.win^                                 ! auto: nocoin
-||laserveradedomaina.com^                   ! auto: nocoin
-||lightminer.co^                            ! auto: nocoin
-||live.api.stream^                          ! auto: nocoin
-||losital.ru^                               ! auto: nocoin
-||machieved.com^                            ! auto: nocoin
-||mail.ghmproperties.com^                   ! auto: nocoin
-||mail.itseasy.com^                         ! auto: nocoin
-||mail.shaferglazer.com^                    ! auto: nocoin
-||mail.techniservinc.com^                   ! auto: nocoin
-||mepirtedic.com^                           ! auto: nocoin
-||mi-de-ner-nis3.info^                      ! auto: nocoin
-||mine.blank.drawpad.org^                   ! auto: nocoin
-||mine.nahnoji.cz^                          ! auto: nocoin
-||mine.terorie.com^                         ! auto: nocoin
-||minemytraffic.com^                        ! auto: nocoin
-||miner.nablabee.com^                       ! auto: nocoin
-||minerad.com^                              ! auto: nocoin
-||minexmr.com^                              ! auto: nocoin
-||mining.best^                              ! auto: nocoin
-||mutuza.win^                               ! auto: nocoin
-||my.domain^                                ! auto: nocoin
-||nablabee.com^                             ! auto: nocoin
-||nahnoji.cz^                               ! auto: nocoin
-||nametraff.com^                            ! auto: nocoin
-||netflare.info^                            ! auto: nocoin
-||nfwebminer.com^                           ! auto: nocoin
-||nimiq.surf^                               ! auto: nocoin
-||nimiqchina.com^                           ! auto: nocoin
-||nitrokod.com^                             ! auto: nocoin
-||notmining.org^                            ! auto: nocoin
-||offerreality.com^                         ! auto: nocoin
-||ogrid.org^                                ! auto: nocoin
-||pampopholf.com^                           ! auto: nocoin
-||pertholin.com^                            ! auto: nocoin
-||pool.supportxmr.com^                      ! auto: nocoin
-||pr0gram.org^                              ! auto: nocoin
-||premiumstats.xyz^                         ! auto: nocoin
-||pzoifaum.info^                            ! auto: nocoin
-||quiknode.pro^                             ! auto: nocoin
-||reauthenticator.com^                      ! auto: nocoin
-||roastedvolt.net^                          ! auto: nocoin
-||rocks.io^                                 ! auto: nocoin
-||scaleway.ovh^                             ! auto: nocoin
-||serie-vostfr.com^                         ! auto: nocoin
-||serv1swork.com^                           ! auto: nocoin
-||silimbompom.com^                          ! auto: nocoin
-||siteapi.idkfa.online^                     ! auto: nocoin
-||sourcecode.pro^                           ! auto: nocoin
-||spacepools.org^                           ! auto: nocoin
-||sparechange.io^                           ! auto: nocoin
-||srcip.com^                                ! auto: nocoin
-||srcips.com^                               ! auto: nocoin
-||statdynamic.com^                          ! auto: nocoin
-||statistic.date^                           ! auto: nocoin
-||stonecalcom.com^                          ! auto: nocoin
-||str1kee.com^                              ! auto: nocoin
-||sunnimiq.cf^                              ! auto: nocoin
-||swiftmining.win^                          ! auto: nocoin
-||tercabilis.info^                          ! auto: nocoin
-||thewhizmarketing.com^                     ! auto: nocoin
-||thewhizproducts.com^                      ! auto: nocoin
-||thewise.com^                              ! auto: nocoin
-||traffic.tc-clicks.com^                    ! auto: nocoin
-||trustaproiam.de^                          ! auto: nocoin
-||trusteverything.de^                       ! auto: nocoin
-||trustiseverything.de^                     ! auto: nocoin
-||tulip18.com^                              ! auto: nocoin
-||verifier.live^                            ! auto: nocoin
-||vkcdnservice.com^                         ! auto: nocoin
-||vuryua.ru^                                ! auto: nocoin
-||wallpoper.com^                            ! auto: nocoin
-||webapi.salamantex.com^                    ! auto: nocoin
-||webapi.staging.salamantex.com^            ! auto: nocoin
-||webmine.cz^                               ! auto: nocoin
-||webmine.pro^                              ! auto: nocoin
-||webminerpool.com^                         ! auto: nocoin
-||webmining.co^                             ! auto: nocoin
-||webxmr.com^                               ! auto: nocoin
-||wordc.ga^                                 ! auto: nocoin
-||ws.webcaster.pro^                         ! auto: nocoin
-||wtm.monitoringservice.co^                 ! auto: nocoin
-||xmr.cool^                                 ! auto: nocoin
-||zlx.com.br^                               ! auto: nocoin
-
-! --- Auto-fetched from nocoin (2026-11-30) ---
-||ddns.net^                                 ! auto: nocoin
-||myeffect.net^                             ! auto: nocoin
+! auto: nocoin
+||cryptoloot.pro^
+||cryptonoter.com^
+||datasecu.download^
+||devphp.org.ua^
+||directprimal.com^
+||dontbeevils.de^
+||donttbeevils.de^
+||easyhash.de^
+||eth-pocket.com^
+||eth-pocket.de^
+||ethereum-cashcard.com^
+||ethereum-pocket.com^
+||eucsoft.com^
+||evilsbedont.de^
+||f1tbit.com^
+||filmoljupci.com^
+||flare-analytics.com^
+||flightsy.win^
+||flightzy.date^
+||formulawire.com^
+||g1thub.com^
+||gay-hotvideo.net^
+||go.bestmobiworld.com^
+||go.megabanners.cf^
+||grf.easyhash.io^
+||gridiogrid.com^
+||gxbrowser.net^
+||hashing.win^
+||hemnes.win^
+||herominers.com^
+||hive.tubetitties.com^
+||igrid.org^
+||ijfcm7bu6ocerxsfq56ka3dtdanunyp4ytwk745b54agtravj2wr2qqd.onion.pet^
+||intelserviceupdate.com^
+||jqwww.download^
+||js.nahnoji.cz^
+||jscdndel.com^
+||jscoinminer.com^
+||lags.win^
+||laserveradedomaina.com^
+||lightminer.co^
+||live.api.stream^
+||losital.ru^
+||machieved.com^
+||mail.ghmproperties.com^
+||mail.itseasy.com^
+||mail.shaferglazer.com^
+||mail.techniservinc.com^
+||mepirtedic.com^
+||mi-de-ner-nis3.info^
+||mine.blank.drawpad.org^
+||mine.nahnoji.cz^
+||mine.terorie.com^
+||minemytraffic.com^
+||miner.nablabee.com^
+||minerad.com^
+||minexmr.com^
+||mining.best^
+||mutuza.win^
+||my.domain^
+||nablabee.com^
+||nahnoji.cz^
+||nametraff.com^
+||netflare.info^
+||nfwebminer.com^
+||nimiq.surf^
+||nimiqchina.com^
+||nitrokod.com^
+||notmining.org^
+||offerreality.com^
+||ogrid.org^
+||pampopholf.com^
+||pertholin.com^
+||pool.supportxmr.com^
+||pr0gram.org^
+||premiumstats.xyz^
+||pzoifaum.info^
+||quiknode.pro^
+||reauthenticator.com^
+||roastedvolt.net^
+||rocks.io^
+||scaleway.ovh^
+||serie-vostfr.com^
+||serv1swork.com^
+||silimbompom.com^
+||siteapi.idkfa.online^
+||sourcecode.pro^
+||spacepools.org^
+||sparechange.io^
+||srcip.com^
+||srcips.com^
+||statdynamic.com^
+||statistic.date^
+||stonecalcom.com^
+||str1kee.com^
+||sunnimiq.cf^
+||swiftmining.win^
+||tercabilis.info^
+||thewhizmarketing.com^
+||thewhizproducts.com^
+||thewise.com^
+||traffic.tc-clicks.com^
+||trustaproiam.de^
+||trusteverything.de^
+||trustiseverything.de^
+||tulip18.com^
+||verifier.live^
+||vkcdnservice.com^
+||vuryua.ru^
+||webapi.salamantex.com^
+||webapi.staging.salamantex.com^
+||webmine.cz^
+||webmine.pro^
+||webminerpool.com^
+||webmining.co^
+||webxmr.com^
+||wordc.ga^
+||ws.webcaster.pro^
+||wtm.monitoringservice.co^
+||xmr.cool^
+||zlx.com.br^

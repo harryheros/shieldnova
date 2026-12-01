@@ -4,7 +4,7 @@
 ! Homepage: https://github.com/harryheros/shieldnova
 ! License: CC BY-NC-SA 4.0
 ! Profile: Conservative / Compatibility-First
-! Built: 2026-11-15 06:32:05 UTC
+! Built: 2026-12-01 00:39:50 UTC
 ! Total: 56
 ! Breakdown: privacy=56, allowlist_removed=0
 
@@ -18,46 +18,76 @@
 ! ============================================================================
 
 ! --- Google Analytics & Tracking ---
-||google-analytics.com^                     ! Google Analytics - web/app usage tracking
-||googletagmanager.com^                     ! Google Tag Manager - tag deployment & tracking
-||googletagservices.com^                    ! Google Publisher Tag - ad serving & tracking
-||googleadservices.com^                     ! Google Ads - conversion tracking
-||doubleclick.net^                          ! Google DoubleClick - display ad tracking
-||app-measurement.com^                      ! Firebase Analytics - mobile app measurement
-||crashlytics.com^                          ! Firebase Crashlytics - crash reporting telemetry
+! Google Analytics - web/app usage tracking
+||google-analytics.com^
+! Google Tag Manager - tag deployment & tracking
+||googletagmanager.com^
+! Google Publisher Tag - ad serving & tracking
+||googletagservices.com^
+! Google Ads - conversion tracking
+||googleadservices.com^
+! Google DoubleClick - display ad tracking
+||doubleclick.net^
+! Firebase Analytics - mobile app measurement
+||app-measurement.com^
+! Firebase Crashlytics - crash reporting telemetry
+||crashlytics.com^
 
 ! --- Meta / Facebook (tracking-only endpoints) ---
-||pixel.facebook.com^                       ! Facebook Pixel - cross-site conversion tracking
-||analytics.facebook.com^                   ! Facebook Analytics endpoint
+! Facebook Pixel - cross-site conversion tracking
+||pixel.facebook.com^
+! Facebook Analytics endpoint
+||analytics.facebook.com^
 ! because they are required for Facebook Login and social features.
 
 ! --- Mobile Attribution (pure tracking SDKs, no user features) ---
-||adjust.com^                               ! Adjust - mobile install attribution
-||appsflyer.com^                            ! AppsFlyer - mobile attribution platform
-||kochava.com^                              ! Kochava - mobile attribution
-||singular.net^                             ! Singular - marketing analytics
-||tenjin.com^                               ! Tenjin - mobile ad revenue analytics
+! Adjust - mobile install attribution
+||adjust.com^
+! AppsFlyer - mobile attribution platform
+||appsflyer.com^
+! Kochava - mobile attribution
+||kochava.com^
+! Singular - marketing analytics
+||singular.net^
+! Tenjin - mobile ad revenue analytics
+||tenjin.com^
 ! share URLs. Blocking breaks "open in app" functionality.
 
 ! --- Product Analytics & Session Replay ---
-||mixpanel.com^                             ! Mixpanel - user behavior analytics
-||amplitude.com^                            ! Amplitude - product analytics
-||segment.io^                               ! Segment - customer data pipeline
-||segment.com^                              ! Segment - customer data platform
-||heapanalytics.com^                        ! Heap - auto-capture analytics
-||hotjar.com^                               ! Hotjar - heatmaps & session recording
-||fullstory.com^                            ! FullStory - session replay
-||mouseflow.com^                            ! Mouseflow - session replay & heatmaps
-||clarity.ms^                               ! Microsoft Clarity - session recording
-||logrocket.com^                            ! LogRocket - session replay and diagnostics
+! Mixpanel - user behavior analytics
+||mixpanel.com^
+! Amplitude - product analytics
+||amplitude.com^
+! Segment - customer data pipeline
+||segment.io^
+! Segment - customer data platform
+||segment.com^
+! Heap - auto-capture analytics
+||heapanalytics.com^
+! Hotjar - heatmaps & session recording
+||hotjar.com^
+! FullStory - session replay
+||fullstory.com^
+! Mouseflow - session replay & heatmaps
+||mouseflow.com^
+! Microsoft Clarity - session recording
+||clarity.ms^
+! LogRocket - session replay and diagnostics
+||logrocket.com^
 
 ! --- Error Monitoring / Telemetry ---
-||bugsnag.com^                              ! Bugsnag - crash and stability telemetry
-||sentry.io^                                ! Sentry - application error telemetry
-||newrelic.com^                             ! New Relic - APM and user telemetry
-||nr-data.net^                              ! New Relic beacon collection endpoint
-||telemetrydeck.com^                        ! TelemetryDeck - anonymous app telemetry
-||plausible.io^                             ! Plausible - privacy-focused analytics
+! Bugsnag - crash and stability telemetry
+||bugsnag.com^
+! Sentry - application error telemetry
+||sentry.io^
+! New Relic - APM and user telemetry
+||newrelic.com^
+! New Relic beacon collection endpoint
+||nr-data.net^
+! TelemetryDeck - anonymous app telemetry
+||telemetrydeck.com^
+! Plausible - privacy-focused analytics
+||plausible.io^
 
 ! --- Ad Tracking Networks ---
 ! openx, rubiconproject, casalemedia, outbrain, taboola, quantserve,
@@ -65,41 +95,67 @@
 ! They are not duplicated here to keep modules clean.
 
 ! --- Social Tracking (tracking-only subdomains) ---
-||snap.licdn.com^                           ! LinkedIn Insight Tag - conversion tracking
-||ads.linkedin.com^                         ! LinkedIn Ads - tracking pixel
-||sc-static.net^                            ! Snapchat - ad tracking SDK
-||tr.snapchat.com^                          ! Snapchat - conversion tracking pixel
+! LinkedIn Insight Tag - conversion tracking
+||snap.licdn.com^
+! LinkedIn Ads - tracking pixel
+||ads.linkedin.com^
+! Snapchat - ad tracking SDK
+||sc-static.net^
+! Snapchat - conversion tracking pixel
+||tr.snapchat.com^
 ! they serve embedded content (tweets, LinkedIn posts) on websites.
 
 ! --- Marketing Automation (pure tracking infra) ---
-||actonservice.com^                         ! Act-On - marketing automation tracking
-||marketo.com^                              ! Marketo - marketing automation tracking
-||marketo.net^                              ! Marketo - tracking delivery network
-||pardot.com^                               ! Pardot - B2B marketing tracking
-||eloqua.com^                               ! Oracle Eloqua - marketing automation tracking
-||omtrdc.net^                               ! Adobe Analytics - data collection endpoint
-||demdex.net^                               ! Adobe Audience Manager - audience tracking
-||2o7.net^                                  ! Adobe/Omniture - legacy analytics tracking
-||everesttech.net^                          ! Adobe Advertising - ad tracking
+! Act-On - marketing automation tracking
+||actonservice.com^
+! Marketo - marketing automation tracking
+||marketo.com^
+! Marketo - tracking delivery network
+||marketo.net^
+! Pardot - B2B marketing tracking
+||pardot.com^
+! Oracle Eloqua - marketing automation tracking
+||eloqua.com^
+! Adobe Analytics - data collection endpoint
+||omtrdc.net^
+! Adobe Audience Manager - audience tracking
+||demdex.net^
+! Adobe/Omniture - legacy analytics tracking
+||2o7.net^
+! Adobe Advertising - ad tracking
+||everesttech.net^
 
 ! --- Fingerprinting (pure fingerprinting, safe to block) ---
-||fingerprintjs.com^                        ! FingerprintJS - browser fingerprinting
+! FingerprintJS - browser fingerprinting
+||fingerprintjs.com^
 ! CAPTCHAs and bot verification. Blocking prevents login on many sites.
 
 ! --- Consent / Cookie Tracking ---
-||cookiebot.com^                            ! Cookiebot - cookie consent tracking
-||cookieinformation.com^                    ! Cookie Information - consent tracking
-||onetrust.com^                             ! OneTrust - privacy consent management
-||trustarc.com^                             ! TrustArc - privacy compliance tracking
-||cookielaw.org^                            ! OneTrust - cookie consent CDN
+! Cookiebot - cookie consent tracking
+||cookiebot.com^
+! Cookie Information - consent tracking
+||cookieinformation.com^
+! OneTrust - privacy consent management
+||onetrust.com^
+! TrustArc - privacy compliance tracking
+||trustarc.com^
+! OneTrust - cookie consent CDN
+||cookielaw.org^
 
 ! --- A/B Testing & Optimization ---
-||optimizely.com^                           ! Optimizely - A/B testing & experimentation
-||launchdarkly.com^                         ! LaunchDarkly - feature flag & experimentation
-||vwo.com^                                  ! VWO - A/B testing & conversion optimization
-||abtasty.com^                              ! AB Tasty - A/B testing platform
+! Optimizely - A/B testing & experimentation
+||optimizely.com^
+! LaunchDarkly - feature flag & experimentation
+||launchdarkly.com^
+! VWO - A/B testing & conversion optimization
+||vwo.com^
+! AB Tasty - A/B testing platform
+||abtasty.com^
 
 ! --- Email Tracking ---
-||mailtrack.io^                             ! Mailtrack - email open tracking
-||yesware.com^                              ! Yesware - email tracking for sales
-||bananatag.com^                            ! Bananatag - email tracking
+! Mailtrack - email open tracking
+||mailtrack.io^
+! Yesware - email tracking for sales
+||yesware.com^
+! Bananatag - email tracking
+||bananatag.com^

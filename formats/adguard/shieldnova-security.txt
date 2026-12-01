@@ -1,10 +1,10 @@
 ! Title: ShieldNova - Security Protection
 ! Description: Conservative phishing, malware, scam, and cryptojacking domains.
-! Version: 2026-11-30 10:59:10 UTC
+! Version: 2026-12-01 00:39:50 UTC
 ! Author: Harry (https://github.com/harryheros)
 ! Homepage: https://github.com/harryheros/shieldnova
 ! License: CC BY-NC-SA 4.0
-! Total: 1210
+! Total: 1205
 
 ||16shop.co^
 ||logincdn.net^
@@ -1093,7 +1093,6 @@
 ||cryptoloot.pro^
 ||cryptonoter.com^
 ||datasecu.download^
-||dekoder.ws^
 ||devphp.org.ua^
 ||directprimal.com^
 ||dontbeevils.de^
@@ -1129,7 +1128,6 @@
 ||js.nahnoji.cz^
 ||jscdndel.com^
 ||jscoinminer.com^
-||kinokongo.cc^
 ||lags.win^
 ||laserveradedomaina.com^
 ||lightminer.co^
@@ -1201,7 +1199,6 @@
 ||verifier.live^
 ||vkcdnservice.com^
 ||vuryua.ru^
-||wallpoper.com^
 ||webapi.salamantex.com^
 ||webapi.staging.salamantex.com^
 ||webmine.cz^
@@ -1214,5 +1211,3 @@
 ||wtm.monitoringservice.co^
 ||xmr.cool^
 ||zlx.com.br^
-||ddns.net^
-||myeffect.net^

@@ -249,6 +249,32 @@ def compact_rule_block(rules):
     return output
 
 
+def dist_lines(rules):
+    """The lines of a dist/ list. Blockers read a whole line as one rule:
+    only a line that starts with "!" is a comment, so AdGuard Home and
+    AdGuard DNS took a note after a rule ("||a.com^   ! tracker") as part
+    of its pattern, and the rule never matched (2.2.3 and before). Each
+    rule's note goes on its own line above it; rules in a row with the same
+    note ("! auto: urlhaus") share one."""
+    out = []
+    last_note = None
+    for line in rules:
+        stripped = line.strip()
+        parsed = None
+        if stripped and not stripped.startswith(('!', '#')):
+            parsed = parse_rule(stripped)
+        if parsed is None:
+            out.append(line)
+            last_note = None
+            continue
+        note = parsed['comment']
+        if note and note != last_note:
+            out.append(note)
+        last_note = note or None
+        out.append(parsed['rule'])
+    return out
+
+
 def format_breakdown(breakdown):
     parts = [f'{k}={v}' for k, v in breakdown.items() if v is not None]
     return '! Breakdown: ' + ', '.join(parts)
@@ -268,7 +294,7 @@ def write_dist(filename, title, description, rules, breakdown):
     )
     text = header.strip() + '\n\n'
     if rules:
-        text += '\n'.join(rules) + '\n'
+        text += '\n'.join(dist_lines(rules)) + '\n'
     changed = write_stable(os.path.join(DIST_DIR, filename), text)
     print(f'  Built dist: {filename} ({count} rules){"" if changed else ", unchanged"}')
 

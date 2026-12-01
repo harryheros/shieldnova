@@ -2,8 +2,8 @@
 # Author: Harry (https://github.com/harryheros)
 # Homepage: https://github.com/harryheros/shieldnova
 # License: CC BY-NC-SA 4.0
-# Built: 2026-11-30 10:59:10 UTC
-# Total: 1374
+# Built: 2026-12-01 00:39:50 UTC
+# Total: 1369
 
 HOST-SUFFIX,google-analytics.com,reject
 HOST-SUFFIX,googletagmanager.com,reject
@@ -1205,7 +1205,6 @@ HOST-SUFFIX,cryptobara.com,reject
 HOST-SUFFIX,cryptoloot.pro,reject
 HOST-SUFFIX,cryptonoter.com,reject
 HOST-SUFFIX,datasecu.download,reject
-HOST-SUFFIX,dekoder.ws,reject
 HOST-SUFFIX,devphp.org.ua,reject
 HOST-SUFFIX,directprimal.com,reject
 HOST-SUFFIX,dontbeevils.de,reject
@@ -1241,7 +1240,6 @@ HOST-SUFFIX,jqwww.download,reject
 HOST-SUFFIX,js.nahnoji.cz,reject
 HOST-SUFFIX,jscdndel.com,reject
 HOST-SUFFIX,jscoinminer.com,reject
-HOST-SUFFIX,kinokongo.cc,reject
 HOST-SUFFIX,lags.win,reject
 HOST-SUFFIX,laserveradedomaina.com,reject
 HOST-SUFFIX,lightminer.co,reject
@@ -1313,7 +1311,6 @@ HOST-SUFFIX,tulip18.com,reject
 HOST-SUFFIX,verifier.live,reject
 HOST-SUFFIX,vkcdnservice.com,reject
 HOST-SUFFIX,vuryua.ru,reject
-HOST-SUFFIX,wallpoper.com,reject
 HOST-SUFFIX,webapi.salamantex.com,reject
 HOST-SUFFIX,webapi.staging.salamantex.com,reject
 HOST-SUFFIX,webmine.cz,reject
@@ -1326,8 +1323,6 @@ HOST-SUFFIX,ws.webcaster.pro,reject
 HOST-SUFFIX,wtm.monitoringservice.co,reject
 HOST-SUFFIX,xmr.cool,reject
 HOST-SUFFIX,zlx.com.br,reject
-HOST-SUFFIX,ddns.net,reject
-HOST-SUFFIX,myeffect.net,reject
 HOST-SUFFIX,hm.baidu.com,reject
 HOST-SUFFIX,hmcdn.baidu.com,reject
 HOST-SUFFIX,nsclick.baidu.com,reject

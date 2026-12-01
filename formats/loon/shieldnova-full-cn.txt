@@ -2,8 +2,8 @@
 # Author: Harry (https://github.com/harryheros)
 # Homepage: https://github.com/harryheros/shieldnova
 # License: CC BY-NC-SA 4.0
-# Built: 2026-11-30 10:59:10 UTC
-# Total: 1374
+# Built: 2026-12-01 00:39:50 UTC
+# Total: 1369
 
 DOMAIN-SUFFIX,google-analytics.com,REJECT
 DOMAIN-SUFFIX,googletagmanager.com,REJECT
@@ -1205,7 +1205,6 @@ DOMAIN-SUFFIX,cryptobara.com,REJECT
 DOMAIN-SUFFIX,cryptoloot.pro,REJECT
 DOMAIN-SUFFIX,cryptonoter.com,REJECT
 DOMAIN-SUFFIX,datasecu.download,REJECT
-DOMAIN-SUFFIX,dekoder.ws,REJECT
 DOMAIN-SUFFIX,devphp.org.ua,REJECT
 DOMAIN-SUFFIX,directprimal.com,REJECT
 DOMAIN-SUFFIX,dontbeevils.de,REJECT
@@ -1241,7 +1240,6 @@ DOMAIN-SUFFIX,jqwww.download,REJECT
 DOMAIN-SUFFIX,js.nahnoji.cz,REJECT
 DOMAIN-SUFFIX,jscdndel.com,REJECT
 DOMAIN-SUFFIX,jscoinminer.com,REJECT
-DOMAIN-SUFFIX,kinokongo.cc,REJECT
 DOMAIN-SUFFIX,lags.win,REJECT
 DOMAIN-SUFFIX,laserveradedomaina.com,REJECT
 DOMAIN-SUFFIX,lightminer.co,REJECT
@@ -1313,7 +1311,6 @@ DOMAIN-SUFFIX,tulip18.com,REJECT
 DOMAIN-SUFFIX,verifier.live,REJECT
 DOMAIN-SUFFIX,vkcdnservice.com,REJECT
 DOMAIN-SUFFIX,vuryua.ru,REJECT
-DOMAIN-SUFFIX,wallpoper.com,REJECT
 DOMAIN-SUFFIX,webapi.salamantex.com,REJECT
 DOMAIN-SUFFIX,webapi.staging.salamantex.com,REJECT
 DOMAIN-SUFFIX,webmine.cz,REJECT
@@ -1326,8 +1323,6 @@ DOMAIN-SUFFIX,ws.webcaster.pro,REJECT
 DOMAIN-SUFFIX,wtm.monitoringservice.co,REJECT
 DOMAIN-SUFFIX,xmr.cool,REJECT
 DOMAIN-SUFFIX,zlx.com.br,REJECT
-DOMAIN-SUFFIX,ddns.net,REJECT
-DOMAIN-SUFFIX,myeffect.net,REJECT
 DOMAIN-SUFFIX,hm.baidu.com,REJECT
 DOMAIN-SUFFIX,hmcdn.baidu.com,REJECT
 DOMAIN-SUFFIX,nsclick.baidu.com,REJECT

@@ -4,7 +4,7 @@
 ! Homepage: https://github.com/harryheros/shieldnova
 ! License: CC BY-NC-SA 4.0
 ! Profile: Conservative / Compatibility-First
-! Built: 2026-11-15 06:32:05 UTC
+! Built: 2026-12-01 00:39:50 UTC
 ! Total: 59
 ! Breakdown: ads=59, allowlist_removed=0
 
@@ -17,74 +17,133 @@
 ! ============================================================================
 
 ! --- Google / Major Ad Delivery ---
-||googlesyndication.com^                    ! Google AdSense / ad delivery
-||doubleclick.net^                          ! Google DoubleClick ad serving
-||googleadservices.com^                     ! Google Ads conversion and click tracking
-||pagead2.googlesyndication.com^            ! Google AdSense page-level ads
-||adservice.google.com^                     ! Google ad service endpoint
+! Google AdSense / ad delivery
+||googlesyndication.com^
+! Google DoubleClick ad serving
+||doubleclick.net^
+! Google Ads conversion and click tracking
+||googleadservices.com^
+! Google AdSense page-level ads
+||pagead2.googlesyndication.com^
+! Google ad service endpoint
+||adservice.google.com^
 
 ! --- Programmatic / DSP / SSP ---
-||adnxs.com^                                ! Xandr/AppNexus ad exchange
-||adsrvr.org^                               ! The Trade Desk ad delivery
-||pubmatic.com^                             ! PubMatic ad exchange
-||rubiconproject.com^                       ! Magnite/Rubicon ad exchange
-||openx.net^                                ! OpenX ad marketplace
-||sharethrough.com^                         ! Sharethrough native ads
-||bidswitch.net^                            ! BidSwitch exchange routing
-||lijit.com^                                ! Sovrn / Lijit ad serving
-||media.net^                                ! Media.net contextual ads
-||serving-sys.com^                          ! Sizmek ad serving
-||casalemedia.com^                          ! Index Exchange ad marketplace
-||indexww.com^                              ! Index Exchange - wrapper
-||33across.com^                             ! 33Across ad exchange
-||smartadserver.com^                        ! Equativ/Smart AdServer
-||yieldmo.com^                              ! Yieldmo ad exchange
-||triplelift.com^                           ! TripleLift native ad exchange
-||sonobi.com^                               ! Sonobi ad exchange
-||emxdgt.com^                               ! EMX Digital ad exchange
-||contextweb.com^                           ! PulsePoint ad exchange
-||adcolony.com^                             ! AdColony mobile ad network
-||vungle.com^                               ! Vungle mobile video ads
-||unityads.unity3d.com^                     ! Unity Ads - mobile ad delivery
-||unityads.unitychina.cn^                   ! Unity Ads China - mobile ad delivery
-||applovin.com^                             ! AppLovin mobile ad network
-||ironsrc.com^                              ! ironSource mobile ad mediation
-||mintegral.com^                            ! Mintegral mobile ad network
-||inmobi.com^                               ! InMobi mobile ad platform
-||chartboost.com^                           ! Chartboost mobile game ads
-||fyber.com^                                ! Fyber mobile ad mediation
-||liftoff.io^                               ! Liftoff mobile ad platform
-||moloco.com^                               ! Moloco mobile ad platform
+! Xandr/AppNexus ad exchange
+||adnxs.com^
+! The Trade Desk ad delivery
+||adsrvr.org^
+! PubMatic ad exchange
+||pubmatic.com^
+! Magnite/Rubicon ad exchange
+||rubiconproject.com^
+! OpenX ad marketplace
+||openx.net^
+! Sharethrough native ads
+||sharethrough.com^
+! BidSwitch exchange routing
+||bidswitch.net^
+! Sovrn / Lijit ad serving
+||lijit.com^
+! Media.net contextual ads
+||media.net^
+! Sizmek ad serving
+||serving-sys.com^
+! Index Exchange ad marketplace
+||casalemedia.com^
+! Index Exchange - wrapper
+||indexww.com^
+! 33Across ad exchange
+||33across.com^
+! Equativ/Smart AdServer
+||smartadserver.com^
+! Yieldmo ad exchange
+||yieldmo.com^
+! TripleLift native ad exchange
+||triplelift.com^
+! Sonobi ad exchange
+||sonobi.com^
+! EMX Digital ad exchange
+||emxdgt.com^
+! PulsePoint ad exchange
+||contextweb.com^
+! AdColony mobile ad network
+||adcolony.com^
+! Vungle mobile video ads
+||vungle.com^
+! Unity Ads - mobile ad delivery
+||unityads.unity3d.com^
+! Unity Ads China - mobile ad delivery
+||unityads.unitychina.cn^
+! AppLovin mobile ad network
+||applovin.com^
+! ironSource mobile ad mediation
+||ironsrc.com^
+! Mintegral mobile ad network
+||mintegral.com^
+! InMobi mobile ad platform
+||inmobi.com^
+! Chartboost mobile game ads
+||chartboost.com^
+! Fyber mobile ad mediation
+||fyber.com^
+! Liftoff mobile ad platform
+||liftoff.io^
+! Moloco mobile ad platform
+||moloco.com^
 
 ! --- Retargeting / Content Ads ---
-||criteo.com^                               ! Criteo retargeting ads
-||criteo.net^                               ! Criteo ad delivery
-||taboola.com^                              ! Taboola sponsored content
-||outbrain.com^                             ! Outbrain sponsored content
-||revcontent.com^                           ! RevContent native ads
-||mgid.com^                                 ! MGID native ads
+! Criteo retargeting ads
+||criteo.com^
+! Criteo ad delivery
+||criteo.net^
+! Taboola sponsored content
+||taboola.com^
+! Outbrain sponsored content
+||outbrain.com^
+! RevContent native ads
+||revcontent.com^
+! MGID native ads
+||mgid.com^
 
 ! --- Video / Streaming Ads ---
-||springserve.com^                          ! SpringServe video ad server
-||spotxchange.com^                          ! SpotX video ad exchange
-||spotx.tv^                                 ! SpotX video ad delivery
-||teads.tv^                                 ! Teads video ad platform
+! SpringServe video ad server
+||springserve.com^
+! SpotX video ad exchange
+||spotxchange.com^
+! SpotX video ad delivery
+||spotx.tv^
+! Teads video ad platform
+||teads.tv^
 
 ! --- Audience / Identity for Ads ---
-||quantserve.com^                           ! Quantcast ad targeting
-||scorecardresearch.com^                    ! comScore audience measurement
-||mookie1.com^                              ! Oracle BlueKai / identity for ads
-||rlcdn.com^                                ! LiveRamp ad tech CDN
-||id5-sync.com^                             ! ID5 identity for ads
-||adsymptotic.com^                          ! Ad identity sync
-||crwdcntrl.net^                            ! Lotame audience management
-||bluekai.com^                              ! Oracle BlueKai DMP
-||exelator.com^                             ! Nielsen eXelator DMP
-||eyeota.net^                               ! Eyeota audience data
+! Quantcast ad targeting
+||quantserve.com^
+! comScore audience measurement
+||scorecardresearch.com^
+! Oracle BlueKai / identity for ads
+||mookie1.com^
+! LiveRamp ad tech CDN
+||rlcdn.com^
+! ID5 identity for ads
+||id5-sync.com^
+! Ad identity sync
+||adsymptotic.com^
+! Lotame audience management
+||crwdcntrl.net^
+! Oracle BlueKai DMP
+||bluekai.com^
+! Nielsen eXelator DMP
+||exelator.com^
+! Eyeota audience data
+||eyeota.net^
 
 ! --- Pop-under / Interstitial Ad Networks ---
-||popads.net^                               ! PopAds pop-under network
-||popcash.net^                              ! PopCash pop-under network
-||propellerads.com^                         ! PropellerAds pop-under / push ads
+! PopAds pop-under network
+||popads.net^
+! PopCash pop-under network
+||popcash.net^
+! PropellerAds pop-under / push ads
+||propellerads.com^
 
 ! blocking can break product pages and checkout on Amazon-owned sites.

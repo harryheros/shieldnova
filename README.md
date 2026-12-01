@@ -2,7 +2,7 @@
 
 > Compatibility-first domain filter lists for privacy, ad blocking and security.
 
-[![Version](https://img.shields.io/badge/version-v2.2.3-blue.svg)](https://github.com/harryheros/shieldnova/releases)
+[![Version](https://img.shields.io/badge/version-v2.2.4-blue.svg)](https://github.com/harryheros/shieldnova/releases)
 [![License](https://img.shields.io/badge/license-CC%20BY--NC--SA%204.0-blue.svg)](#license)
 [![Weekly update](https://github.com/harryheros/shieldnova/actions/workflows/update.yml/badge.svg)](https://github.com/harryheros/shieldnova/actions/workflows/update.yml)
 
@@ -39,14 +39,15 @@ Other apps:
 https://raw.githubusercontent.com/harryheros/shieldnova/main/formats/<app>/shieldnova-full.txt
 ```
 
-`dist/` holds the AdGuard-format lists, which most filtering software reads. `formats/` has ready-made files for six apps; `<app>` is the folder name: `adguard`, `clash`, `surge`, `shadowrocket`, `loon` or `quantumultx`.
+`dist/` holds the AdGuard-format lists, which most filtering software reads, with each rule's note on the line above it. `formats/` has ready-made files for six apps; `<app>` is the folder name: `adguard`, `clash`, `surge`, `shadowrocket`, `loon` or `quantumultx`.
 
 ## Why ShieldNova
 
 One rule where one rule suffices. Where other lists add hundreds of subdomains of one tracker, ShieldNova blocks the domain once, with a note:
 
 ```text
-||actonservice.com^                       ! Act-On - marketing automation tracking
+! Act-On - marketing automation tracking
+||actonservice.com^
 ```
 
 | | ShieldNova | Typical aggregated lists |

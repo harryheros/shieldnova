@@ -3,6 +3,30 @@
 Releases, newest first. The weekly threat-intelligence refreshes are listed
 in [dist/updates.md](./dist/updates.md).
 
+## 2.2.4 (2026-12-01)
+
+- **The `dist/` lists work in AdGuard Home and AdGuard DNS**: every rule
+  carried its note on the same line (`||a.com^   ! tracker`). Blockers
+  read a whole line as one rule and treat only a line that starts with `!`
+  as a comment, so AdGuard Home and AdGuard DNS took the note as part of
+  the rule, which then never matched: the recommended lists loaded with
+  their full rule count but blocked nothing there. Each note now goes on
+  its own line above its rule (rules in a row with the same note share
+  one). The URLs are unchanged. `formats/` and DNSNova were not affected.
+- **No more whole-domain blocks from URL rules**: adblock-nocoin-list
+  blocks a few URLs on ordinary services, such as `||ddns.net^*=ws://`
+  (mining proxies on No-IP's dynamic DNS). The fetcher cut such rules at
+  the `^` and blocked the whole domain: `ddns.net` and `myeffect.net`
+  (every No-IP user's host name), `kinokongo.cc`, `wallpoper.com` and
+  `dekoder.ws`. Rules with a path after the `^` are now left out, and the
+  five domains are removed.
+- **Public suffixes are never blocked**: names under which anyone can
+  register or get a host name (`com.cn`, `ddns.net`, `github.io`, from the
+  Public Suffix List, MPL-2.0) are dropped from every feed, and the
+  false-positive gate fails a build that contains one.
+- New tests: `scripts/test_dist_format.py`, `scripts/test_threat_parsing.py`
+  (both run in CI).
+
 ## 2.2.3 (2026-11-15)
 
 - **abuse.ch terms**: abuse.ch's Terms of Use (last updated 2026-10-21)

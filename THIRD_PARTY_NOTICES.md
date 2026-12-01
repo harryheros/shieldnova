@@ -47,6 +47,14 @@ ShieldNova does not and cannot relicense that data.
 - **License:** MIT License. As with nocoin, the upstream MIT terms continue to
   govern these entries; they are not relicensed under ShieldNova's terms.
 
+### Public Suffix List (publicsuffix.org)
+- **Used for:** recognising public suffixes (`com.cn`, `ddns.net`,
+  `github.io`), which no ShieldNova list may block; `scripts/_psl.py` reads it
+- **File:** `third_party/public_suffix_list.dat`, unmodified (source and
+  version in `third_party/README.md`)
+- **License:** [Mozilla Public License 2.0](https://mozilla.org/MPL/2.0/).
+  The file is not part of any list ShieldNova publishes.
+
 > The license identifications above reflect each project's stated license at the
 > time of writing. They are not legal advice. Verify the current LICENSE file in
 > each upstream repository before relying on it; upstream terms can change.

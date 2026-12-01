@@ -24,6 +24,7 @@ CONFIG   = ROOT / 'config' / 'critical_domains.json'
 
 # Shared AdGuard rule matcher — see scripts/_common.py
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import _psl
 from _common import RULE_RE as _ADGUARD_RE  # noqa: E402
 
 
@@ -179,6 +180,13 @@ def run_checks(blocked: dict[str, set[str]], cfg: dict) -> int:
                     f'  [TIER-2 ROOT] {hit!r} ({description} root domain blocked) in {filename}'
                 )
                 violations += 1
+
+        # ── Public suffixes: a rule would block everyone under it ─────────
+        for hit in sorted(d for d in domains if _psl.is_public_suffix(d)):
+            file_violations.append(
+                f'  [PUBLIC SUFFIX] {hit!r} (every name under it would be blocked) in {filename}'
+            )
+            violations += 1
 
         for msg in file_violations:
             print(msg)
