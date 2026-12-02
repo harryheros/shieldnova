@@ -4,7 +4,7 @@
 ! Homepage: https://github.com/harryheros/shieldnova
 ! License: CC BY-NC-SA 4.0
 ! Profile: Conservative / Compatibility-First
-! Built: 2026-12-01 01:17:54 UTC
+! Built: 2026-12-02 15:23:18 UTC
 ! Total: 1202
 ! Breakdown: phishing=500, malware=500, cryptojacking=202, deduped_total=1202, allowlist_removed=0
 
@@ -25,111 +25,8 @@
 ! are NOT blocked. Many users rely on them for home server remote access.
 ! Many forums and download sites use them for legitimate links.
 
-! --- Auto-fetched from phishing_database (2026-11-15) ---
-! auto: phishing_database
-||365oko.com^
-||9jsbj9h.xxoht18.cn^
-||a9684791.bmed12.shop^
-||abn.app-list-97197.casa^
-||acc0.unt-help.com^
-||account-update.amazon.co.jp.anbvouiytcvbm13uyt.tokyo^
-||agendadefenders.buzz^
-||anshuldalua.com^
-||aqua-denyse-30.tiiny.site^
-||askmyvet.com.au^
-||aslmentors.com^
-||att-02-07-2025.typedream.app^
-||att-107078.weeblysite.com^
-||att-108217.weeblysite.com^
-||att-yahoo-mail-107029.square.site^
-||bafybeicwmvnfhbxxziorz64m6yjg3k7x5sexz7rigzckixjbkxgfrmrxri.ipfs.dweb.link^
-||bafybeidhs5exphtww5uirikj2hilblnshvijjml64x6dyldu3ddobwldcm.ipfs.dweb.link^
-||bafybeiek47vwscpdulfuo5lyzzs4sruvpmaqohanmf2cfxzz7ig3zv5ese.ipfs.dweb.link^
-||bet63ss.com^
-||bitlink.gg^
-||blessmore.000webhostapp.com^
-||branponders.com^
-||btbroadband-106742.weeblysite.com^
-||caixa.homelogin.ga^
-||ccptacna.org.pe^
-||cgginc.duckdns.org^
-||cj94899.tw1.ru^
-||claimskinz-nowg4.cf^
-||coilnbasselogiin.godaddysites.com^
-||com-portal.info^
-||dakuql.gulfhirings.com^
-||dev-pmplokijjh.pantheonsite.io^
-||dev-po09876.pantheonsite.io^
-||domain-skip-aur7.surge.sh^
-||dowasenybu.duckdns.org^
-||ecologic.ky^
-||epolead.com^
-||esgmanutencaoehidraulica.com.br^
-||facebook-checkpoint-policy-violation-social-network48.ml^
-||facebookcolor5.pubguc.world^
-||fakty24wmiesice.eu^
-||faktynazywo24.eu^
-||fervent-khayyam.45-88-108-231.plesk.page^
-||firstcapitalgym.org^
-||flaexpr.cc^
-||flde-1lity.cyou^
-||frcaracoltv.hs-sites-eul.comcarla-burllngtonchamber.marciojs.com.br^
-||gguor.by^
-||goldenstarkos.gr^
-||greathealthtoday.net^
-||grup-ewetante18.duckdns.org^
-||heartsmud.com^
-||hiknet.webnode.com^
-||hotelamrevergreen.com^
-||imtokentprov2.com^
-||investors.spotify.com.sg5.wuush.us.kg^
-||jayanathbucket1.s3.eu-de.cloud-object-storage.appdomain.cloud^
-||join-group-wa.duckdns.org^
-||jp-amazon.s-8.top^
-||jppost-ku.top^
-||jwidchy.wix.com.usrfiles.com^
-||kingjohnsontransportation.com^
-||log-post.atwebpages.com^
-||loginmlcrosoftonline365.tatacommunications.com.parkettaaruhaz.hu^
-||mail.customers-web.business-minagne.com^
-||mail.siurgd.c505.net^
-||mailer.ingenova.com.au^
-||marketplace-item-details-67459198.zya.me^
-||maticchainconnect.com^
-||memorablevied.tk^
-||metamaskdesk.info^
-||minhquan.pages.net.br^
-||mlcrosoftofflce.hopto.org^
-||mobile.free.fr-moncompte.c1700552.ferozo.com^
-||mobile.pages-com-help.0rgkdwx0er-yjr3ow2zz41m.p.runcloud.link^
-||mobilefb-wpmxlp9m.88live.tv^
-||mtiglobal.co.id^
-||my-business-106320-104630.square.site^
-||nngrz.blogspot.fi^
-||off-85607385.emergencychemstore.com^
-||okeq.xyz^
-||opuzx.vestusiab.com^
-||paulettemitts.com^
-||paypaldesign.com^
-||posts-c0rh79k3l7.filmisches-berlin.de^
-||praticidadesegurancasempre.club^
-||publicspeakingcoursesinsingapore.com^
-||refined-tiger-gigantic.on-fleek.app^
-||reloadsyncpages.xyz^
-||rn.iie-uran.ru^
-||rsi.com.ua^
-||rust-moose-5918.typedream.app^
-||rvw-fb-92379871.ezstreet.lt^
-||sangahqw1.ultimatefreehost.in^
-||tslconsultores.es^
-||whats-zrx.vip^
-||whatsaap.xyz^
-||zihemedia.com^
-
 ! --- Auto-fetched from phishing_database (2026-11-16) ---
 ! auto: phishing_database
-||09348540.hostfree.pw^
-||1stepdatabase.com^
 ||3guq.sap29233fk.cc^
 ||4f14be19-bb79-4f90-9a9a-fbbeb5c29cfa.usrfiles.com^
 ||67c632aa.ilekdfjcxm.shop^
@@ -537,6 +434,109 @@
 ||wap.horrorguerrero.com^
 ||whats-ls.vip^
 ||www-papycha.fr^
+
+! --- Auto-fetched from phishing_database (2026-12-02) ---
+! auto: phishing_database
+||102rota.ru^
+||2irh7ednaidx.qwrk.my.id^
+||5819cec9.ribchk.com.cn^
+||797alg.com^
+||85ynhs.sbs^
+||9ae8d.hidrorural.pt^
+||a0644609.xsph.ru^
+||aavev3lr.com^
+||abn.app-list-77199.casa^
+||absxomail.cf^
+||access-cancellation-device-help.com^
+||account-update-services.jmyhtncf3rl1nlfa2gjpga.xyz^
+||adoring-diffie.198-23-207-203.plesk.page^
+||albums-28291265.nemsawy.com^
+||alert.roninsupport.info^
+||alertsmobile365online.com^
+||alisahotelhanoi.com^
+||allemaalvoor-e7da82.ingress-comporellon.ewp.live^
+||amakaclosets.com^
+||anaozn.jfdz6.com^
+||anpfxugzmv.duckdns.org^
+||anthonymangun.co^
+||app-bradtke.2qfm7vwrxf-eqg355okm3xn.p.temp-site.link^
+||appare-izumiotsu.com^
+||apptrustwallet.com^
+||assoslevelcheck.x24hr.com^
+||assumptive-methods.000webhostapp.com^
+||att-mail-login-101056.square.site^
+||authenticatordapp.sbs^
+||b206p.xyz^
+||bafybeibnkcf3t5gnn73ws6mzy3ntctlha4dzc6wkkhrzypck6uzdth37pm.ipfs.dweb.link^
+||bashir-sons.com^
+||bexbank.com.br^
+||bh8bdhu.qwo231sdx.club^
+||bpydfhtbwttekweynfjbgthigfahugrgdzqngagb.66ghz.com^
+||brand.media-center-studio.com^
+||brookfallgroup.com^
+||change-password.webaccess-alerts.net^
+||chiiroba.net^
+||cloud-api-office2.duckdns.org^
+||codashop27qt.forumz.info^
+||com-8q3p.xin^
+||compreemcasa.com.br^
+||consielsa.com.ec^
+||corporacion-desguridad-deti.mx^
+||dfhaa.blogspot.fi^
+||dishub.kalbarprov.go.id^
+||edulink.ac.ke^
+||estetik.com.tr^
+||euwleague0flegends-psyops-orb-2020free.000webhostapp.com^
+||fbcom-30932019.intertrans-inc.com^
+||festive-chaum.66-29-142-70.plesk.page^
+||fidelityworkplacekt.click^
+||fmybh.blogspot.fi^
+||forkgalicialne.ourgal1ci4logc.repl.co^
+||greenlionsrilanka.com^
+||halifax.co.uk.app-review-8932.info^
+||hidepost-omheiytl.provenzaparrucchieri.it^
+||home-server-sicurezza.com^
+||huntington-secure.serveirc.com^
+||instagram-webclient.de^
+||instylestories.be^
+||kaek.dermals.org^
+||kariburesidency.com^
+||kofmobile.com^
+||krc28.cc^
+||kyppsworld.com.br^
+||lloyds.business.online.gb.verifyff.newtownremembers.co.uk^
+||loc-iapplemx.com^
+||lock7.caixabank.es.dataclients.seguroservico.conectioncaixabanknow.omaispositivo.com.br^
+||login-faxplus-outlook.com^
+||m-instagram.duckdns.org^
+||mail.westpac98.duckdns.org^
+||manageaccounti.servehttp.com^
+||mantanetwork.prd.on-fleek.net^
+||mms-vocal.godaddysites.com^
+||mystandtrustonline.com^
+||newbrushwork.click^
+||nhyt1.godaddysites.com^
+||office365.outlook.us^
+||ogilvyalbaniaonline.com^
+||online.deny-auth13.com^
+||online1bancolom.online1bancolom.repl.co^
+||orange.10web.site^
+||pghlpstacctrcvry.000webhostapp.com^
+||practical-swirles.45-33-10-134.plesk.page^
+||pramuka-virall.duckdns.org^
+||pub-b2c2b8b89c5b430aa0c4d7e21c7cc5d7.r2.dev^
+||pub-ea79c93ce4e948828248b3d77591e478.r2.dev^
+||qemwmbjvxwa0wjtjz5t.vision-bqtt.com^
+||quartier.com.ar^
+||rappel-routiere-gov.com^
+||ravihospitals.com^
+||regiobank.ing-betaalwijze.com^
+||revolution-admin-1000200301234567891023456789101280.tk^
+||sejaura.com^
+||sergiomarshall.com^
+||serviceskw.hair^
+||sheeeshesshh.top^
+||synergywebfront.com^
 ! ============================================================================
 ! ShieldNova - Security / Malware
 ! Malware distribution infrastructure with ZERO legitimate use cases.
@@ -559,93 +559,8 @@
 ! Somoto - PUP/adware distribution
 ||somoto.com^
 
-! --- Auto-fetched from threatfox (2026-11-02) ---
-! auto: threatfox
-||cordo.archi^
-||dekaprogetti.com^
-||diannevenetta.com^
-||drjanetlittlespeaks.com^
-||drone.hiphop^
-||dxrhigh.forum^
-||epsteleco.com^
-||esoftwareupdates.com^
-||fashiontrendybd.com^
-||gravyblicus.com^
-||hochk.se^
-||hockeysmall.com^
-||iatms-eg.org^
-||jahazigraphics.co.ke^
-||kastouncollins.info^
-||kim88.world^
-||livialiverani.it^
-||megamixindustria.com.br^
-||openarquitectos.com^
-||padarobuildersinc.com^
-||pakearn.pk^
-||pittsburghcontingency.org^
-||processdec.com^
-||pwsh.ws^
-||redjaxfire.com^
-||skinlandaestheticclinic.com^
-||sunrisegolf.com^
-||techtifiedsolutions.com^
-||texapelfabrics.com^
-||thegoodelectric.com^
-||themanestudiopa.com^
-||vivid-flicker-anvil-creoen.pro^
-||westtherr.com^
-||www.9adhity.com^
-||www.altacorporacion.com^
-||www.build-graphic.com^
-||www.ecopestcontrolperth.com.au^
-||www.gruppoiuliano.it^
-||www.nickbrownart.net^
-||www.viaggidiffusi.com^
-||youtogs.com^
-
-! --- Auto-fetched from urlhaus (2026-11-09) ---
-! auto: urlhaus
-||6ae7d77987027fb6113ab10c.imgix.net^
-||anvil13.com^
-||argon-client.com^
-||crm.lanhsin.eu^
-||cube-60.com^
-||lake-90.com^
-||pub-45a83f302a1943ed8d62418c2af947ef.r2.dev^
-||quill-95.com^
-||schemaleap1.com^
-
 ! --- Auto-fetched from threatfox (2026-11-09) ---
 ! auto: threatfox
-||4bng6wh7.esmaymedia.com^
-||agenciavecina.org^
-||apkprox.com^
-||ark-me.com^
-||avarani.us^
-||barviola.it^
-||bctechnol.com^
-||brpharmaceuticals.uk^
-||buynet.digital^
-||c2s9xs3f.levoya.store^
-||cehocihit.com^
-||cmdatabase.com^
-||coachshanti.com^
-||davinci-cc.com^
-||eragam.in^
-||evalueight.ai^
-||evil.ritademo.io.vn^
-||falconwarriorstkd.com^
-||fancyparivahan.in.net^
-||fantasy-parc.fr^
-||fastcrimescenecleanupchicago.com^
-||freecasinogift.com^
-||gorillagaz.com^
-||hakel.info^
-||infinitycine.online^
-||ki.amanbet99.net^
-||knossosdiagnosis.gr^
-||kurahaastudios.com^
-||leyka.store^
 ||linkkedin.life^
 ||louismagicien.be^
 ||lumare.com.tr^
@@ -824,19 +739,14 @@
 ! --- Auto-fetched from urlhaus (2026-11-23) ---
 ! auto: urlhaus
 ||allegro.wicreset.pl^
-||antibotchecker.pro^
-||bloombertrading.com^
 ||bonboncraft.com^
 ||boramar.es^
 ||bosfiles.net^
 ||dashijie2026.oss-ap-southeast-7.aliyuncs.com^
 ||donutsmpclient.net^
-||fcitantibot.pro^
 ||ftp.vietnam852.com^
 ||havenleaf3.com^
 ||hll912-1484535448.cos.ap-hongkong.myqcloud.com^
-||kafeprog7.com^
-||kkam.download^
 ||meadow-facet.com^
 ||mm2027.oss-cn-hangzhou.aliyuncs.com^
 ||outline-willow.com^
@@ -902,16 +812,12 @@
 ||aceovercomers.screenconnect.com^
 ||amcchina.com^
 ||busybox.net^
-||checkinidadd.com^
 ||codeberg.org^
 ||elwqelwqele.duckdns.org^
 ||ern-register.de^
 ||ern-system.de^
-||globaloneassist.com^
 ||hhautoinvestment.co.tz^
 ||ilangademolition.co.za^
-||importexportsgenius.com^
-||ipfs.filebase.io^
 ||k.vietnam852.com^
 ||kommunal-vergabe.de^
 ||lvr-system.de^
@@ -921,16 +827,12 @@
 ||post-49.com^
 ||pub-37f3a615586d47f4996e932bf6df7670.r2.dev^
 ||pub-9f713b44098e49fc88246a955a24dd58.r2.dev^
-||qqqwww2222222.tos-cn-shanghai.volces.com^
 ||render-96.com^
 ||reshow35.com^
 ||runeliteplus.net^
 ||runewild.org^
 ||scope68.com^
 ||screenconnect.pro^
-||sear-baustoffe.de^
-||sear-recycling.de^
-||sear-stahl.de^
 ||spaceware.to^
 ||static.filecr.com^
 ||studiogioeli.it^
@@ -940,13 +842,8 @@
 ||tk-1500200614.cos.ap-guangzhou.myqcloud.com^
 ||trek40.com^
 ||tribot.co.uk^
-||tunnel-latest.cc^
 ||updpkg.net^
 ||vergabe-zentral.de^
-||wehrbedarf.de^
-||wehrvergabe.de^
-||www.wehrbedarf.de^
-||www.wehrvergabe.de^
 
 ! --- Auto-fetched from threatfox (2026-11-30) ---
 ! auto: threatfox
@@ -988,14 +885,11 @@
 ! --- Auto-fetched from urlhaus (2026-12-01) ---
 ! auto: urlhaus
 ||4seasonsfloor.screenconnect.com^
-||dx.fixlow.shop^
-||dxx.fixlow.shop^
 ||files.trade4rex.com^
 ||fluxtrion.info^
 ||hp.kiptip.icu^
 ||kittycraftplugins.net^
 ||sugarfreedcupcake.co.za^
-||watchwithme.io^
 
 ! --- Auto-fetched from threatfox (2026-12-01) ---
 ! auto: threatfox
@@ -1090,6 +984,112 @@
 ||wxtencent.com^
 ||y.ibt44.net^
 ||zambeziz.com^
+
+! --- Auto-fetched from urlhaus (2026-12-02) ---
+! auto: urlhaus
+||adcentral.com.mx^
+||antimalwarediagnostics.st^
+||balladquartz.com^
+||chhp.ekkere.icu^
+||chp.ekkere.icu^
+||dd.kiptip.icu^
+||dhl-paketstatus.de^
+||dogedrop.fun^
+||fern46.com^
+||files.kaiten.ru^
+||firo.to^
+||genddos.st^
+||hand.genddos.st^
+||hgftuhfugefrkypkpadj.supabase.co^
+||immortaldefense.biz^
+||ios.qnios.cn^
+||jeff-davis1.screenconnect.com^
+||kplks.hypstok.info^
+||kplkss.hypstok.info^
+||linenquill.com^
+||polyproto.org^
+||pub-ef44c35b13984ebc836b5bb28bb93c95.r2.dev^
+||satinmaple4.com^
+||secure-webrez.com^
+||swapshome.com^
+||tunnel-release.sbs^
+||webrezpro.me^
+||ymbbbklz4w24ikhj.public.blob.vercel-storage.com^
+
+! --- Auto-fetched from threatfox (2026-12-02) ---
+! auto: threatfox
+||56xbr.com.br^
+||88bet-t1.com^
+||aceitnow.com^
+||allengaels.com^
+||americcorp.net^
+||apascholar.com^
+||applymilaninstitute.com^
+||aryalalexsh.com^
+||asset-trades.com^
+||bandar1.org^
+||bandi4d.org^
+||beagrinn.za.com^
+||blmdiscount.com^
+||bookingsupport.online^
+||brglesitta.com^
+||brno.me^
+||camelotparkbakersfield.com^
+||catalystleader.net^
+||chitownpublishing.com^
+||conhosst.com^
+||corrdesa.co.uk^
+||d4.bakso018.org^
+||dallatorrevaldinon.it^
+||dezword.com^
+||dfghdfhg.com^
+||dozeindustrie.com^
+||egtfoundation.org^
+||feonn.com^
+||fischgehoertzumleben.de^
+||ftwealthmgt.com^
+||golf-matters.com^
+||hadujaza.com^
+||hubet7799.biz^
+||karaoke.subaupgrade.info^
+||kkudndkwatnfevcaqeefytqnh.top^
+||kubet66.com^
+||l.jot4d.org^
+||lc5jg8n3.bulancahaya.com^
+||lucamancuso.it^
+||m.572truvabet.com^
+||mairiededourtenga.bf^
+||maxgreen.in^
+||mundotravelsm.com^
+||nce-college.com^
+||ns1.asurances.lu^
+||p.bakso018.org^
+||papm-gmbh.com^
+||portlandcor.fun^
+||rankshift.cfd^
+||rapidfinact.com^
+||revistawam.com^
+||royal558.casino^
+||sbaanews.id^
+||securequoteme.com^
+||senegalameublement.com^
+||shermango.com^
+||softcloud.digital^
+||stratpringl.com^
+||sumanengineering.com^
+||test.dnslogger.site^
+||tetafup.com^
+||thecoolwhpos.de^
+||tomboogerd.nl^
+||tooltaps.com^
+||ufaufarew1.org^
+||updatemicrotok.online^
+||vin-tus07.mom^
+||voxuv.com^
+||wc-llttcc.ddnsking.com^
+||wc-ltc.ddns.net^
+||www.english-teachers.it^
+||www.vortexnode.kdns.fr^
 ! ============================================================================
 ! ShieldNova - Security / Cryptojacking
 ! Conservative blocklist for well-known browser mining infrastructure.

@@ -4,8 +4,7 @@
 
 ## 2026-12-01
 
-- Threat intelligence refreshed (+200 new, -203 retired)
-- Total rules: -8
+- Threat intelligence refreshed (+200 new, -200 retired)
 - ✓ Release validation: passed
 
 ---

@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-01 01:17:44 UTC",
+  "fetched_at": "2026-12-02 15:23:07 UTC",
   "dry_run": false,
   "policy": {
     "max_per_source": 250,
@@ -10,36 +10,36 @@
   "sources": {
     "urlhaus": {
       "status": "ok",
-      "raw": 115,
-      "platform_skipped": 13619,
+      "raw": 118,
+      "platform_skipped": 14144,
       "platform_skipped_by_apex": {
-        "raw.githubusercontent.com": 9642,
-        "github.com": 3946,
-        "gitlab.com": 17,
-        "pages.dev": 2,
-        "drive.google.com": 7,
-        "cloudapp.azure.com": 5
+        "raw.githubusercontent.com": 10090,
+        "github.com": 4026,
+        "pages.dev": 6,
+        "gitlab.com": 16,
+        "cloudapp.azure.com": 5,
+        "drive.google.com": 1
       },
       "public_suffix_skipped": [],
-      "new": 9
+      "new": 28
     },
     "threatfox": {
       "status": "ok",
-      "raw": 1448,
-      "platform_skipped": 8,
+      "raw": 1921,
+      "platform_skipped": 40,
       "platform_skipped_by_apex": {
-        "pages.dev": 3,
-        "telegram.org": 1,
+        "pastebin.com": 2,
         "t.me": 1,
+        "vercel.app": 20,
+        "pages.dev": 7,
+        "github.com": 6,
+        "netlify.app": 1,
         "cloudapp.azure.com": 1,
         "amazonaws.com": 1,
         "azurefd.net": 1
       },
-      "public_suffix_skipped": [
-        "deals-softball.at.ply.gg",
-        "plqoj8czwx.localto.net"
-      ],
-      "new": 91
+      "public_suffix_skipped": [],
+      "new": 72
     },
     "nocoin": {
       "status": "ok",
@@ -149,8 +149,8 @@
   "targets": {
     "malware": {
       "evicted_age": 0,
-      "evicted_not_in_feed": 26,
-      "evicted_fifo": 74,
+      "evicted_not_in_feed": 22,
+      "evicted_fifo": 78,
       "liveness_checked_sources": [
         "urlhaus"
       ],
@@ -159,7 +159,7 @@
     },
     "cryptojacking": {
       "evicted_age": 0,
-      "evicted_not_in_feed": 3,
+      "evicted_not_in_feed": 0,
       "evicted_fifo": 0,
       "liveness_checked_sources": [
         "nocoin"
@@ -179,5 +179,5 @@
     }
   },
   "total_added": 200,
-  "total_removed": 203
+  "total_removed": 200
 }

@@ -15,109 +15,7 @@
 ! NOTE: URL shorteners (adf.ly, shorte.st, bit.do, etc.) are NOT blocked.
 ! Many forums and download sites use them for legitimate links.
 
-! --- Auto-fetched from phishing_database (2026-11-15) ---
-||365oko.com^                               ! auto: phishing_database
-||9jsbj9h.xxoht18.cn^                       ! auto: phishing_database
-||a9684791.bmed12.shop^                     ! auto: phishing_database
-||abn.app-list-97197.casa^                  ! auto: phishing_database
-||acc0.unt-help.com^                        ! auto: phishing_database
-||account-update.amazon.co.jp.anbvouiytcvbm13uyt.tokyo^! auto: phishing_database
-||agendadefenders.buzz^                     ! auto: phishing_database
-||anshuldalua.com^                          ! auto: phishing_database
-||aqua-denyse-30.tiiny.site^                ! auto: phishing_database
-||askmyvet.com.au^                          ! auto: phishing_database
-||aslmentors.com^                           ! auto: phishing_database
-||att-02-07-2025.typedream.app^             ! auto: phishing_database
-||att-107078.weeblysite.com^                ! auto: phishing_database
-||att-108217.weeblysite.com^                ! auto: phishing_database
-||att-yahoo-mail-107029.square.site^        ! auto: phishing_database
-||bafybeicwmvnfhbxxziorz64m6yjg3k7x5sexz7rigzckixjbkxgfrmrxri.ipfs.dweb.link^! auto: phishing_database
-||bafybeidhs5exphtww5uirikj2hilblnshvijjml64x6dyldu3ddobwldcm.ipfs.dweb.link^! auto: phishing_database
-||bafybeiek47vwscpdulfuo5lyzzs4sruvpmaqohanmf2cfxzz7ig3zv5ese.ipfs.dweb.link^! auto: phishing_database
-||bet63ss.com^                              ! auto: phishing_database
-||bitlink.gg^                               ! auto: phishing_database
-||blessmore.000webhostapp.com^              ! auto: phishing_database
-||branponders.com^                          ! auto: phishing_database
-||btbroadband-106742.weeblysite.com^        ! auto: phishing_database
-||caixa.homelogin.ga^                       ! auto: phishing_database
-||ccptacna.org.pe^                          ! auto: phishing_database
-||cgginc.duckdns.org^                       ! auto: phishing_database
-||cj94899.tw1.ru^                           ! auto: phishing_database
-||claimskinz-nowg4.cf^                      ! auto: phishing_database
-||coilnbasselogiin.godaddysites.com^        ! auto: phishing_database
-||com-portal.info^                          ! auto: phishing_database
-||dakuql.gulfhirings.com^                   ! auto: phishing_database
-||dev-pmplokijjh.pantheonsite.io^           ! auto: phishing_database
-||dev-po09876.pantheonsite.io^              ! auto: phishing_database
-||domain-skip-aur7.surge.sh^                ! auto: phishing_database
-||dowasenybu.duckdns.org^                   ! auto: phishing_database
-||ecologic.ky^                              ! auto: phishing_database
-||epolead.com^                              ! auto: phishing_database
-||esgmanutencaoehidraulica.com.br^          ! auto: phishing_database
-||facebook-checkpoint-policy-violation-social-network48.ml^! auto: phishing_database
-||facebookcolor5.pubguc.world^              ! auto: phishing_database
-||fakty24wmiesice.eu^                       ! auto: phishing_database
-||faktynazywo24.eu^                         ! auto: phishing_database
-||fervent-khayyam.45-88-108-231.plesk.page^ ! auto: phishing_database
-||firstcapitalgym.org^                      ! auto: phishing_database
-||flaexpr.cc^                               ! auto: phishing_database
-||flde-1lity.cyou^                          ! auto: phishing_database
-||frcaracoltv.hs-sites-eul.comcarla-burllngtonchamber.marciojs.com.br^! auto: phishing_database
-||gguor.by^                                 ! auto: phishing_database
-||goldenstarkos.gr^                         ! auto: phishing_database
-||greathealthtoday.net^                     ! auto: phishing_database
-||grup-ewetante18.duckdns.org^              ! auto: phishing_database
-||heartsmud.com^                            ! auto: phishing_database
-||hiknet.webnode.com^                       ! auto: phishing_database
-||hotelamrevergreen.com^                    ! auto: phishing_database
-||imtokentprov2.com^                        ! auto: phishing_database
-||investors.spotify.com.sg5.wuush.us.kg^    ! auto: phishing_database
-||jayanathbucket1.s3.eu-de.cloud-object-storage.appdomain.cloud^! auto: phishing_database
-||join-group-wa.duckdns.org^                ! auto: phishing_database
-||jp-amazon.s-8.top^                        ! auto: phishing_database
-||jppost-ku.top^                            ! auto: phishing_database
-||jwidchy.wix.com.usrfiles.com^             ! auto: phishing_database
-||kingjohnsontransportation.com^            ! auto: phishing_database
-||log-post.atwebpages.com^                  ! auto: phishing_database
-||loginmlcrosoftonline365.tatacommunications.com.parkettaaruhaz.hu^! auto: phishing_database
-||mail.customers-web.business-minagne.com^  ! auto: phishing_database
-||mail.siurgd.c505.net^                     ! auto: phishing_database
-||mailer.ingenova.com.au^                   ! auto: phishing_database
-||marketplace-item-details-67459198.zya.me^ ! auto: phishing_database
-||maticchainconnect.com^                    ! auto: phishing_database
-||memorablevied.tk^                         ! auto: phishing_database
-||metamaskdesk.info^                        ! auto: phishing_database
-||minhquan.pages.net.br^                    ! auto: phishing_database
-||mlcrosoftofflce.hopto.org^                ! auto: phishing_database
-||mobile.free.fr-moncompte.c1700552.ferozo.com^! auto: phishing_database
-||mobile.pages-com-help.0rgkdwx0er-yjr3ow2zz41m.p.runcloud.link^! auto: phishing_database
-||mobilefb-wpmxlp9m.88live.tv^              ! auto: phishing_database
-||mtiglobal.co.id^                          ! auto: phishing_database
-||my-business-106320-104630.square.site^    ! auto: phishing_database
-||nngrz.blogspot.fi^                        ! auto: phishing_database
-||off-85607385.emergencychemstore.com^      ! auto: phishing_database
-||okeq.xyz^                                 ! auto: phishing_database
-||opuzx.vestusiab.com^                      ! auto: phishing_database
-||paulettemitts.com^                        ! auto: phishing_database
-||paypaldesign.com^                         ! auto: phishing_database
-||posts-c0rh79k3l7.filmisches-berlin.de^    ! auto: phishing_database
-||praticidadesegurancasempre.club^          ! auto: phishing_database
-||publicspeakingcoursesinsingapore.com^     ! auto: phishing_database
-||refined-tiger-gigantic.on-fleek.app^      ! auto: phishing_database
-||reloadsyncpages.xyz^                      ! auto: phishing_database
-||rn.iie-uran.ru^                           ! auto: phishing_database
-||rsi.com.ua^                               ! auto: phishing_database
-||rust-moose-5918.typedream.app^            ! auto: phishing_database
-||rvw-fb-92379871.ezstreet.lt^              ! auto: phishing_database
-||sangahqw1.ultimatefreehost.in^            ! auto: phishing_database
-||tslconsultores.es^                        ! auto: phishing_database
-||whats-zrx.vip^                            ! auto: phishing_database
-||whatsaap.xyz^                             ! auto: phishing_database
-||zihemedia.com^                            ! auto: phishing_database
-
 ! --- Auto-fetched from phishing_database (2026-11-16) ---
-||09348540.hostfree.pw^                     ! auto: phishing_database
-||1stepdatabase.com^                        ! auto: phishing_database
 ||3guq.sap29233fk.cc^                       ! auto: phishing_database
 ||4f14be19-bb79-4f90-9a9a-fbbeb5c29cfa.usrfiles.com^! auto: phishing_database
 ||67c632aa.ilekdfjcxm.shop^                 ! auto: phishing_database
@@ -522,3 +420,105 @@
 ||wap.horrorguerrero.com^                   ! auto: phishing_database
 ||whats-ls.vip^                             ! auto: phishing_database
 ||www-papycha.fr^                           ! auto: phishing_database
+
+! --- Auto-fetched from phishing_database (2026-12-02) ---
+||102rota.ru^                               ! auto: phishing_database
+||2irh7ednaidx.qwrk.my.id^                  ! auto: phishing_database
+||5819cec9.ribchk.com.cn^                   ! auto: phishing_database
+||797alg.com^                               ! auto: phishing_database
+||85ynhs.sbs^                               ! auto: phishing_database
+||9ae8d.hidrorural.pt^                      ! auto: phishing_database
+||a0644609.xsph.ru^                         ! auto: phishing_database
+||aavev3lr.com^                             ! auto: phishing_database
+||abn.app-list-77199.casa^                  ! auto: phishing_database
+||absxomail.cf^                             ! auto: phishing_database
+||access-cancellation-device-help.com^      ! auto: phishing_database
+||account-update-services.jmyhtncf3rl1nlfa2gjpga.xyz^! auto: phishing_database
+||adoring-diffie.198-23-207-203.plesk.page^ ! auto: phishing_database
+||albums-28291265.nemsawy.com^              ! auto: phishing_database
+||alert.roninsupport.info^                  ! auto: phishing_database
+||alertsmobile365online.com^                ! auto: phishing_database
+||alisahotelhanoi.com^                      ! auto: phishing_database
+||allemaalvoor-e7da82.ingress-comporellon.ewp.live^! auto: phishing_database
+||amakaclosets.com^                         ! auto: phishing_database
+||anaozn.jfdz6.com^                         ! auto: phishing_database
+||anpfxugzmv.duckdns.org^                   ! auto: phishing_database
+||anthonymangun.co^                         ! auto: phishing_database
+||app-bradtke.2qfm7vwrxf-eqg355okm3xn.p.temp-site.link^! auto: phishing_database
+||appare-izumiotsu.com^                     ! auto: phishing_database
+||apptrustwallet.com^                       ! auto: phishing_database
+||assoslevelcheck.x24hr.com^                ! auto: phishing_database
+||assumptive-methods.000webhostapp.com^     ! auto: phishing_database
+||att-mail-login-101056.square.site^        ! auto: phishing_database
+||authenticatordapp.sbs^                    ! auto: phishing_database
+||b206p.xyz^                                ! auto: phishing_database
+||bafybeibnkcf3t5gnn73ws6mzy3ntctlha4dzc6wkkhrzypck6uzdth37pm.ipfs.dweb.link^! auto: phishing_database
+||bashir-sons.com^                          ! auto: phishing_database
+||bexbank.com.br^                           ! auto: phishing_database
+||bh8bdhu.qwo231sdx.club^                   ! auto: phishing_database
+||bpydfhtbwttekweynfjbgthigfahugrgdzqngagb.66ghz.com^! auto: phishing_database
+||brand.media-center-studio.com^            ! auto: phishing_database
+||brookfallgroup.com^                       ! auto: phishing_database
+||change-password.webaccess-alerts.net^     ! auto: phishing_database
+||chiiroba.net^                             ! auto: phishing_database
+||cloud-api-office2.duckdns.org^            ! auto: phishing_database
+||codashop27qt.forumz.info^                 ! auto: phishing_database
+||com-8q3p.xin^                             ! auto: phishing_database
+||compreemcasa.com.br^                      ! auto: phishing_database
+||consielsa.com.ec^                         ! auto: phishing_database
+||corporacion-desguridad-deti.mx^           ! auto: phishing_database
+||dfhaa.blogspot.fi^                        ! auto: phishing_database
+||dishub.kalbarprov.go.id^                  ! auto: phishing_database
+||edulink.ac.ke^                            ! auto: phishing_database
+||estetik.com.tr^                           ! auto: phishing_database
+||euwleague0flegends-psyops-orb-2020free.000webhostapp.com^! auto: phishing_database
+||fbcom-30932019.intertrans-inc.com^        ! auto: phishing_database
+||festive-chaum.66-29-142-70.plesk.page^    ! auto: phishing_database
+||fidelityworkplacekt.click^                ! auto: phishing_database
+||fmybh.blogspot.fi^                        ! auto: phishing_database
+||forkgalicialne.ourgal1ci4logc.repl.co^    ! auto: phishing_database
+||greenlionsrilanka.com^                    ! auto: phishing_database
+||halifax.co.uk.app-review-8932.info^       ! auto: phishing_database
+||hidepost-omheiytl.provenzaparrucchieri.it^! auto: phishing_database
+||home-server-sicurezza.com^                ! auto: phishing_database
+||huntington-secure.serveirc.com^           ! auto: phishing_database
+||instagram-webclient.de^                   ! auto: phishing_database
+||instylestories.be^                        ! auto: phishing_database
+||kaek.dermals.org^                         ! auto: phishing_database
+||kariburesidency.com^                      ! auto: phishing_database
+||kofmobile.com^                            ! auto: phishing_database
+||krc28.cc^                                 ! auto: phishing_database
+||kyppsworld.com.br^                        ! auto: phishing_database
+||lloyds.business.online.gb.verifyff.newtownremembers.co.uk^! auto: phishing_database
+||loc-iapplemx.com^                         ! auto: phishing_database
+||lock7.caixabank.es.dataclients.seguroservico.conectioncaixabanknow.omaispositivo.com.br^! auto: phishing_database
+||login-faxplus-outlook.com^                ! auto: phishing_database
+||m-instagram.duckdns.org^                  ! auto: phishing_database
+||mail.westpac98.duckdns.org^               ! auto: phishing_database
+||manageaccounti.servehttp.com^             ! auto: phishing_database
+||mantanetwork.prd.on-fleek.net^            ! auto: phishing_database
+||mms-vocal.godaddysites.com^               ! auto: phishing_database
+||mystandtrustonline.com^                   ! auto: phishing_database
+||newbrushwork.click^                       ! auto: phishing_database
+||nhyt1.godaddysites.com^                   ! auto: phishing_database
+||office365.outlook.us^                     ! auto: phishing_database
+||ogilvyalbaniaonline.com^                  ! auto: phishing_database
+||online.deny-auth13.com^                   ! auto: phishing_database
+||online1bancolom.online1bancolom.repl.co^  ! auto: phishing_database
+||orange.10web.site^                        ! auto: phishing_database
+||pghlpstacctrcvry.000webhostapp.com^       ! auto: phishing_database
+||practical-swirles.45-33-10-134.plesk.page^! auto: phishing_database
+||pramuka-virall.duckdns.org^               ! auto: phishing_database
+||pub-b2c2b8b89c5b430aa0c4d7e21c7cc5d7.r2.dev^! auto: phishing_database
+||pub-ea79c93ce4e948828248b3d77591e478.r2.dev^! auto: phishing_database
+||qemwmbjvxwa0wjtjz5t.vision-bqtt.com^      ! auto: phishing_database
+||quartier.com.ar^                          ! auto: phishing_database
+||rappel-routiere-gov.com^                  ! auto: phishing_database
+||ravihospitals.com^                        ! auto: phishing_database
+||regiobank.ing-betaalwijze.com^            ! auto: phishing_database
+||revolution-admin-1000200301234567891023456789101280.tk^! auto: phishing_database
+||sejaura.com^                              ! auto: phishing_database
+||sergiomarshall.com^                       ! auto: phishing_database
+||serviceskw.hair^                          ! auto: phishing_database
+||sheeeshesshh.top^                         ! auto: phishing_database
+||synergywebfront.com^                      ! auto: phishing_database
