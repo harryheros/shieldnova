@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07 03:56:12 UTC",
+  "generated_at": "2026-12-07 10:57:07 UTC",
   "build": {
     "built_at": "2026-12-07 03:43:56 UTC",
     "profile": "Conservative / Compatibility-First",
@@ -85,21 +85,21 @@
     ]
   },
   "fetch": {
-    "fetched_at": "2026-12-07 03:55:51 UTC",
+    "fetched_at": "2026-12-07 10:56:54 UTC",
     "total_new_domains": 200,
     "total_retired_domains": 200,
-    "total_platform_skipped": 128281,
+    "total_platform_skipped": 132218,
     "successful_sources": 4,
     "failed_sources": 0,
     "note": "Public summary only. Detailed operational data remains in internal build artifacts."
   },
   "audit": {
     "scanned_files": 3,
-    "total_findings": 129,
+    "total_findings": 135,
     "summary": {
       "must_remove": 0,
       "hosting": 0,
-      "manual_review": 129
+      "manual_review": 135
     }
   },
   "false_positive_gate": {
@@ -115,9 +115,9 @@
   "integrity": {
     "sha256": {
       "stats.json": "f7ea8a23add263c9c3a8c4015b2c41279cbd3e60b40f87d3d928fca5e6782fc4",
-      "fetch_stats.json": "17fc1460962725d8ed7c7891cff5f18bdfac7ad8242f2963748dce0d2ab21dac",
-      "shieldnova-full.txt": "e8773ff5f0274e84b3bcfd0f285db35eec7d7ef9974f92a4b5a77c947cb50562",
-      "shieldnova-security.txt": "e2c56fcb3abab03f4eb7e441428650825227f1b93968b614b9489f5ba57ac3dd"
+      "fetch_stats.json": "74b7db2446fa22268cd1c3c89ec1b8d9a147e0c330743b80ae86c800cdd7ea50",
+      "shieldnova-full.txt": "f911bc0d4f80017cf33cac8dafdc113a441fdcac146dc9e6af71b88fd2d57899",
+      "shieldnova-security.txt": "24e4cb89efcaf3030d82dd055814886df2d12cedb4ce380d70942f35c58256ee"
     }
   },
   "disclosure": {

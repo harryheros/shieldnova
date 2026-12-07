@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-07 03:55:51 UTC",
+  "fetched_at": "2026-12-07 10:56:54 UTC",
   "dry_run": false,
   "policy": {
     "max_per_source": 250,
@@ -10,44 +10,45 @@
   "sources": {
     "urlhaus": {
       "status": "ok",
-      "raw": 146,
-      "platform_skipped": 41174,
+      "raw": 151,
+      "platform_skipped": 45114,
       "platform_skipped_by_apex": {
-        "raw.githubusercontent.com": 37123,
-        "github.com": 4005,
-        "discordapp.com": 1,
+        "raw.githubusercontent.com": 41051,
+        "github.com": 4016,
+        "dropbox.com": 1,
+        "workers.dev": 1,
+        "discordapp.com": 3,
         "pages.dev": 8,
         "googleusercontent.com": 20,
-        "gitlab.com": 13,
         "githubusercontent.com": 1,
         "firebasestorage.googleapis.com": 1,
         "storage.googleapis.com": 1,
+        "gitlab.com": 10,
         "drive.google.com": 1
       },
       "public_suffix_skipped": [],
       "functional_host_skipped": [
         "repo.huaweicloud.com"
       ],
-      "new": 11
+      "new": 25
     },
     "threatfox": {
       "status": "ok",
-      "raw": 4065,
-      "platform_skipped": 20,
+      "raw": 4417,
+      "platform_skipped": 17,
       "platform_skipped_by_apex": {
+        "github.com": 3,
+        "workers.dev": 5,
+        "netlify.app": 1,
         "pages.dev": 4,
         "t.me": 1,
-        "github.com": 7,
-        "workers.dev": 3,
-        "dropbox.com": 1,
-        "raw.githubusercontent.com": 1,
         "cloudapp.azure.com": 1,
         "amazonaws.com": 1,
         "azurefd.net": 1
       },
       "public_suffix_skipped": [],
       "functional_host_skipped": [],
-      "new": 89
+      "new": 75
     },
     "nocoin": {
       "status": "ok",
@@ -159,8 +160,8 @@
   "targets": {
     "malware": {
       "evicted_age": 0,
-      "evicted_not_in_feed": 0,
-      "evicted_fifo": 100,
+      "evicted_not_in_feed": 3,
+      "evicted_fifo": 97,
       "liveness_checked_sources": [
         "urlhaus"
       ],
