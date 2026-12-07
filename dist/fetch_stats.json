@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-07 03:43:42 UTC",
+  "fetched_at": "2026-12-07 03:55:51 UTC",
   "dry_run": false,
   "policy": {
     "max_per_source": 250,
@@ -11,9 +11,9 @@
     "urlhaus": {
       "status": "ok",
       "raw": 146,
-      "platform_skipped": 40723,
+      "platform_skipped": 41174,
       "platform_skipped_by_apex": {
-        "raw.githubusercontent.com": 36672,
+        "raw.githubusercontent.com": 37123,
         "github.com": 4005,
         "discordapp.com": 1,
         "pages.dev": 8,
@@ -28,11 +28,11 @@
       "functional_host_skipped": [
         "repo.huaweicloud.com"
       ],
-      "new": 67
+      "new": 11
     },
     "threatfox": {
       "status": "ok",
-      "raw": 4066,
+      "raw": 4065,
       "platform_skipped": 20,
       "platform_skipped_by_apex": {
         "pages.dev": 4,
@@ -47,7 +47,7 @@
       },
       "public_suffix_skipped": [],
       "functional_host_skipped": [],
-      "new": 33
+      "new": 89
     },
     "nocoin": {
       "status": "ok",
@@ -159,8 +159,8 @@
   "targets": {
     "malware": {
       "evicted_age": 0,
-      "evicted_not_in_feed": 30,
-      "evicted_fifo": 69,
+      "evicted_not_in_feed": 0,
+      "evicted_fifo": 100,
       "liveness_checked_sources": [
         "urlhaus"
       ],
@@ -189,5 +189,5 @@
     }
   },
   "total_added": 200,
-  "total_removed": 199
+  "total_removed": 200
 }

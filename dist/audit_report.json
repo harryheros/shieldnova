@@ -1,10 +1,10 @@
 {
   "scanned_files": 3,
-  "total_findings": 132,
+  "total_findings": 129,
   "summary": {
     "must_remove": 0,
     "hosting": 0,
-    "manual_review": 132
+    "manual_review": 129
   },
   "by_category": {
     "MUST-REMOVE": [],
@@ -140,47 +140,7 @@
       },
       {
         "file": "src/security/malware.txt",
-        "line": 32,
-        "domain": "v120733.dpvps.com.au",
-        "rule": "||v120733.dpvps.com.au^",
-        "category": "MANUAL-REVIEW",
-        "reason": "suspicious pattern: long numeric string"
-      },
-      {
-        "file": "src/security/malware.txt",
-        "line": 43,
-        "domain": "australiansuper.xyz",
-        "rule": "||australiansuper.xyz^",
-        "category": "MANUAL-REVIEW",
-        "reason": "suspicious pattern: high-abuse TLD"
-      },
-      {
-        "file": "src/security/malware.txt",
-        "line": 104,
-        "domain": "weedstealer.xyz",
-        "rule": "||weedstealer.xyz^",
-        "category": "MANUAL-REVIEW",
-        "reason": "suspicious pattern: high-abuse TLD"
-      },
-      {
-        "file": "src/security/malware.txt",
-        "line": 124,
-        "domain": "hll912-1484535448.cos.ap-hongkong.myqcloud.com",
-        "rule": "||hll912-1484535448.cos.ap-hongkong.myqcloud.com^",
-        "category": "MANUAL-REVIEW",
-        "reason": "suspicious pattern: long numeric string"
-      },
-      {
-        "file": "src/security/malware.txt",
-        "line": 128,
-        "domain": "pub-ad86ac82a03a47edba1b8c889708a32d.r2.dev",
-        "rule": "||pub-ad86ac82a03a47edba1b8c889708a32d.r2.dev^",
-        "category": "MANUAL-REVIEW",
-        "reason": "suspicious pattern: long numeric string"
-      },
-      {
-        "file": "src/security/malware.txt",
-        "line": 134,
+        "line": 28,
         "domain": "yy-1511015798.cos.ap-guangzhou.myqcloud.com",
         "rule": "||yy-1511015798.cos.ap-guangzhou.myqcloud.com^",
         "category": "MANUAL-REVIEW",
@@ -188,7 +148,7 @@
       },
       {
         "file": "src/security/malware.txt",
-        "line": 194,
+        "line": 88,
         "domain": "pub-37f3a615586d47f4996e932bf6df7670.r2.dev",
         "rule": "||pub-37f3a615586d47f4996e932bf6df7670.r2.dev^",
         "category": "MANUAL-REVIEW",
@@ -196,7 +156,7 @@
       },
       {
         "file": "src/security/malware.txt",
-        "line": 195,
+        "line": 89,
         "domain": "pub-9f713b44098e49fc88246a955a24dd58.r2.dev",
         "rule": "||pub-9f713b44098e49fc88246a955a24dd58.r2.dev^",
         "category": "MANUAL-REVIEW",
@@ -204,7 +164,7 @@
       },
       {
         "file": "src/security/malware.txt",
-        "line": 207,
+        "line": 101,
         "domain": "tk-1500200614.cos.ap-guangzhou.myqcloud.com",
         "rule": "||tk-1500200614.cos.ap-guangzhou.myqcloud.com^",
         "category": "MANUAL-REVIEW",
@@ -212,7 +172,7 @@
       },
       {
         "file": "src/security/malware.txt",
-        "line": 236,
+        "line": 130,
         "domain": "panel.dazegu36.xyz",
         "rule": "||panel.dazegu36.xyz^",
         "category": "MANUAL-REVIEW",
@@ -220,7 +180,7 @@
       },
       {
         "file": "src/security/malware.txt",
-        "line": 238,
+        "line": 132,
         "domain": "qqdd4drbvk3yuocystnqyonb26yo7kosfraotartvdcro6i57ausykqd.onion",
         "rule": "||qqdd4drbvk3yuocystnqyonb26yo7kosfraotartvdcro6i57ausykqd.onion^",
         "category": "MANUAL-REVIEW",
@@ -228,7 +188,7 @@
       },
       {
         "file": "src/security/malware.txt",
-        "line": 289,
+        "line": 183,
         "domain": "faircloud512421.buzz",
         "rule": "||faircloud512421.buzz^",
         "category": "MANUAL-REVIEW",
@@ -236,7 +196,7 @@
       },
       {
         "file": "src/security/malware.txt",
-        "line": 319,
+        "line": 213,
         "domain": "nsfdfdfdf.xyz",
         "rule": "||nsfdfdfdf.xyz^",
         "category": "MANUAL-REVIEW",
@@ -244,7 +204,7 @@
       },
       {
         "file": "src/security/malware.txt",
-        "line": 360,
+        "line": 254,
         "domain": "pub-ef44c35b13984ebc836b5bb28bb93c95.r2.dev",
         "rule": "||pub-ef44c35b13984ebc836b5bb28bb93c95.r2.dev^",
         "category": "MANUAL-REVIEW",
@@ -252,7 +212,7 @@
       },
       {
         "file": "src/security/malware.txt",
-        "line": 398,
+        "line": 292,
         "domain": "kkudndkwatnfevcaqeefytqnh.top",
         "rule": "||kkudndkwatnfevcaqeefytqnh.top^",
         "category": "MANUAL-REVIEW",
@@ -260,7 +220,7 @@
       },
       {
         "file": "src/security/malware.txt",
-        "line": 442,
+        "line": 336,
         "domain": "asd123456-1511914515.cos.ap-shanghai.myqcloud.com",
         "rule": "||asd123456-1511914515.cos.ap-shanghai.myqcloud.com^",
         "category": "MANUAL-REVIEW",
@@ -268,7 +228,7 @@
       },
       {
         "file": "src/security/malware.txt",
-        "line": 448,
+        "line": 342,
         "domain": "download-online.top",
         "rule": "||download-online.top^",
         "category": "MANUAL-REVIEW",
@@ -276,7 +236,7 @@
       },
       {
         "file": "src/security/malware.txt",
-        "line": 493,
+        "line": 387,
         "domain": "vpn-online-free.click",
         "rule": "||vpn-online-free.click^",
         "category": "MANUAL-REVIEW",
@@ -284,7 +244,7 @@
       },
       {
         "file": "src/security/malware.txt",
-        "line": 504,
+        "line": 398,
         "domain": "xy2-1469461062.cos.ap-jakarta.myqcloud.com",
         "rule": "||xy2-1469461062.cos.ap-jakarta.myqcloud.com^",
         "category": "MANUAL-REVIEW",
@@ -292,199 +252,47 @@
       },
       {
         "file": "src/security/malware.txt",
-        "line": 530,
+        "line": 424,
         "domain": "njqaowdto3tfbbco575fkmhahszxfw7fiprbfmt6y6kfy5fntt45akyd.onion",
         "rule": "||njqaowdto3tfbbco575fkmhahszxfw7fiprbfmt6y6kfy5fntt45akyd.onion^",
         "category": "MANUAL-REVIEW",
         "reason": "suspicious pattern: hash-like subdomain"
       },
       {
-        "file": "src/security/phishing.txt",
-        "line": 22,
-        "domain": "6b984680-b960-46de-abf5-8105f6c23637-00-3a16qtqqh16qp.riker.replit.dev",
-        "rule": "||6b984680-b960-46de-abf5-8105f6c23637-00-3a16qtqqh16qp.riker.replit.dev^",
+        "file": "src/security/malware.txt",
+        "line": 438,
+        "domain": "dh.1121103.xyz",
+        "rule": "||dh.1121103.xyz^",
         "category": "MANUAL-REVIEW",
         "reason": "suspicious pattern: long numeric string"
       },
       {
-        "file": "src/security/phishing.txt",
-        "line": 24,
-        "domain": "a0404678.xsph.ru",
-        "rule": "||a0404678.xsph.ru^",
-        "category": "MANUAL-REVIEW",
-        "reason": "suspicious pattern: long numeric string"
-      },
-      {
-        "file": "src/security/phishing.txt",
-        "line": 25,
-        "domain": "a0632235.xsph.ru",
-        "rule": "||a0632235.xsph.ru^",
-        "category": "MANUAL-REVIEW",
-        "reason": "suspicious pattern: long numeric string"
-      },
-      {
-        "file": "src/security/phishing.txt",
-        "line": 27,
-        "domain": "admin.amazon.fy43.gq",
-        "rule": "||admin.amazon.fy43.gq^",
+        "file": "src/security/malware.txt",
+        "line": 450,
+        "domain": "5dw.xyz",
+        "rule": "||5dw.xyz^",
         "category": "MANUAL-REVIEW",
         "reason": "suspicious pattern: high-abuse TLD"
       },
       {
-        "file": "src/security/phishing.txt",
-        "line": 32,
-        "domain": "att-102183.weeblysite.com",
-        "rule": "||att-102183.weeblysite.com^",
-        "category": "MANUAL-REVIEW",
-        "reason": "suspicious pattern: long numeric string"
-      },
-      {
-        "file": "src/security/phishing.txt",
-        "line": 33,
-        "domain": "att-102246.square.site",
-        "rule": "||att-102246.square.site^",
-        "category": "MANUAL-REVIEW",
-        "reason": "suspicious pattern: long numeric string"
-      },
-      {
-        "file": "src/security/phishing.txt",
-        "line": 34,
-        "domain": "att-109171.weeblysite.com",
-        "rule": "||att-109171.weeblysite.com^",
-        "category": "MANUAL-REVIEW",
-        "reason": "suspicious pattern: long numeric string"
-      },
-      {
-        "file": "src/security/phishing.txt",
-        "line": 35,
-        "domain": "att-109884-101719.weeblysite.com",
-        "rule": "||att-109884-101719.weeblysite.com^",
-        "category": "MANUAL-REVIEW",
-        "reason": "suspicious pattern: long numeric string"
-      },
-      {
-        "file": "src/security/phishing.txt",
-        "line": 36,
-        "domain": "att.iotscoe.att.com.zss.p.ttf.p3c.xyz",
-        "rule": "||att.iotscoe.att.com.zss.p.ttf.p3c.xyz^",
+        "file": "src/security/malware.txt",
+        "line": 456,
+        "domain": "awzcukx8j18sh9qy.top",
+        "rule": "||awzcukx8j18sh9qy.top^",
         "category": "MANUAL-REVIEW",
         "reason": "suspicious pattern: high-abuse TLD"
       },
       {
-        "file": "src/security/phishing.txt",
-        "line": 40,
-        "domain": "blackberry11079761.brizy.site",
-        "rule": "||blackberry11079761.brizy.site^",
-        "category": "MANUAL-REVIEW",
-        "reason": "suspicious pattern: long numeric string"
-      },
-      {
-        "file": "src/security/phishing.txt",
-        "line": 44,
-        "domain": "bt-103972.weeblysite.com",
-        "rule": "||bt-103972.weeblysite.com^",
-        "category": "MANUAL-REVIEW",
-        "reason": "suspicious pattern: long numeric string"
-      },
-      {
-        "file": "src/security/phishing.txt",
-        "line": 48,
-        "domain": "cox.com-6159368de39251d7a-login.id-107sbtd9cbhsbtd5d80a13c0db1f546757jnq9j5754675741482540.kylelierman.com",
-        "rule": "||cox.com-6159368de39251d7a-login.id-107sbtd9cbhsbtd5d80a13c0db1f546757jnq9j5754675741482540.kylelierman.com^",
-        "category": "MANUAL-REVIEW",
-        "reason": "suspicious pattern: long numeric string"
-      },
-      {
-        "file": "src/security/phishing.txt",
-        "line": 60,
-        "domain": "f106t.xyz",
-        "rule": "||f106t.xyz^",
-        "category": "MANUAL-REVIEW",
-        "reason": "suspicious pattern: high-abuse TLD"
-      },
-      {
-        "file": "src/security/phishing.txt",
-        "line": 61,
-        "domain": "fbcous-42402725.alfalschools.com",
-        "rule": "||fbcous-42402725.alfalschools.com^",
-        "category": "MANUAL-REVIEW",
-        "reason": "suspicious pattern: long numeric string"
-      },
-      {
-        "file": "src/security/phishing.txt",
-        "line": 62,
-        "domain": "fjkres.ga",
-        "rule": "||fjkres.ga^",
-        "category": "MANUAL-REVIEW",
-        "reason": "suspicious pattern: high-abuse TLD"
-      },
-      {
-        "file": "src/security/phishing.txt",
-        "line": 72,
-        "domain": "help.pass-google.tk",
-        "rule": "||help.pass-google.tk^",
-        "category": "MANUAL-REVIEW",
-        "reason": "suspicious pattern: high-abuse TLD"
-      },
-      {
-        "file": "src/security/phishing.txt",
-        "line": 78,
-        "domain": "jp-rakuten.c1p.top",
-        "rule": "||jp-rakuten.c1p.top^",
-        "category": "MANUAL-REVIEW",
-        "reason": "suspicious pattern: high-abuse TLD"
-      },
-      {
-        "file": "src/security/phishing.txt",
-        "line": 86,
-        "domain": "mail-101469.weeblysite.com",
-        "rule": "||mail-101469.weeblysite.com^",
-        "category": "MANUAL-REVIEW",
-        "reason": "suspicious pattern: long numeric string"
-      },
-      {
-        "file": "src/security/phishing.txt",
-        "line": 104,
-        "domain": "pub-25b8fe4b449649eaa0d8f1da683e6624.r2.dev",
-        "rule": "||pub-25b8fe4b449649eaa0d8f1da683e6624.r2.dev^",
-        "category": "MANUAL-REVIEW",
-        "reason": "suspicious pattern: long numeric string"
-      },
-      {
-        "file": "src/security/phishing.txt",
-        "line": 105,
-        "domain": "pub-887b04f9865d441eb72667c445935aca.r2.dev",
-        "rule": "||pub-887b04f9865d441eb72667c445935aca.r2.dev^",
-        "category": "MANUAL-REVIEW",
-        "reason": "suspicious pattern: long numeric string"
-      },
-      {
-        "file": "src/security/phishing.txt",
-        "line": 106,
-        "domain": "pub-93694d9b147e489ea2393d502af444cc.r2.dev",
-        "rule": "||pub-93694d9b147e489ea2393d502af444cc.r2.dev^",
+        "file": "src/security/malware.txt",
+        "line": 489,
+        "domain": "inclient2ejcdgs5afb7p3o6hqu5wqgpql7xypv3jfgkqxnnhzxodfyd.onion",
+        "rule": "||inclient2ejcdgs5afb7p3o6hqu5wqgpql7xypv3jfgkqxnnhzxodfyd.onion^",
         "category": "MANUAL-REVIEW",
         "reason": "suspicious pattern: hash-like subdomain"
       },
       {
         "file": "src/security/phishing.txt",
-        "line": 116,
-        "domain": "usps.com-trackwwx.top",
-        "rule": "||usps.com-trackwwx.top^",
-        "category": "MANUAL-REVIEW",
-        "reason": "suspicious pattern: high-abuse TLD"
-      },
-      {
-        "file": "src/security/phishing.txt",
-        "line": 120,
-        "domain": "246401010845776865578536310213226167.hanefra7bikiemta.com",
-        "rule": "||246401010845776865578536310213226167.hanefra7bikiemta.com^",
-        "category": "MANUAL-REVIEW",
-        "reason": "suspicious pattern: long numeric string"
-      },
-      {
-        "file": "src/security/phishing.txt",
-        "line": 121,
+        "line": 19,
         "domain": "633420676003173696369669608049612908.hanefra7bikiemta.com",
         "rule": "||633420676003173696369669608049612908.hanefra7bikiemta.com^",
         "category": "MANUAL-REVIEW",
@@ -492,7 +300,7 @@
       },
       {
         "file": "src/security/phishing.txt",
-        "line": 125,
+        "line": 23,
         "domain": "ac-06187367.benaiahgeneration.com",
         "rule": "||ac-06187367.benaiahgeneration.com^",
         "category": "MANUAL-REVIEW",
@@ -500,7 +308,7 @@
       },
       {
         "file": "src/security/phishing.txt",
-        "line": 126,
+        "line": 24,
         "domain": "allegrolokalnie.pl-ogloszenie-954059692.top",
         "rule": "||allegrolokalnie.pl-ogloszenie-954059692.top^",
         "category": "MANUAL-REVIEW",
@@ -508,7 +316,7 @@
       },
       {
         "file": "src/security/phishing.txt",
-        "line": 132,
+        "line": 30,
         "domain": "att-102175-100112.square.site",
         "rule": "||att-102175-100112.square.site^",
         "category": "MANUAL-REVIEW",
@@ -516,7 +324,7 @@
       },
       {
         "file": "src/security/phishing.txt",
-        "line": 134,
+        "line": 32,
         "domain": "attcom-104553.square.site",
         "rule": "||attcom-104553.square.site^",
         "category": "MANUAL-REVIEW",
@@ -524,7 +332,7 @@
       },
       {
         "file": "src/security/phishing.txt",
-        "line": 138,
+        "line": 36,
         "domain": "authenticationcatrust.xyz",
         "rule": "||authenticationcatrust.xyz^",
         "category": "MANUAL-REVIEW",
@@ -532,7 +340,7 @@
       },
       {
         "file": "src/security/phishing.txt",
-        "line": 144,
+        "line": 42,
         "domain": "bafybeidfwnfww3hhzczb3q6yyrwr7obohqapgsx2arsbmhflaogn4to5bi.ipfs.dweb.link",
         "rule": "||bafybeidfwnfww3hhzczb3q6yyrwr7obohqapgsx2arsbmhflaogn4to5bi.ipfs.dweb.link^",
         "category": "MANUAL-REVIEW",
@@ -540,7 +348,7 @@
       },
       {
         "file": "src/security/phishing.txt",
-        "line": 148,
+        "line": 46,
         "domain": "bncrfikzparvafgxijafqfvznuxnvadpjakbwpgeyumarbm.66ghz.com",
         "rule": "||bncrfikzparvafgxijafqfvznuxnvadpjakbwpgeyumarbm.66ghz.com^",
         "category": "MANUAL-REVIEW",
@@ -548,7 +356,7 @@
       },
       {
         "file": "src/security/phishing.txt",
-        "line": 162,
+        "line": 60,
         "domain": "ebay.co.uk.12314358311.kim",
         "rule": "||ebay.co.uk.12314358311.kim^",
         "category": "MANUAL-REVIEW",
@@ -556,7 +364,7 @@
       },
       {
         "file": "src/security/phishing.txt",
-        "line": 169,
+        "line": 67,
         "domain": "fb.com-43517431.jaynerenault.co",
         "rule": "||fb.com-43517431.jaynerenault.co^",
         "category": "MANUAL-REVIEW",
@@ -564,7 +372,7 @@
       },
       {
         "file": "src/security/phishing.txt",
-        "line": 171,
+        "line": 69,
         "domain": "foundations-admin-10000005546884952.ml",
         "rule": "||foundations-admin-10000005546884952.ml^",
         "category": "MANUAL-REVIEW",
@@ -572,7 +380,7 @@
       },
       {
         "file": "src/security/phishing.txt",
-        "line": 173,
+        "line": 71,
         "domain": "fuerstenberg-porzellan-9398680771.rumahtahfidzmhrq.com",
         "rule": "||fuerstenberg-porzellan-9398680771.rumahtahfidzmhrq.com^",
         "category": "MANUAL-REVIEW",
@@ -580,7 +388,7 @@
       },
       {
         "file": "src/security/phishing.txt",
-        "line": 202,
+        "line": 100,
         "domain": "p86p.xyz",
         "rule": "||p86p.xyz^",
         "category": "MANUAL-REVIEW",
@@ -588,7 +396,7 @@
       },
       {
         "file": "src/security/phishing.txt",
-        "line": 207,
+        "line": 105,
         "domain": "pub-f999e6985832468cba41a76c63254f25.r2.dev",
         "rule": "||pub-f999e6985832468cba41a76c63254f25.r2.dev^",
         "category": "MANUAL-REVIEW",
@@ -596,7 +404,7 @@
       },
       {
         "file": "src/security/phishing.txt",
-        "line": 214,
+        "line": 112,
         "domain": "sbc-104862.weeblysite.com",
         "rule": "||sbc-104862.weeblysite.com^",
         "category": "MANUAL-REVIEW",
@@ -604,7 +412,7 @@
       },
       {
         "file": "src/security/phishing.txt",
-        "line": 223,
+        "line": 121,
         "domain": "4003659.com",
         "rule": "||4003659.com^",
         "category": "MANUAL-REVIEW",
@@ -612,7 +420,7 @@
       },
       {
         "file": "src/security/phishing.txt",
-        "line": 224,
+        "line": 122,
         "domain": "48thti854.xyz",
         "rule": "||48thti854.xyz^",
         "category": "MANUAL-REVIEW",
@@ -620,7 +428,7 @@
       },
       {
         "file": "src/security/phishing.txt",
-        "line": 226,
+        "line": 124,
         "domain": "586b63e6473105292.temporary.link",
         "rule": "||586b63e6473105292.temporary.link^",
         "category": "MANUAL-REVIEW",
@@ -628,7 +436,7 @@
       },
       {
         "file": "src/security/phishing.txt",
-        "line": 232,
+        "line": 130,
         "domain": "alkjfaslk.ga",
         "rule": "||alkjfaslk.ga^",
         "category": "MANUAL-REVIEW",
@@ -636,7 +444,7 @@
       },
       {
         "file": "src/security/phishing.txt",
-        "line": 236,
+        "line": 134,
         "domain": "app-ngoyowh749384280048.qt4jzy1ros-zqy3jd8xq3kg.p.temp-site.link",
         "rule": "||app-ngoyowh749384280048.qt4jzy1ros-zqy3jd8xq3kg.p.temp-site.link^",
         "category": "MANUAL-REVIEW",
@@ -644,7 +452,7 @@
       },
       {
         "file": "src/security/phishing.txt",
-        "line": 241,
+        "line": 139,
         "domain": "att-107129.square.site",
         "rule": "||att-107129.square.site^",
         "category": "MANUAL-REVIEW",
@@ -652,7 +460,7 @@
       },
       {
         "file": "src/security/phishing.txt",
-        "line": 244,
+        "line": 142,
         "domain": "bafybeia73omtu2e7gzjnfdbxy36bluezyy6fbysqw2kmfqndaly34zxof4.ipfs.nftstorage.link",
         "rule": "||bafybeia73omtu2e7gzjnfdbxy36bluezyy6fbysqw2kmfqndaly34zxof4.ipfs.nftstorage.link^",
         "category": "MANUAL-REVIEW",
@@ -660,7 +468,7 @@
       },
       {
         "file": "src/security/phishing.txt",
-        "line": 257,
+        "line": 155,
         "domain": "entry-auth-cgi-bin-mail-biglobe-63f4592429838.pesat.co",
         "rule": "||entry-auth-cgi-bin-mail-biglobe-63f4592429838.pesat.co^",
         "category": "MANUAL-REVIEW",
@@ -668,7 +476,7 @@
       },
       {
         "file": "src/security/phishing.txt",
-        "line": 259,
+        "line": 157,
         "domain": "eu-236.top",
         "rule": "||eu-236.top^",
         "category": "MANUAL-REVIEW",
@@ -676,7 +484,7 @@
       },
       {
         "file": "src/security/phishing.txt",
-        "line": 263,
+        "line": 161,
         "domain": "fbs-10254040000-req-25465887869210025.duckdns.org",
         "rule": "||fbs-10254040000-req-25465887869210025.duckdns.org^",
         "category": "MANUAL-REVIEW",
@@ -684,7 +492,7 @@
       },
       {
         "file": "src/security/phishing.txt",
-        "line": 264,
+        "line": 162,
         "domain": "ff-exchange.top",
         "rule": "||ff-exchange.top^",
         "category": "MANUAL-REVIEW",
@@ -692,7 +500,7 @@
       },
       {
         "file": "src/security/phishing.txt",
-        "line": 274,
+        "line": 172,
         "domain": "hdviurjndbbdgzxetsbwdbbdgzxetsbwdbbdgzxetsbwdb.0g0ps0.cn",
         "rule": "||hdviurjndbbdgzxetsbwdbbdgzxetsbwdbbdgzxetsbwdb.0g0ps0.cn^",
         "category": "MANUAL-REVIEW",
@@ -700,7 +508,7 @@
       },
       {
         "file": "src/security/phishing.txt",
-        "line": 279,
+        "line": 177,
         "domain": "in.fbcom-617640559.astyf.net",
         "rule": "||in.fbcom-617640559.astyf.net^",
         "category": "MANUAL-REVIEW",
@@ -708,7 +516,7 @@
       },
       {
         "file": "src/security/phishing.txt",
-        "line": 280,
+        "line": 178,
         "domain": "instabot.apocopate.top",
         "rule": "||instabot.apocopate.top^",
         "category": "MANUAL-REVIEW",
@@ -716,7 +524,7 @@
       },
       {
         "file": "src/security/phishing.txt",
-        "line": 284,
+        "line": 182,
         "domain": "jp.gom-yk.top",
         "rule": "||jp.gom-yk.top^",
         "category": "MANUAL-REVIEW",
@@ -724,7 +532,7 @@
       },
       {
         "file": "src/security/phishing.txt",
-        "line": 285,
+        "line": 183,
         "domain": "juno-106439.weeblysite.com",
         "rule": "||juno-106439.weeblysite.com^",
         "category": "MANUAL-REVIEW",
@@ -732,7 +540,7 @@
       },
       {
         "file": "src/security/phishing.txt",
-        "line": 289,
+        "line": 187,
         "domain": "limit-fbk-747083104.wareed.net",
         "rule": "||limit-fbk-747083104.wareed.net^",
         "category": "MANUAL-REVIEW",
@@ -740,7 +548,7 @@
       },
       {
         "file": "src/security/phishing.txt",
-        "line": 297,
+        "line": 195,
         "domain": "mcclellanparksecuresharefileonline.on.fleek.co",
         "rule": "||mcclellanparksecuresharefileonline.on.fleek.co^",
         "category": "MANUAL-REVIEW",
@@ -748,7 +556,7 @@
       },
       {
         "file": "src/security/phishing.txt",
-        "line": 301,
+        "line": 199,
         "domain": "next-point-4000000054879526439.tk",
         "rule": "||next-point-4000000054879526439.tk^",
         "category": "MANUAL-REVIEW",
@@ -756,7 +564,7 @@
       },
       {
         "file": "src/security/phishing.txt",
-        "line": 305,
+        "line": 203,
         "domain": "pub-8cb2f3c9e37348ab887c2354685a984b.r2.dev",
         "rule": "||pub-8cb2f3c9e37348ab887c2354685a984b.r2.dev^",
         "category": "MANUAL-REVIEW",
@@ -764,7 +572,7 @@
       },
       {
         "file": "src/security/phishing.txt",
-        "line": 306,
+        "line": 204,
         "domain": "pub-acc327163eeb410bac3630b4251ca13f.r2.dev",
         "rule": "||pub-acc327163eeb410bac3630b4251ca13f.r2.dev^",
         "category": "MANUAL-REVIEW",
@@ -772,7 +580,7 @@
       },
       {
         "file": "src/security/phishing.txt",
-        "line": 307,
+        "line": 205,
         "domain": "pub-b0dffcf85c4e4e0da701472e315fbc10.r2.dev",
         "rule": "||pub-b0dffcf85c4e4e0da701472e315fbc10.r2.dev^",
         "category": "MANUAL-REVIEW",
@@ -780,7 +588,7 @@
       },
       {
         "file": "src/security/phishing.txt",
-        "line": 308,
+        "line": 206,
         "domain": "pub-bb18b066162048c9bec0ff3bc2217800.r2.dev",
         "rule": "||pub-bb18b066162048c9bec0ff3bc2217800.r2.dev^",
         "category": "MANUAL-REVIEW",
@@ -788,7 +596,7 @@
       },
       {
         "file": "src/security/phishing.txt",
-        "line": 309,
+        "line": 207,
         "domain": "pub-d483a085a76d445eaee7c66ed25b087c.r2.dev",
         "rule": "||pub-d483a085a76d445eaee7c66ed25b087c.r2.dev^",
         "category": "MANUAL-REVIEW",
@@ -796,7 +604,7 @@
       },
       {
         "file": "src/security/phishing.txt",
-        "line": 310,
+        "line": 208,
         "domain": "pub-d613fd5e521c4dd888f0abd575bf4791.r2.dev",
         "rule": "||pub-d613fd5e521c4dd888f0abd575bf4791.r2.dev^",
         "category": "MANUAL-REVIEW",
@@ -804,7 +612,7 @@
       },
       {
         "file": "src/security/phishing.txt",
-        "line": 311,
+        "line": 209,
         "domain": "pub-e3af7f1aacf549a5b74afc9d906276c5.r2.dev",
         "rule": "||pub-e3af7f1aacf549a5b74afc9d906276c5.r2.dev^",
         "category": "MANUAL-REVIEW",
@@ -812,7 +620,7 @@
       },
       {
         "file": "src/security/phishing.txt",
-        "line": 329,
+        "line": 227,
         "domain": "a0644609.xsph.ru",
         "rule": "||a0644609.xsph.ru^",
         "category": "MANUAL-REVIEW",
@@ -820,7 +628,7 @@
       },
       {
         "file": "src/security/phishing.txt",
-        "line": 332,
+        "line": 230,
         "domain": "absxomail.cf",
         "rule": "||absxomail.cf^",
         "category": "MANUAL-REVIEW",
@@ -828,7 +636,7 @@
       },
       {
         "file": "src/security/phishing.txt",
-        "line": 334,
+        "line": 232,
         "domain": "account-update-services.jmyhtncf3rl1nlfa2gjpga.xyz",
         "rule": "||account-update-services.jmyhtncf3rl1nlfa2gjpga.xyz^",
         "category": "MANUAL-REVIEW",
@@ -836,7 +644,7 @@
       },
       {
         "file": "src/security/phishing.txt",
-        "line": 336,
+        "line": 234,
         "domain": "albums-28291265.nemsawy.com",
         "rule": "||albums-28291265.nemsawy.com^",
         "category": "MANUAL-REVIEW",
@@ -844,7 +652,7 @@
       },
       {
         "file": "src/security/phishing.txt",
-        "line": 350,
+        "line": 248,
         "domain": "att-mail-login-101056.square.site",
         "rule": "||att-mail-login-101056.square.site^",
         "category": "MANUAL-REVIEW",
@@ -852,7 +660,7 @@
       },
       {
         "file": "src/security/phishing.txt",
-        "line": 352,
+        "line": 250,
         "domain": "b206p.xyz",
         "rule": "||b206p.xyz^",
         "category": "MANUAL-REVIEW",
@@ -860,7 +668,7 @@
       },
       {
         "file": "src/security/phishing.txt",
-        "line": 353,
+        "line": 251,
         "domain": "bafybeibnkcf3t5gnn73ws6mzy3ntctlha4dzc6wkkhrzypck6uzdth37pm.ipfs.dweb.link",
         "rule": "||bafybeibnkcf3t5gnn73ws6mzy3ntctlha4dzc6wkkhrzypck6uzdth37pm.ipfs.dweb.link^",
         "category": "MANUAL-REVIEW",
@@ -868,7 +676,7 @@
       },
       {
         "file": "src/security/phishing.txt",
-        "line": 357,
+        "line": 255,
         "domain": "bpydfhtbwttekweynfjbgthigfahugrgdzqngagb.66ghz.com",
         "rule": "||bpydfhtbwttekweynfjbgthigfahugrgdzqngagb.66ghz.com^",
         "category": "MANUAL-REVIEW",
@@ -876,7 +684,7 @@
       },
       {
         "file": "src/security/phishing.txt",
-        "line": 373,
+        "line": 271,
         "domain": "fbcom-30932019.intertrans-inc.com",
         "rule": "||fbcom-30932019.intertrans-inc.com^",
         "category": "MANUAL-REVIEW",
@@ -884,7 +692,7 @@
       },
       {
         "file": "src/security/phishing.txt",
-        "line": 375,
+        "line": 273,
         "domain": "fidelityworkplacekt.click",
         "rule": "||fidelityworkplacekt.click^",
         "category": "MANUAL-REVIEW",
@@ -892,7 +700,7 @@
       },
       {
         "file": "src/security/phishing.txt",
-        "line": 400,
+        "line": 298,
         "domain": "newbrushwork.click",
         "rule": "||newbrushwork.click^",
         "category": "MANUAL-REVIEW",
@@ -900,7 +708,7 @@
       },
       {
         "file": "src/security/phishing.txt",
-        "line": 410,
+        "line": 308,
         "domain": "pub-b2c2b8b89c5b430aa0c4d7e21c7cc5d7.r2.dev",
         "rule": "||pub-b2c2b8b89c5b430aa0c4d7e21c7cc5d7.r2.dev^",
         "category": "MANUAL-REVIEW",
@@ -908,7 +716,7 @@
       },
       {
         "file": "src/security/phishing.txt",
-        "line": 411,
+        "line": 309,
         "domain": "pub-ea79c93ce4e948828248b3d77591e478.r2.dev",
         "rule": "||pub-ea79c93ce4e948828248b3d77591e478.r2.dev^",
         "category": "MANUAL-REVIEW",
@@ -916,7 +724,7 @@
       },
       {
         "file": "src/security/phishing.txt",
-        "line": 417,
+        "line": 315,
         "domain": "revolution-admin-1000200301234567891023456789101280.tk",
         "rule": "||revolution-admin-1000200301234567891023456789101280.tk^",
         "category": "MANUAL-REVIEW",
@@ -924,7 +732,7 @@
       },
       {
         "file": "src/security/phishing.txt",
-        "line": 421,
+        "line": 319,
         "domain": "sheeeshesshh.top",
         "rule": "||sheeeshesshh.top^",
         "category": "MANUAL-REVIEW",
@@ -932,7 +740,7 @@
       },
       {
         "file": "src/security/phishing.txt",
-        "line": 426,
+        "line": 324,
         "domain": "3d49ce61-d4a2-44a5-a03c-7e32eb10f0fd.id.repl.co",
         "rule": "||3d49ce61-d4a2-44a5-a03c-7e32eb10f0fd.id.repl.co^",
         "category": "MANUAL-REVIEW",
@@ -940,7 +748,7 @@
       },
       {
         "file": "src/security/phishing.txt",
-        "line": 429,
+        "line": 327,
         "domain": "6nxfaccnd4nj1.richardl.xyz",
         "rule": "||6nxfaccnd4nj1.richardl.xyz^",
         "category": "MANUAL-REVIEW",
@@ -948,7 +756,7 @@
       },
       {
         "file": "src/security/phishing.txt",
-        "line": 433,
+        "line": 331,
         "domain": "aggiornamefresto.xyz",
         "rule": "||aggiornamefresto.xyz^",
         "category": "MANUAL-REVIEW",
@@ -956,7 +764,7 @@
       },
       {
         "file": "src/security/phishing.txt",
-        "line": 436,
+        "line": 334,
         "domain": "amazom6.top",
         "rule": "||amazom6.top^",
         "category": "MANUAL-REVIEW",
@@ -964,7 +772,7 @@
       },
       {
         "file": "src/security/phishing.txt",
-        "line": 439,
+        "line": 337,
         "domain": "appeal-cc9834565ei.surge.sh",
         "rule": "||appeal-cc9834565ei.surge.sh^",
         "category": "MANUAL-REVIEW",
@@ -972,7 +780,7 @@
       },
       {
         "file": "src/security/phishing.txt",
-        "line": 444,
+        "line": 342,
         "domain": "att.owes5.xyz",
         "rule": "||att.owes5.xyz^",
         "category": "MANUAL-REVIEW",
@@ -980,7 +788,7 @@
       },
       {
         "file": "src/security/phishing.txt",
-        "line": 445,
+        "line": 343,
         "domain": "attcom-108726.weeblysite.com",
         "rule": "||attcom-108726.weeblysite.com^",
         "category": "MANUAL-REVIEW",
@@ -988,7 +796,7 @@
       },
       {
         "file": "src/security/phishing.txt",
-        "line": 447,
+        "line": 345,
         "domain": "bafkreig3uzw2bwrnqsgsxteay5fwdw7y7uke4inhbcnhkbxupotjkn2fg4.ipfs.dweb.link",
         "rule": "||bafkreig3uzw2bwrnqsgsxteay5fwdw7y7uke4inhbcnhkbxupotjkn2fg4.ipfs.dweb.link^",
         "category": "MANUAL-REVIEW",
@@ -996,7 +804,7 @@
       },
       {
         "file": "src/security/phishing.txt",
-        "line": 448,
+        "line": 346,
         "domain": "bafybeib67akc3pdd75vo3tzyq6f4fntw5ltcacdww5ebcasnmcw2eqltfu.ipfs.dweb.link",
         "rule": "||bafybeib67akc3pdd75vo3tzyq6f4fntw5ltcacdww5ebcasnmcw2eqltfu.ipfs.dweb.link^",
         "category": "MANUAL-REVIEW",
@@ -1004,7 +812,7 @@
       },
       {
         "file": "src/security/phishing.txt",
-        "line": 449,
+        "line": 347,
         "domain": "bafybeifqgmmoxvqcvd43qelwyqywlc6bb5z3enzb5cp2h5pm6olacvzwpu.ipfs.cf-ipfs.com",
         "rule": "||bafybeifqgmmoxvqcvd43qelwyqywlc6bb5z3enzb5cp2h5pm6olacvzwpu.ipfs.cf-ipfs.com^",
         "category": "MANUAL-REVIEW",
@@ -1012,7 +820,7 @@
       },
       {
         "file": "src/security/phishing.txt",
-        "line": 466,
+        "line": 364,
         "domain": "dikyml.tk",
         "rule": "||dikyml.tk^",
         "category": "MANUAL-REVIEW",
@@ -1020,7 +828,7 @@
       },
       {
         "file": "src/security/phishing.txt",
-        "line": 468,
+        "line": 366,
         "domain": "fb-recover-help-1000001234598763507730214.tk",
         "rule": "||fb-recover-help-1000001234598763507730214.tk^",
         "category": "MANUAL-REVIEW",
@@ -1028,7 +836,7 @@
       },
       {
         "file": "src/security/phishing.txt",
-        "line": 495,
+        "line": 393,
         "domain": "login-screen-102425.square.site",
         "rule": "||login-screen-102425.square.site^",
         "category": "MANUAL-REVIEW",
@@ -1036,7 +844,7 @@
       },
       {
         "file": "src/security/phishing.txt",
-        "line": 502,
+        "line": 400,
         "domain": "mfb-10061578.trend99.click",
         "rule": "||mfb-10061578.trend99.click^",
         "category": "MANUAL-REVIEW",
@@ -1044,7 +852,7 @@
       },
       {
         "file": "src/security/phishing.txt",
-        "line": 504,
+        "line": 402,
         "domain": "my-site-106310-109049.weeblysite.com",
         "rule": "||my-site-106310-109049.weeblysite.com^",
         "category": "MANUAL-REVIEW",
@@ -1052,7 +860,7 @@
       },
       {
         "file": "src/security/phishing.txt",
-        "line": 517,
+        "line": 415,
         "domain": "pub-f3f40dbfb5a8433b99c34aef38e8f9f8.r2.dev",
         "rule": "||pub-f3f40dbfb5a8433b99c34aef38e8f9f8.r2.dev^",
         "category": "MANUAL-REVIEW",
@@ -1060,9 +868,177 @@
       },
       {
         "file": "src/security/phishing.txt",
-        "line": 520,
+        "line": 418,
         "domain": "read-38506088.bid-digital.com",
         "rule": "||read-38506088.bid-digital.com^",
+        "category": "MANUAL-REVIEW",
+        "reason": "suspicious pattern: long numeric string"
+      },
+      {
+        "file": "src/security/phishing.txt",
+        "line": 428,
+        "domain": "55185156.neu3829ism.shop",
+        "rule": "||55185156.neu3829ism.shop^",
+        "category": "MANUAL-REVIEW",
+        "reason": "suspicious pattern: long numeric string"
+      },
+      {
+        "file": "src/security/phishing.txt",
+        "line": 432,
+        "domain": "a0537332.xsph.ru",
+        "rule": "||a0537332.xsph.ru^",
+        "category": "MANUAL-REVIEW",
+        "reason": "suspicious pattern: long numeric string"
+      },
+      {
+        "file": "src/security/phishing.txt",
+        "line": 449,
+        "domain": "att-101327.weeblysite.com",
+        "rule": "||att-101327.weeblysite.com^",
+        "category": "MANUAL-REVIEW",
+        "reason": "suspicious pattern: long numeric string"
+      },
+      {
+        "file": "src/security/phishing.txt",
+        "line": 452,
+        "domain": "bafybeiahm77qcsgl5bk7vijfmflot4j5lblxm3w2kjc7olfnmvpxhuytde.ipfs.dweb.link",
+        "rule": "||bafybeiahm77qcsgl5bk7vijfmflot4j5lblxm3w2kjc7olfnmvpxhuytde.ipfs.dweb.link^",
+        "category": "MANUAL-REVIEW",
+        "reason": "suspicious pattern: hash-like subdomain"
+      },
+      {
+        "file": "src/security/phishing.txt",
+        "line": 453,
+        "domain": "bar-mall.top",
+        "rule": "||bar-mall.top^",
+        "category": "MANUAL-REVIEW",
+        "reason": "suspicious pattern: high-abuse TLD"
+      },
+      {
+        "file": "src/security/phishing.txt",
+        "line": 462,
+        "domain": "cac.programtts.top",
+        "rule": "||cac.programtts.top^",
+        "category": "MANUAL-REVIEW",
+        "reason": "suspicious pattern: high-abuse TLD"
+      },
+      {
+        "file": "src/security/phishing.txt",
+        "line": 463,
+        "domain": "case-1018686714284.pihayy.com",
+        "rule": "||case-1018686714284.pihayy.com^",
+        "category": "MANUAL-REVIEW",
+        "reason": "suspicious pattern: long numeric string"
+      },
+      {
+        "file": "src/security/phishing.txt",
+        "line": 466,
+        "domain": "chat-whatsapp-notnot.garena-ff-dm.tk",
+        "rule": "||chat-whatsapp-notnot.garena-ff-dm.tk^",
+        "category": "MANUAL-REVIEW",
+        "reason": "suspicious pattern: high-abuse TLD"
+      },
+      {
+        "file": "src/security/phishing.txt",
+        "line": 470,
+        "domain": "com-trackdna.top",
+        "rule": "||com-trackdna.top^",
+        "category": "MANUAL-REVIEW",
+        "reason": "suspicious pattern: high-abuse TLD"
+      },
+      {
+        "file": "src/security/phishing.txt",
+        "line": 471,
+        "domain": "com-trackfbd.top",
+        "rule": "||com-trackfbd.top^",
+        "category": "MANUAL-REVIEW",
+        "reason": "suspicious pattern: high-abuse TLD"
+      },
+      {
+        "file": "src/security/phishing.txt",
+        "line": 481,
+        "domain": "fbcom-72725120.kiler.net",
+        "rule": "||fbcom-72725120.kiler.net^",
+        "category": "MANUAL-REVIEW",
+        "reason": "suspicious pattern: long numeric string"
+      },
+      {
+        "file": "src/security/phishing.txt",
+        "line": 483,
+        "domain": "finessdappssync.xyz",
+        "rule": "||finessdappssync.xyz^",
+        "category": "MANUAL-REVIEW",
+        "reason": "suspicious pattern: high-abuse TLD"
+      },
+      {
+        "file": "src/security/phishing.txt",
+        "line": 498,
+        "domain": "l0ginmicrsoft0nline.k12155151555151454185515156.cc",
+        "rule": "||l0ginmicrsoft0nline.k12155151555151454185515156.cc^",
+        "category": "MANUAL-REVIEW",
+        "reason": "suspicious pattern: long numeric string"
+      },
+      {
+        "file": "src/security/phishing.txt",
+        "line": 505,
+        "domain": "mlbb-eventpzs.ml",
+        "rule": "||mlbb-eventpzs.ml^",
+        "category": "MANUAL-REVIEW",
+        "reason": "suspicious pattern: high-abuse TLD"
+      },
+      {
+        "file": "src/security/phishing.txt",
+        "line": 509,
+        "domain": "norelyagrcredit.click",
+        "rule": "||norelyagrcredit.click^",
+        "category": "MANUAL-REVIEW",
+        "reason": "suspicious pattern: high-abuse TLD"
+      },
+      {
+        "file": "src/security/phishing.txt",
+        "line": 514,
+        "domain": "plaunch-copyrighted-fb-2424332899.premiumshapers.com",
+        "rule": "||plaunch-copyrighted-fb-2424332899.premiumshapers.com^",
+        "category": "MANUAL-REVIEW",
+        "reason": "suspicious pattern: long numeric string"
+      },
+      {
+        "file": "src/security/phishing.txt",
+        "line": 516,
+        "domain": "pub-2267df9ff836441984ca86814b4f5d85.r2.dev",
+        "rule": "||pub-2267df9ff836441984ca86814b4f5d85.r2.dev^",
+        "category": "MANUAL-REVIEW",
+        "reason": "suspicious pattern: long numeric string"
+      },
+      {
+        "file": "src/security/phishing.txt",
+        "line": 517,
+        "domain": "pub-f331c3a02ce34d5c8a96925f3f40081b.r2.dev",
+        "rule": "||pub-f331c3a02ce34d5c8a96925f3f40081b.r2.dev^",
+        "category": "MANUAL-REVIEW",
+        "reason": "suspicious pattern: hash-like subdomain"
+      },
+      {
+        "file": "src/security/phishing.txt",
+        "line": 518,
+        "domain": "pub-fa147a3cddd04e9588b0d0a71d6d87fb.r2.dev",
+        "rule": "||pub-fa147a3cddd04e9588b0d0a71d6d87fb.r2.dev^",
+        "category": "MANUAL-REVIEW",
+        "reason": "suspicious pattern: hash-like subdomain"
+      },
+      {
+        "file": "src/security/phishing.txt",
+        "line": 519,
+        "domain": "r105663.hostde38.fornex.host",
+        "rule": "||r105663.hostde38.fornex.host^",
+        "category": "MANUAL-REVIEW",
+        "reason": "suspicious pattern: long numeric string"
+      },
+      {
+        "file": "src/security/phishing.txt",
+        "line": 520,
+        "domain": "resub-42173268.dargolshop.com",
+        "rule": "||resub-42173268.dargolshop.com^",
         "category": "MANUAL-REVIEW",
         "reason": "suspicious pattern: long numeric string"
       }
@@ -1199,47 +1175,7 @@
     },
     {
       "file": "src/security/malware.txt",
-      "line": 32,
-      "domain": "v120733.dpvps.com.au",
-      "rule": "||v120733.dpvps.com.au^",
-      "category": "MANUAL-REVIEW",
-      "reason": "suspicious pattern: long numeric string"
-    },
-    {
-      "file": "src/security/malware.txt",
-      "line": 43,
-      "domain": "australiansuper.xyz",
-      "rule": "||australiansuper.xyz^",
-      "category": "MANUAL-REVIEW",
-      "reason": "suspicious pattern: high-abuse TLD"
-    },
-    {
-      "file": "src/security/malware.txt",
-      "line": 104,
-      "domain": "weedstealer.xyz",
-      "rule": "||weedstealer.xyz^",
-      "category": "MANUAL-REVIEW",
-      "reason": "suspicious pattern: high-abuse TLD"
-    },
-    {
-      "file": "src/security/malware.txt",
-      "line": 124,
-      "domain": "hll912-1484535448.cos.ap-hongkong.myqcloud.com",
-      "rule": "||hll912-1484535448.cos.ap-hongkong.myqcloud.com^",
-      "category": "MANUAL-REVIEW",
-      "reason": "suspicious pattern: long numeric string"
-    },
-    {
-      "file": "src/security/malware.txt",
-      "line": 128,
-      "domain": "pub-ad86ac82a03a47edba1b8c889708a32d.r2.dev",
-      "rule": "||pub-ad86ac82a03a47edba1b8c889708a32d.r2.dev^",
-      "category": "MANUAL-REVIEW",
-      "reason": "suspicious pattern: long numeric string"
-    },
-    {
-      "file": "src/security/malware.txt",
-      "line": 134,
+      "line": 28,
       "domain": "yy-1511015798.cos.ap-guangzhou.myqcloud.com",
       "rule": "||yy-1511015798.cos.ap-guangzhou.myqcloud.com^",
       "category": "MANUAL-REVIEW",
@@ -1247,7 +1183,7 @@
     },
     {
       "file": "src/security/malware.txt",
-      "line": 194,
+      "line": 88,
       "domain": "pub-37f3a615586d47f4996e932bf6df7670.r2.dev",
       "rule": "||pub-37f3a615586d47f4996e932bf6df7670.r2.dev^",
       "category": "MANUAL-REVIEW",
@@ -1255,7 +1191,7 @@
     },
     {
       "file": "src/security/malware.txt",
-      "line": 195,
+      "line": 89,
       "domain": "pub-9f713b44098e49fc88246a955a24dd58.r2.dev",
       "rule": "||pub-9f713b44098e49fc88246a955a24dd58.r2.dev^",
       "category": "MANUAL-REVIEW",
@@ -1263,7 +1199,7 @@
     },
     {
       "file": "src/security/malware.txt",
-      "line": 207,
+      "line": 101,
       "domain": "tk-1500200614.cos.ap-guangzhou.myqcloud.com",
       "rule": "||tk-1500200614.cos.ap-guangzhou.myqcloud.com^",
       "category": "MANUAL-REVIEW",
@@ -1271,7 +1207,7 @@
     },
     {
       "file": "src/security/malware.txt",
-      "line": 236,
+      "line": 130,
       "domain": "panel.dazegu36.xyz",
       "rule": "||panel.dazegu36.xyz^",
       "category": "MANUAL-REVIEW",
@@ -1279,7 +1215,7 @@
     },
     {
       "file": "src/security/malware.txt",
-      "line": 238,
+      "line": 132,
       "domain": "qqdd4drbvk3yuocystnqyonb26yo7kosfraotartvdcro6i57ausykqd.onion",
       "rule": "||qqdd4drbvk3yuocystnqyonb26yo7kosfraotartvdcro6i57ausykqd.onion^",
       "category": "MANUAL-REVIEW",
@@ -1287,7 +1223,7 @@
     },
     {
       "file": "src/security/malware.txt",
-      "line": 289,
+      "line": 183,
       "domain": "faircloud512421.buzz",
       "rule": "||faircloud512421.buzz^",
       "category": "MANUAL-REVIEW",
@@ -1295,7 +1231,7 @@
     },
     {
       "file": "src/security/malware.txt",
-      "line": 319,
+      "line": 213,
       "domain": "nsfdfdfdf.xyz",
       "rule": "||nsfdfdfdf.xyz^",
       "category": "MANUAL-REVIEW",
@@ -1303,7 +1239,7 @@
     },
     {
       "file": "src/security/malware.txt",
-      "line": 360,
+      "line": 254,
       "domain": "pub-ef44c35b13984ebc836b5bb28bb93c95.r2.dev",
       "rule": "||pub-ef44c35b13984ebc836b5bb28bb93c95.r2.dev^",
       "category": "MANUAL-REVIEW",
@@ -1311,7 +1247,7 @@
     },
     {
       "file": "src/security/malware.txt",
-      "line": 398,
+      "line": 292,
       "domain": "kkudndkwatnfevcaqeefytqnh.top",
       "rule": "||kkudndkwatnfevcaqeefytqnh.top^",
       "category": "MANUAL-REVIEW",
@@ -1319,7 +1255,7 @@
     },
     {
       "file": "src/security/malware.txt",
-      "line": 442,
+      "line": 336,
       "domain": "asd123456-1511914515.cos.ap-shanghai.myqcloud.com",
       "rule": "||asd123456-1511914515.cos.ap-shanghai.myqcloud.com^",
       "category": "MANUAL-REVIEW",
@@ -1327,7 +1263,7 @@
     },
     {
       "file": "src/security/malware.txt",
-      "line": 448,
+      "line": 342,
       "domain": "download-online.top",
       "rule": "||download-online.top^",
       "category": "MANUAL-REVIEW",
@@ -1335,7 +1271,7 @@
     },
     {
       "file": "src/security/malware.txt",
-      "line": 493,
+      "line": 387,
       "domain": "vpn-online-free.click",
       "rule": "||vpn-online-free.click^",
       "category": "MANUAL-REVIEW",
@@ -1343,7 +1279,7 @@
     },
     {
       "file": "src/security/malware.txt",
-      "line": 504,
+      "line": 398,
       "domain": "xy2-1469461062.cos.ap-jakarta.myqcloud.com",
       "rule": "||xy2-1469461062.cos.ap-jakarta.myqcloud.com^",
       "category": "MANUAL-REVIEW",
@@ -1351,199 +1287,47 @@
     },
     {
       "file": "src/security/malware.txt",
-      "line": 530,
+      "line": 424,
       "domain": "njqaowdto3tfbbco575fkmhahszxfw7fiprbfmt6y6kfy5fntt45akyd.onion",
       "rule": "||njqaowdto3tfbbco575fkmhahszxfw7fiprbfmt6y6kfy5fntt45akyd.onion^",
       "category": "MANUAL-REVIEW",
       "reason": "suspicious pattern: hash-like subdomain"
     },
     {
-      "file": "src/security/phishing.txt",
-      "line": 22,
-      "domain": "6b984680-b960-46de-abf5-8105f6c23637-00-3a16qtqqh16qp.riker.replit.dev",
-      "rule": "||6b984680-b960-46de-abf5-8105f6c23637-00-3a16qtqqh16qp.riker.replit.dev^",
+      "file": "src/security/malware.txt",
+      "line": 438,
+      "domain": "dh.1121103.xyz",
+      "rule": "||dh.1121103.xyz^",
       "category": "MANUAL-REVIEW",
       "reason": "suspicious pattern: long numeric string"
     },
     {
-      "file": "src/security/phishing.txt",
-      "line": 24,
-      "domain": "a0404678.xsph.ru",
-      "rule": "||a0404678.xsph.ru^",
-      "category": "MANUAL-REVIEW",
-      "reason": "suspicious pattern: long numeric string"
-    },
-    {
-      "file": "src/security/phishing.txt",
-      "line": 25,
-      "domain": "a0632235.xsph.ru",
-      "rule": "||a0632235.xsph.ru^",
-      "category": "MANUAL-REVIEW",
-      "reason": "suspicious pattern: long numeric string"
-    },
-    {
-      "file": "src/security/phishing.txt",
-      "line": 27,
-      "domain": "admin.amazon.fy43.gq",
-      "rule": "||admin.amazon.fy43.gq^",
+      "file": "src/security/malware.txt",
+      "line": 450,
+      "domain": "5dw.xyz",
+      "rule": "||5dw.xyz^",
       "category": "MANUAL-REVIEW",
       "reason": "suspicious pattern: high-abuse TLD"
     },
     {
-      "file": "src/security/phishing.txt",
-      "line": 32,
-      "domain": "att-102183.weeblysite.com",
-      "rule": "||att-102183.weeblysite.com^",
-      "category": "MANUAL-REVIEW",
-      "reason": "suspicious pattern: long numeric string"
-    },
-    {
-      "file": "src/security/phishing.txt",
-      "line": 33,
-      "domain": "att-102246.square.site",
-      "rule": "||att-102246.square.site^",
-      "category": "MANUAL-REVIEW",
-      "reason": "suspicious pattern: long numeric string"
-    },
-    {
-      "file": "src/security/phishing.txt",
-      "line": 34,
-      "domain": "att-109171.weeblysite.com",
-      "rule": "||att-109171.weeblysite.com^",
-      "category": "MANUAL-REVIEW",
-      "reason": "suspicious pattern: long numeric string"
-    },
-    {
-      "file": "src/security/phishing.txt",
-      "line": 35,
-      "domain": "att-109884-101719.weeblysite.com",
-      "rule": "||att-109884-101719.weeblysite.com^",
-      "category": "MANUAL-REVIEW",
-      "reason": "suspicious pattern: long numeric string"
-    },
-    {
-      "file": "src/security/phishing.txt",
-      "line": 36,
-      "domain": "att.iotscoe.att.com.zss.p.ttf.p3c.xyz",
-      "rule": "||att.iotscoe.att.com.zss.p.ttf.p3c.xyz^",
+      "file": "src/security/malware.txt",
+      "line": 456,
+      "domain": "awzcukx8j18sh9qy.top",
+      "rule": "||awzcukx8j18sh9qy.top^",
       "category": "MANUAL-REVIEW",
       "reason": "suspicious pattern: high-abuse TLD"
     },
     {
-      "file": "src/security/phishing.txt",
-      "line": 40,
-      "domain": "blackberry11079761.brizy.site",
-      "rule": "||blackberry11079761.brizy.site^",
-      "category": "MANUAL-REVIEW",
-      "reason": "suspicious pattern: long numeric string"
-    },
-    {
-      "file": "src/security/phishing.txt",
-      "line": 44,
-      "domain": "bt-103972.weeblysite.com",
-      "rule": "||bt-103972.weeblysite.com^",
-      "category": "MANUAL-REVIEW",
-      "reason": "suspicious pattern: long numeric string"
-    },
-    {
-      "file": "src/security/phishing.txt",
-      "line": 48,
-      "domain": "cox.com-6159368de39251d7a-login.id-107sbtd9cbhsbtd5d80a13c0db1f546757jnq9j5754675741482540.kylelierman.com",
-      "rule": "||cox.com-6159368de39251d7a-login.id-107sbtd9cbhsbtd5d80a13c0db1f546757jnq9j5754675741482540.kylelierman.com^",
-      "category": "MANUAL-REVIEW",
-      "reason": "suspicious pattern: long numeric string"
-    },
-    {
-      "file": "src/security/phishing.txt",
-      "line": 60,
-      "domain": "f106t.xyz",
-      "rule": "||f106t.xyz^",
-      "category": "MANUAL-REVIEW",
-      "reason": "suspicious pattern: high-abuse TLD"
-    },
-    {
-      "file": "src/security/phishing.txt",
-      "line": 61,
-      "domain": "fbcous-42402725.alfalschools.com",
-      "rule": "||fbcous-42402725.alfalschools.com^",
-      "category": "MANUAL-REVIEW",
-      "reason": "suspicious pattern: long numeric string"
-    },
-    {
-      "file": "src/security/phishing.txt",
-      "line": 62,
-      "domain": "fjkres.ga",
-      "rule": "||fjkres.ga^",
-      "category": "MANUAL-REVIEW",
-      "reason": "suspicious pattern: high-abuse TLD"
-    },
-    {
-      "file": "src/security/phishing.txt",
-      "line": 72,
-      "domain": "help.pass-google.tk",
-      "rule": "||help.pass-google.tk^",
-      "category": "MANUAL-REVIEW",
-      "reason": "suspicious pattern: high-abuse TLD"
-    },
-    {
-      "file": "src/security/phishing.txt",
-      "line": 78,
-      "domain": "jp-rakuten.c1p.top",
-      "rule": "||jp-rakuten.c1p.top^",
-      "category": "MANUAL-REVIEW",
-      "reason": "suspicious pattern: high-abuse TLD"
-    },
-    {
-      "file": "src/security/phishing.txt",
-      "line": 86,
-      "domain": "mail-101469.weeblysite.com",
-      "rule": "||mail-101469.weeblysite.com^",
-      "category": "MANUAL-REVIEW",
-      "reason": "suspicious pattern: long numeric string"
-    },
-    {
-      "file": "src/security/phishing.txt",
-      "line": 104,
-      "domain": "pub-25b8fe4b449649eaa0d8f1da683e6624.r2.dev",
-      "rule": "||pub-25b8fe4b449649eaa0d8f1da683e6624.r2.dev^",
-      "category": "MANUAL-REVIEW",
-      "reason": "suspicious pattern: long numeric string"
-    },
-    {
-      "file": "src/security/phishing.txt",
-      "line": 105,
-      "domain": "pub-887b04f9865d441eb72667c445935aca.r2.dev",
-      "rule": "||pub-887b04f9865d441eb72667c445935aca.r2.dev^",
-      "category": "MANUAL-REVIEW",
-      "reason": "suspicious pattern: long numeric string"
-    },
-    {
-      "file": "src/security/phishing.txt",
-      "line": 106,
-      "domain": "pub-93694d9b147e489ea2393d502af444cc.r2.dev",
-      "rule": "||pub-93694d9b147e489ea2393d502af444cc.r2.dev^",
+      "file": "src/security/malware.txt",
+      "line": 489,
+      "domain": "inclient2ejcdgs5afb7p3o6hqu5wqgpql7xypv3jfgkqxnnhzxodfyd.onion",
+      "rule": "||inclient2ejcdgs5afb7p3o6hqu5wqgpql7xypv3jfgkqxnnhzxodfyd.onion^",
       "category": "MANUAL-REVIEW",
       "reason": "suspicious pattern: hash-like subdomain"
     },
     {
       "file": "src/security/phishing.txt",
-      "line": 116,
-      "domain": "usps.com-trackwwx.top",
-      "rule": "||usps.com-trackwwx.top^",
-      "category": "MANUAL-REVIEW",
-      "reason": "suspicious pattern: high-abuse TLD"
-    },
-    {
-      "file": "src/security/phishing.txt",
-      "line": 120,
-      "domain": "246401010845776865578536310213226167.hanefra7bikiemta.com",
-      "rule": "||246401010845776865578536310213226167.hanefra7bikiemta.com^",
-      "category": "MANUAL-REVIEW",
-      "reason": "suspicious pattern: long numeric string"
-    },
-    {
-      "file": "src/security/phishing.txt",
-      "line": 121,
+      "line": 19,
       "domain": "633420676003173696369669608049612908.hanefra7bikiemta.com",
       "rule": "||633420676003173696369669608049612908.hanefra7bikiemta.com^",
       "category": "MANUAL-REVIEW",
@@ -1551,7 +1335,7 @@
     },
     {
       "file": "src/security/phishing.txt",
-      "line": 125,
+      "line": 23,
       "domain": "ac-06187367.benaiahgeneration.com",
       "rule": "||ac-06187367.benaiahgeneration.com^",
       "category": "MANUAL-REVIEW",
@@ -1559,7 +1343,7 @@
     },
     {
       "file": "src/security/phishing.txt",
-      "line": 126,
+      "line": 24,
       "domain": "allegrolokalnie.pl-ogloszenie-954059692.top",
       "rule": "||allegrolokalnie.pl-ogloszenie-954059692.top^",
       "category": "MANUAL-REVIEW",
@@ -1567,7 +1351,7 @@
     },
     {
       "file": "src/security/phishing.txt",
-      "line": 132,
+      "line": 30,
       "domain": "att-102175-100112.square.site",
       "rule": "||att-102175-100112.square.site^",
       "category": "MANUAL-REVIEW",
@@ -1575,7 +1359,7 @@
     },
     {
       "file": "src/security/phishing.txt",
-      "line": 134,
+      "line": 32,
       "domain": "attcom-104553.square.site",
       "rule": "||attcom-104553.square.site^",
       "category": "MANUAL-REVIEW",
@@ -1583,7 +1367,7 @@
     },
     {
       "file": "src/security/phishing.txt",
-      "line": 138,
+      "line": 36,
       "domain": "authenticationcatrust.xyz",
       "rule": "||authenticationcatrust.xyz^",
       "category": "MANUAL-REVIEW",
@@ -1591,7 +1375,7 @@
     },
     {
       "file": "src/security/phishing.txt",
-      "line": 144,
+      "line": 42,
       "domain": "bafybeidfwnfww3hhzczb3q6yyrwr7obohqapgsx2arsbmhflaogn4to5bi.ipfs.dweb.link",
       "rule": "||bafybeidfwnfww3hhzczb3q6yyrwr7obohqapgsx2arsbmhflaogn4to5bi.ipfs.dweb.link^",
       "category": "MANUAL-REVIEW",
@@ -1599,7 +1383,7 @@
     },
     {
       "file": "src/security/phishing.txt",
-      "line": 148,
+      "line": 46,
       "domain": "bncrfikzparvafgxijafqfvznuxnvadpjakbwpgeyumarbm.66ghz.com",
       "rule": "||bncrfikzparvafgxijafqfvznuxnvadpjakbwpgeyumarbm.66ghz.com^",
       "category": "MANUAL-REVIEW",
@@ -1607,7 +1391,7 @@
     },
     {
       "file": "src/security/phishing.txt",
-      "line": 162,
+      "line": 60,
       "domain": "ebay.co.uk.12314358311.kim",
       "rule": "||ebay.co.uk.12314358311.kim^",
       "category": "MANUAL-REVIEW",
@@ -1615,7 +1399,7 @@
     },
     {
       "file": "src/security/phishing.txt",
-      "line": 169,
+      "line": 67,
       "domain": "fb.com-43517431.jaynerenault.co",
       "rule": "||fb.com-43517431.jaynerenault.co^",
       "category": "MANUAL-REVIEW",
@@ -1623,7 +1407,7 @@
     },
     {
       "file": "src/security/phishing.txt",
-      "line": 171,
+      "line": 69,
       "domain": "foundations-admin-10000005546884952.ml",
       "rule": "||foundations-admin-10000005546884952.ml^",
       "category": "MANUAL-REVIEW",
@@ -1631,7 +1415,7 @@
     },
     {
       "file": "src/security/phishing.txt",
-      "line": 173,
+      "line": 71,
       "domain": "fuerstenberg-porzellan-9398680771.rumahtahfidzmhrq.com",
       "rule": "||fuerstenberg-porzellan-9398680771.rumahtahfidzmhrq.com^",
       "category": "MANUAL-REVIEW",
@@ -1639,7 +1423,7 @@
     },
     {
       "file": "src/security/phishing.txt",
-      "line": 202,
+      "line": 100,
       "domain": "p86p.xyz",
       "rule": "||p86p.xyz^",
       "category": "MANUAL-REVIEW",
@@ -1647,7 +1431,7 @@
     },
     {
       "file": "src/security/phishing.txt",
-      "line": 207,
+      "line": 105,
       "domain": "pub-f999e6985832468cba41a76c63254f25.r2.dev",
       "rule": "||pub-f999e6985832468cba41a76c63254f25.r2.dev^",
       "category": "MANUAL-REVIEW",
@@ -1655,7 +1439,7 @@
     },
     {
       "file": "src/security/phishing.txt",
-      "line": 214,
+      "line": 112,
       "domain": "sbc-104862.weeblysite.com",
       "rule": "||sbc-104862.weeblysite.com^",
       "category": "MANUAL-REVIEW",
@@ -1663,7 +1447,7 @@
     },
     {
       "file": "src/security/phishing.txt",
-      "line": 223,
+      "line": 121,
       "domain": "4003659.com",
       "rule": "||4003659.com^",
       "category": "MANUAL-REVIEW",
@@ -1671,7 +1455,7 @@
     },
     {
       "file": "src/security/phishing.txt",
-      "line": 224,
+      "line": 122,
       "domain": "48thti854.xyz",
       "rule": "||48thti854.xyz^",
       "category": "MANUAL-REVIEW",
@@ -1679,7 +1463,7 @@
     },
     {
       "file": "src/security/phishing.txt",
-      "line": 226,
+      "line": 124,
       "domain": "586b63e6473105292.temporary.link",
       "rule": "||586b63e6473105292.temporary.link^",
       "category": "MANUAL-REVIEW",
@@ -1687,7 +1471,7 @@
     },
     {
       "file": "src/security/phishing.txt",
-      "line": 232,
+      "line": 130,
       "domain": "alkjfaslk.ga",
       "rule": "||alkjfaslk.ga^",
       "category": "MANUAL-REVIEW",
@@ -1695,7 +1479,7 @@
     },
     {
       "file": "src/security/phishing.txt",
-      "line": 236,
+      "line": 134,
       "domain": "app-ngoyowh749384280048.qt4jzy1ros-zqy3jd8xq3kg.p.temp-site.link",
       "rule": "||app-ngoyowh749384280048.qt4jzy1ros-zqy3jd8xq3kg.p.temp-site.link^",
       "category": "MANUAL-REVIEW",
@@ -1703,7 +1487,7 @@
     },
     {
       "file": "src/security/phishing.txt",
-      "line": 241,
+      "line": 139,
       "domain": "att-107129.square.site",
       "rule": "||att-107129.square.site^",
       "category": "MANUAL-REVIEW",
@@ -1711,7 +1495,7 @@
     },
     {
       "file": "src/security/phishing.txt",
-      "line": 244,
+      "line": 142,
       "domain": "bafybeia73omtu2e7gzjnfdbxy36bluezyy6fbysqw2kmfqndaly34zxof4.ipfs.nftstorage.link",
       "rule": "||bafybeia73omtu2e7gzjnfdbxy36bluezyy6fbysqw2kmfqndaly34zxof4.ipfs.nftstorage.link^",
       "category": "MANUAL-REVIEW",
@@ -1719,7 +1503,7 @@
     },
     {
       "file": "src/security/phishing.txt",
-      "line": 257,
+      "line": 155,
       "domain": "entry-auth-cgi-bin-mail-biglobe-63f4592429838.pesat.co",
       "rule": "||entry-auth-cgi-bin-mail-biglobe-63f4592429838.pesat.co^",
       "category": "MANUAL-REVIEW",
@@ -1727,7 +1511,7 @@
     },
     {
       "file": "src/security/phishing.txt",
-      "line": 259,
+      "line": 157,
       "domain": "eu-236.top",
       "rule": "||eu-236.top^",
       "category": "MANUAL-REVIEW",
@@ -1735,7 +1519,7 @@
     },
     {
       "file": "src/security/phishing.txt",
-      "line": 263,
+      "line": 161,
       "domain": "fbs-10254040000-req-25465887869210025.duckdns.org",
       "rule": "||fbs-10254040000-req-25465887869210025.duckdns.org^",
       "category": "MANUAL-REVIEW",
@@ -1743,7 +1527,7 @@
     },
     {
       "file": "src/security/phishing.txt",
-      "line": 264,
+      "line": 162,
       "domain": "ff-exchange.top",
       "rule": "||ff-exchange.top^",
       "category": "MANUAL-REVIEW",
@@ -1751,7 +1535,7 @@
     },
     {
       "file": "src/security/phishing.txt",
-      "line": 274,
+      "line": 172,
       "domain": "hdviurjndbbdgzxetsbwdbbdgzxetsbwdbbdgzxetsbwdb.0g0ps0.cn",
       "rule": "||hdviurjndbbdgzxetsbwdbbdgzxetsbwdbbdgzxetsbwdb.0g0ps0.cn^",
       "category": "MANUAL-REVIEW",
@@ -1759,7 +1543,7 @@
     },
     {
       "file": "src/security/phishing.txt",
-      "line": 279,
+      "line": 177,
       "domain": "in.fbcom-617640559.astyf.net",
       "rule": "||in.fbcom-617640559.astyf.net^",
       "category": "MANUAL-REVIEW",
@@ -1767,7 +1551,7 @@
     },
     {
       "file": "src/security/phishing.txt",
-      "line": 280,
+      "line": 178,
       "domain": "instabot.apocopate.top",
       "rule": "||instabot.apocopate.top^",
       "category": "MANUAL-REVIEW",
@@ -1775,7 +1559,7 @@
     },
     {
       "file": "src/security/phishing.txt",
-      "line": 284,
+      "line": 182,
       "domain": "jp.gom-yk.top",
       "rule": "||jp.gom-yk.top^",
       "category": "MANUAL-REVIEW",
@@ -1783,7 +1567,7 @@
     },
     {
       "file": "src/security/phishing.txt",
-      "line": 285,
+      "line": 183,
       "domain": "juno-106439.weeblysite.com",
       "rule": "||juno-106439.weeblysite.com^",
       "category": "MANUAL-REVIEW",
@@ -1791,7 +1575,7 @@
     },
     {
       "file": "src/security/phishing.txt",
-      "line": 289,
+      "line": 187,
       "domain": "limit-fbk-747083104.wareed.net",
       "rule": "||limit-fbk-747083104.wareed.net^",
       "category": "MANUAL-REVIEW",
@@ -1799,7 +1583,7 @@
     },
     {
       "file": "src/security/phishing.txt",
-      "line": 297,
+      "line": 195,
       "domain": "mcclellanparksecuresharefileonline.on.fleek.co",
       "rule": "||mcclellanparksecuresharefileonline.on.fleek.co^",
       "category": "MANUAL-REVIEW",
@@ -1807,7 +1591,7 @@
     },
     {
       "file": "src/security/phishing.txt",
-      "line": 301,
+      "line": 199,
       "domain": "next-point-4000000054879526439.tk",
       "rule": "||next-point-4000000054879526439.tk^",
       "category": "MANUAL-REVIEW",
@@ -1815,7 +1599,7 @@
     },
     {
       "file": "src/security/phishing.txt",
-      "line": 305,
+      "line": 203,
       "domain": "pub-8cb2f3c9e37348ab887c2354685a984b.r2.dev",
       "rule": "||pub-8cb2f3c9e37348ab887c2354685a984b.r2.dev^",
       "category": "MANUAL-REVIEW",
@@ -1823,7 +1607,7 @@
     },
     {
       "file": "src/security/phishing.txt",
-      "line": 306,
+      "line": 204,
       "domain": "pub-acc327163eeb410bac3630b4251ca13f.r2.dev",
       "rule": "||pub-acc327163eeb410bac3630b4251ca13f.r2.dev^",
       "category": "MANUAL-REVIEW",
@@ -1831,7 +1615,7 @@
     },
     {
       "file": "src/security/phishing.txt",
-      "line": 307,
+      "line": 205,
       "domain": "pub-b0dffcf85c4e4e0da701472e315fbc10.r2.dev",
       "rule": "||pub-b0dffcf85c4e4e0da701472e315fbc10.r2.dev^",
       "category": "MANUAL-REVIEW",
@@ -1839,7 +1623,7 @@
     },
     {
       "file": "src/security/phishing.txt",
-      "line": 308,
+      "line": 206,
       "domain": "pub-bb18b066162048c9bec0ff3bc2217800.r2.dev",
       "rule": "||pub-bb18b066162048c9bec0ff3bc2217800.r2.dev^",
       "category": "MANUAL-REVIEW",
@@ -1847,7 +1631,7 @@
     },
     {
       "file": "src/security/phishing.txt",
-      "line": 309,
+      "line": 207,
       "domain": "pub-d483a085a76d445eaee7c66ed25b087c.r2.dev",
       "rule": "||pub-d483a085a76d445eaee7c66ed25b087c.r2.dev^",
       "category": "MANUAL-REVIEW",
@@ -1855,7 +1639,7 @@
     },
     {
       "file": "src/security/phishing.txt",
-      "line": 310,
+      "line": 208,
       "domain": "pub-d613fd5e521c4dd888f0abd575bf4791.r2.dev",
       "rule": "||pub-d613fd5e521c4dd888f0abd575bf4791.r2.dev^",
       "category": "MANUAL-REVIEW",
@@ -1863,7 +1647,7 @@
     },
     {
       "file": "src/security/phishing.txt",
-      "line": 311,
+      "line": 209,
       "domain": "pub-e3af7f1aacf549a5b74afc9d906276c5.r2.dev",
       "rule": "||pub-e3af7f1aacf549a5b74afc9d906276c5.r2.dev^",
       "category": "MANUAL-REVIEW",
@@ -1871,7 +1655,7 @@
     },
     {
       "file": "src/security/phishing.txt",
-      "line": 329,
+      "line": 227,
       "domain": "a0644609.xsph.ru",
       "rule": "||a0644609.xsph.ru^",
       "category": "MANUAL-REVIEW",
@@ -1879,7 +1663,7 @@
     },
     {
       "file": "src/security/phishing.txt",
-      "line": 332,
+      "line": 230,
       "domain": "absxomail.cf",
       "rule": "||absxomail.cf^",
       "category": "MANUAL-REVIEW",
@@ -1887,7 +1671,7 @@
     },
     {
       "file": "src/security/phishing.txt",
-      "line": 334,
+      "line": 232,
       "domain": "account-update-services.jmyhtncf3rl1nlfa2gjpga.xyz",
       "rule": "||account-update-services.jmyhtncf3rl1nlfa2gjpga.xyz^",
       "category": "MANUAL-REVIEW",
@@ -1895,7 +1679,7 @@
     },
     {
       "file": "src/security/phishing.txt",
-      "line": 336,
+      "line": 234,
       "domain": "albums-28291265.nemsawy.com",
       "rule": "||albums-28291265.nemsawy.com^",
       "category": "MANUAL-REVIEW",
@@ -1903,7 +1687,7 @@
     },
     {
       "file": "src/security/phishing.txt",
-      "line": 350,
+      "line": 248,
       "domain": "att-mail-login-101056.square.site",
       "rule": "||att-mail-login-101056.square.site^",
       "category": "MANUAL-REVIEW",
@@ -1911,7 +1695,7 @@
     },
     {
       "file": "src/security/phishing.txt",
-      "line": 352,
+      "line": 250,
       "domain": "b206p.xyz",
       "rule": "||b206p.xyz^",
       "category": "MANUAL-REVIEW",
@@ -1919,7 +1703,7 @@
     },
     {
       "file": "src/security/phishing.txt",
-      "line": 353,
+      "line": 251,
       "domain": "bafybeibnkcf3t5gnn73ws6mzy3ntctlha4dzc6wkkhrzypck6uzdth37pm.ipfs.dweb.link",
       "rule": "||bafybeibnkcf3t5gnn73ws6mzy3ntctlha4dzc6wkkhrzypck6uzdth37pm.ipfs.dweb.link^",
       "category": "MANUAL-REVIEW",
@@ -1927,7 +1711,7 @@
     },
     {
       "file": "src/security/phishing.txt",
-      "line": 357,
+      "line": 255,
       "domain": "bpydfhtbwttekweynfjbgthigfahugrgdzqngagb.66ghz.com",
       "rule": "||bpydfhtbwttekweynfjbgthigfahugrgdzqngagb.66ghz.com^",
       "category": "MANUAL-REVIEW",
@@ -1935,7 +1719,7 @@
     },
     {
       "file": "src/security/phishing.txt",
-      "line": 373,
+      "line": 271,
       "domain": "fbcom-30932019.intertrans-inc.com",
       "rule": "||fbcom-30932019.intertrans-inc.com^",
       "category": "MANUAL-REVIEW",
@@ -1943,7 +1727,7 @@
     },
     {
       "file": "src/security/phishing.txt",
-      "line": 375,
+      "line": 273,
       "domain": "fidelityworkplacekt.click",
       "rule": "||fidelityworkplacekt.click^",
       "category": "MANUAL-REVIEW",
@@ -1951,7 +1735,7 @@
     },
     {
       "file": "src/security/phishing.txt",
-      "line": 400,
+      "line": 298,
       "domain": "newbrushwork.click",
       "rule": "||newbrushwork.click^",
       "category": "MANUAL-REVIEW",
@@ -1959,7 +1743,7 @@
     },
     {
       "file": "src/security/phishing.txt",
-      "line": 410,
+      "line": 308,
       "domain": "pub-b2c2b8b89c5b430aa0c4d7e21c7cc5d7.r2.dev",
       "rule": "||pub-b2c2b8b89c5b430aa0c4d7e21c7cc5d7.r2.dev^",
       "category": "MANUAL-REVIEW",
@@ -1967,7 +1751,7 @@
     },
     {
       "file": "src/security/phishing.txt",
-      "line": 411,
+      "line": 309,
       "domain": "pub-ea79c93ce4e948828248b3d77591e478.r2.dev",
       "rule": "||pub-ea79c93ce4e948828248b3d77591e478.r2.dev^",
       "category": "MANUAL-REVIEW",
@@ -1975,7 +1759,7 @@
     },
     {
       "file": "src/security/phishing.txt",
-      "line": 417,
+      "line": 315,
       "domain": "revolution-admin-1000200301234567891023456789101280.tk",
       "rule": "||revolution-admin-1000200301234567891023456789101280.tk^",
       "category": "MANUAL-REVIEW",
@@ -1983,7 +1767,7 @@
     },
     {
       "file": "src/security/phishing.txt",
-      "line": 421,
+      "line": 319,
       "domain": "sheeeshesshh.top",
       "rule": "||sheeeshesshh.top^",
       "category": "MANUAL-REVIEW",
@@ -1991,7 +1775,7 @@
     },
     {
       "file": "src/security/phishing.txt",
-      "line": 426,
+      "line": 324,
       "domain": "3d49ce61-d4a2-44a5-a03c-7e32eb10f0fd.id.repl.co",
       "rule": "||3d49ce61-d4a2-44a5-a03c-7e32eb10f0fd.id.repl.co^",
       "category": "MANUAL-REVIEW",
@@ -1999,7 +1783,7 @@
     },
     {
       "file": "src/security/phishing.txt",
-      "line": 429,
+      "line": 327,
       "domain": "6nxfaccnd4nj1.richardl.xyz",
       "rule": "||6nxfaccnd4nj1.richardl.xyz^",
       "category": "MANUAL-REVIEW",
@@ -2007,7 +1791,7 @@
     },
     {
       "file": "src/security/phishing.txt",
-      "line": 433,
+      "line": 331,
       "domain": "aggiornamefresto.xyz",
       "rule": "||aggiornamefresto.xyz^",
       "category": "MANUAL-REVIEW",
@@ -2015,7 +1799,7 @@
     },
     {
       "file": "src/security/phishing.txt",
-      "line": 436,
+      "line": 334,
       "domain": "amazom6.top",
       "rule": "||amazom6.top^",
       "category": "MANUAL-REVIEW",
@@ -2023,7 +1807,7 @@
     },
     {
       "file": "src/security/phishing.txt",
-      "line": 439,
+      "line": 337,
       "domain": "appeal-cc9834565ei.surge.sh",
       "rule": "||appeal-cc9834565ei.surge.sh^",
       "category": "MANUAL-REVIEW",
@@ -2031,7 +1815,7 @@
     },
     {
       "file": "src/security/phishing.txt",
-      "line": 444,
+      "line": 342,
       "domain": "att.owes5.xyz",
       "rule": "||att.owes5.xyz^",
       "category": "MANUAL-REVIEW",
@@ -2039,7 +1823,7 @@
     },
     {
       "file": "src/security/phishing.txt",
-      "line": 445,
+      "line": 343,
       "domain": "attcom-108726.weeblysite.com",
       "rule": "||attcom-108726.weeblysite.com^",
       "category": "MANUAL-REVIEW",
@@ -2047,7 +1831,7 @@
     },
     {
       "file": "src/security/phishing.txt",
-      "line": 447,
+      "line": 345,
       "domain": "bafkreig3uzw2bwrnqsgsxteay5fwdw7y7uke4inhbcnhkbxupotjkn2fg4.ipfs.dweb.link",
       "rule": "||bafkreig3uzw2bwrnqsgsxteay5fwdw7y7uke4inhbcnhkbxupotjkn2fg4.ipfs.dweb.link^",
       "category": "MANUAL-REVIEW",
@@ -2055,7 +1839,7 @@
     },
     {
       "file": "src/security/phishing.txt",
-      "line": 448,
+      "line": 346,
       "domain": "bafybeib67akc3pdd75vo3tzyq6f4fntw5ltcacdww5ebcasnmcw2eqltfu.ipfs.dweb.link",
       "rule": "||bafybeib67akc3pdd75vo3tzyq6f4fntw5ltcacdww5ebcasnmcw2eqltfu.ipfs.dweb.link^",
       "category": "MANUAL-REVIEW",
@@ -2063,7 +1847,7 @@
     },
     {
       "file": "src/security/phishing.txt",
-      "line": 449,
+      "line": 347,
       "domain": "bafybeifqgmmoxvqcvd43qelwyqywlc6bb5z3enzb5cp2h5pm6olacvzwpu.ipfs.cf-ipfs.com",
       "rule": "||bafybeifqgmmoxvqcvd43qelwyqywlc6bb5z3enzb5cp2h5pm6olacvzwpu.ipfs.cf-ipfs.com^",
       "category": "MANUAL-REVIEW",
@@ -2071,7 +1855,7 @@
     },
     {
       "file": "src/security/phishing.txt",
-      "line": 466,
+      "line": 364,
       "domain": "dikyml.tk",
       "rule": "||dikyml.tk^",
       "category": "MANUAL-REVIEW",
@@ -2079,7 +1863,7 @@
     },
     {
       "file": "src/security/phishing.txt",
-      "line": 468,
+      "line": 366,
       "domain": "fb-recover-help-1000001234598763507730214.tk",
       "rule": "||fb-recover-help-1000001234598763507730214.tk^",
       "category": "MANUAL-REVIEW",
@@ -2087,7 +1871,7 @@
     },
     {
       "file": "src/security/phishing.txt",
-      "line": 495,
+      "line": 393,
       "domain": "login-screen-102425.square.site",
       "rule": "||login-screen-102425.square.site^",
       "category": "MANUAL-REVIEW",
@@ -2095,7 +1879,7 @@
     },
     {
       "file": "src/security/phishing.txt",
-      "line": 502,
+      "line": 400,
       "domain": "mfb-10061578.trend99.click",
       "rule": "||mfb-10061578.trend99.click^",
       "category": "MANUAL-REVIEW",
@@ -2103,7 +1887,7 @@
     },
     {
       "file": "src/security/phishing.txt",
-      "line": 504,
+      "line": 402,
       "domain": "my-site-106310-109049.weeblysite.com",
       "rule": "||my-site-106310-109049.weeblysite.com^",
       "category": "MANUAL-REVIEW",
@@ -2111,7 +1895,7 @@
     },
     {
       "file": "src/security/phishing.txt",
-      "line": 517,
+      "line": 415,
       "domain": "pub-f3f40dbfb5a8433b99c34aef38e8f9f8.r2.dev",
       "rule": "||pub-f3f40dbfb5a8433b99c34aef38e8f9f8.r2.dev^",
       "category": "MANUAL-REVIEW",
@@ -2119,9 +1903,177 @@
     },
     {
       "file": "src/security/phishing.txt",
-      "line": 520,
+      "line": 418,
       "domain": "read-38506088.bid-digital.com",
       "rule": "||read-38506088.bid-digital.com^",
+      "category": "MANUAL-REVIEW",
+      "reason": "suspicious pattern: long numeric string"
+    },
+    {
+      "file": "src/security/phishing.txt",
+      "line": 428,
+      "domain": "55185156.neu3829ism.shop",
+      "rule": "||55185156.neu3829ism.shop^",
+      "category": "MANUAL-REVIEW",
+      "reason": "suspicious pattern: long numeric string"
+    },
+    {
+      "file": "src/security/phishing.txt",
+      "line": 432,
+      "domain": "a0537332.xsph.ru",
+      "rule": "||a0537332.xsph.ru^",
+      "category": "MANUAL-REVIEW",
+      "reason": "suspicious pattern: long numeric string"
+    },
+    {
+      "file": "src/security/phishing.txt",
+      "line": 449,
+      "domain": "att-101327.weeblysite.com",
+      "rule": "||att-101327.weeblysite.com^",
+      "category": "MANUAL-REVIEW",
+      "reason": "suspicious pattern: long numeric string"
+    },
+    {
+      "file": "src/security/phishing.txt",
+      "line": 452,
+      "domain": "bafybeiahm77qcsgl5bk7vijfmflot4j5lblxm3w2kjc7olfnmvpxhuytde.ipfs.dweb.link",
+      "rule": "||bafybeiahm77qcsgl5bk7vijfmflot4j5lblxm3w2kjc7olfnmvpxhuytde.ipfs.dweb.link^",
+      "category": "MANUAL-REVIEW",
+      "reason": "suspicious pattern: hash-like subdomain"
+    },
+    {
+      "file": "src/security/phishing.txt",
+      "line": 453,
+      "domain": "bar-mall.top",
+      "rule": "||bar-mall.top^",
+      "category": "MANUAL-REVIEW",
+      "reason": "suspicious pattern: high-abuse TLD"
+    },
+    {
+      "file": "src/security/phishing.txt",
+      "line": 462,
+      "domain": "cac.programtts.top",
+      "rule": "||cac.programtts.top^",
+      "category": "MANUAL-REVIEW",
+      "reason": "suspicious pattern: high-abuse TLD"
+    },
+    {
+      "file": "src/security/phishing.txt",
+      "line": 463,
+      "domain": "case-1018686714284.pihayy.com",
+      "rule": "||case-1018686714284.pihayy.com^",
+      "category": "MANUAL-REVIEW",
+      "reason": "suspicious pattern: long numeric string"
+    },
+    {
+      "file": "src/security/phishing.txt",
+      "line": 466,
+      "domain": "chat-whatsapp-notnot.garena-ff-dm.tk",
+      "rule": "||chat-whatsapp-notnot.garena-ff-dm.tk^",
+      "category": "MANUAL-REVIEW",
+      "reason": "suspicious pattern: high-abuse TLD"
+    },
+    {
+      "file": "src/security/phishing.txt",
+      "line": 470,
+      "domain": "com-trackdna.top",
+      "rule": "||com-trackdna.top^",
+      "category": "MANUAL-REVIEW",
+      "reason": "suspicious pattern: high-abuse TLD"
+    },
+    {
+      "file": "src/security/phishing.txt",
+      "line": 471,
+      "domain": "com-trackfbd.top",
+      "rule": "||com-trackfbd.top^",
+      "category": "MANUAL-REVIEW",
+      "reason": "suspicious pattern: high-abuse TLD"
+    },
+    {
+      "file": "src/security/phishing.txt",
+      "line": 481,
+      "domain": "fbcom-72725120.kiler.net",
+      "rule": "||fbcom-72725120.kiler.net^",
+      "category": "MANUAL-REVIEW",
+      "reason": "suspicious pattern: long numeric string"
+    },
+    {
+      "file": "src/security/phishing.txt",
+      "line": 483,
+      "domain": "finessdappssync.xyz",
+      "rule": "||finessdappssync.xyz^",
+      "category": "MANUAL-REVIEW",
+      "reason": "suspicious pattern: high-abuse TLD"
+    },
+    {
+      "file": "src/security/phishing.txt",
+      "line": 498,
+      "domain": "l0ginmicrsoft0nline.k12155151555151454185515156.cc",
+      "rule": "||l0ginmicrsoft0nline.k12155151555151454185515156.cc^",
+      "category": "MANUAL-REVIEW",
+      "reason": "suspicious pattern: long numeric string"
+    },
+    {
+      "file": "src/security/phishing.txt",
+      "line": 505,
+      "domain": "mlbb-eventpzs.ml",
+      "rule": "||mlbb-eventpzs.ml^",
+      "category": "MANUAL-REVIEW",
+      "reason": "suspicious pattern: high-abuse TLD"
+    },
+    {
+      "file": "src/security/phishing.txt",
+      "line": 509,
+      "domain": "norelyagrcredit.click",
+      "rule": "||norelyagrcredit.click^",
+      "category": "MANUAL-REVIEW",
+      "reason": "suspicious pattern: high-abuse TLD"
+    },
+    {
+      "file": "src/security/phishing.txt",
+      "line": 514,
+      "domain": "plaunch-copyrighted-fb-2424332899.premiumshapers.com",
+      "rule": "||plaunch-copyrighted-fb-2424332899.premiumshapers.com^",
+      "category": "MANUAL-REVIEW",
+      "reason": "suspicious pattern: long numeric string"
+    },
+    {
+      "file": "src/security/phishing.txt",
+      "line": 516,
+      "domain": "pub-2267df9ff836441984ca86814b4f5d85.r2.dev",
+      "rule": "||pub-2267df9ff836441984ca86814b4f5d85.r2.dev^",
+      "category": "MANUAL-REVIEW",
+      "reason": "suspicious pattern: long numeric string"
+    },
+    {
+      "file": "src/security/phishing.txt",
+      "line": 517,
+      "domain": "pub-f331c3a02ce34d5c8a96925f3f40081b.r2.dev",
+      "rule": "||pub-f331c3a02ce34d5c8a96925f3f40081b.r2.dev^",
+      "category": "MANUAL-REVIEW",
+      "reason": "suspicious pattern: hash-like subdomain"
+    },
+    {
+      "file": "src/security/phishing.txt",
+      "line": 518,
+      "domain": "pub-fa147a3cddd04e9588b0d0a71d6d87fb.r2.dev",
+      "rule": "||pub-fa147a3cddd04e9588b0d0a71d6d87fb.r2.dev^",
+      "category": "MANUAL-REVIEW",
+      "reason": "suspicious pattern: hash-like subdomain"
+    },
+    {
+      "file": "src/security/phishing.txt",
+      "line": 519,
+      "domain": "r105663.hostde38.fornex.host",
+      "rule": "||r105663.hostde38.fornex.host^",
+      "category": "MANUAL-REVIEW",
+      "reason": "suspicious pattern: long numeric string"
+    },
+    {
+      "file": "src/security/phishing.txt",
+      "line": 520,
+      "domain": "resub-42173268.dargolshop.com",
+      "rule": "||resub-42173268.dargolshop.com^",
       "category": "MANUAL-REVIEW",
       "reason": "suspicious pattern: long numeric string"
     }
