@@ -26,7 +26,7 @@ import re
 # ShieldNova project version (SemVer). Single source of truth — README
 # badge, GitHub release tags, and any future log banners read from here.
 # Bump on every release.
-__version__ = "2.2.4"
+__version__ = "2.2.5"
 
 
 # ── Regex primitives ────────────────────────────────────────────────────────
@@ -119,3 +119,26 @@ def parse_adguard_rule(line: str) -> str | None:
     if not is_valid_domain(domain):
         return None
     return domain
+
+
+# ── Functional hosts ────────────────────────────────────────────────────────
+
+def is_within(name: str, domain: str) -> bool:
+    """True if `name` is `domain` or a name under it."""
+    return name == domain or name.endswith("." + domain)
+
+
+def load_functional_hosts(cfg: dict) -> dict[str, str]:
+    """Hosts no rule may block, from config/critical_domains.json
+    ("functional_hosts"): host -> what stops working if it is blocked."""
+    hosts = cfg.get("functional_hosts", {}).get("hosts", [])
+    return {h.lower().strip("."): why for h, why in hosts}
+
+
+def functional_hosts_blocked(rule_domain: str, hosts) -> list[str]:
+    """The functional hosts a ||rule_domain^ rule would block: the rule's
+    domain itself and every name under it. A rule for a name *under* a
+    functional host (pgdt.gtimg.cn under gtimg.cn) blocks only that name
+    and is not counted."""
+    d = rule_domain.lower().strip(".")
+    return sorted(h for h in hosts if is_within(h, d))

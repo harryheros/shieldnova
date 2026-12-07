@@ -15,7 +15,8 @@
 ! --- LINE Ads ---
 ||ad.line-scdn.net^                         ! LINE ad static assets
 ||adserver.line-apps.com^                   ! LINE ad server
-||obs.line-scdn.net^                        ! LINE ad / impression assets
+! NOTE: obs.line-scdn.net NOT blocked — it is LINE's object storage for
+! images and media in chats, albums and official accounts.
 
 ! --- Appier / Taiwan Advertising ---
 ||adcloud.jp^                               ! Appier CrossX advertising delivery

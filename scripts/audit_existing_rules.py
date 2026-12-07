@@ -8,7 +8,8 @@ pollution from previous threat intel fetches.
 Classification data is loaded from config/critical_domains.json.
 
 Output categories:
-  MUST-REMOVE   — known service that should never be blocked (immediate action)
+  MUST-REMOVE   — known service that should never be blocked, or a rule that
+                  would block a functional host (immediate action)
   HOSTING       — subdomain of a hosting platform (human review required)
   MANUAL-REVIEW — suspicious characteristics warrant inspection
   SAFE          — no issues detected
@@ -32,7 +33,11 @@ CONFIG  = ROOT / 'config' / 'critical_domains.json'
 
 # Shared rule parsing — see scripts/_common.py
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from _common import parse_adguard_rule  # noqa: E402
+from _common import (  # noqa: E402
+    functional_hosts_blocked,
+    load_functional_hosts,
+    parse_adguard_rule,
+)
 
 SUSPICIOUS_PATTERNS_FALLBACK: list[tuple[re.Pattern, str]] = [
     (re.compile(r'\d{6,}'),                   "long numeric string"),
@@ -116,9 +121,17 @@ def is_subdomain_of(domain: str, apex: str) -> bool:
 def classify(domain: str, must_never: set, tier0_core_apexes: set,
              hosting_subs: set, hosting_apexes: set,
              reviewed_hosting: set | None = None,
-             suspicious_patterns: list[tuple[re.Pattern, str]] | None = None
+             suspicious_patterns: list[tuple[re.Pattern, str]] | None = None,
+             functional_hosts: dict[str, str] | None = None,
              ) -> tuple[str, str]:
     d = domain.lower().strip('.')
+
+    # A feed listed something on a host people use (a file on a package
+    # mirror): the rule would block the host, not the threat.
+    if functional_hosts:
+        hit = functional_hosts_blocked(d, functional_hosts)
+        if hit:
+            return "MUST-REMOVE", f"would block {hit[0]} ({functional_hosts[hit[0]]})"
 
     # Direct must-never match
     if d in must_never:
@@ -164,7 +177,8 @@ def classify(domain: str, must_never: set, tier0_core_apexes: set,
 def audit_file(filepath: Path, must_never, tier0_core_apexes,
                hosting_subs, hosting_apexes,
                reviewed_hosting: set | None = None,
-               suspicious_patterns: list[tuple[re.Pattern, str]] | None = None
+               suspicious_patterns: list[tuple[re.Pattern, str]] | None = None,
+               functional_hosts: dict[str, str] | None = None,
                ) -> list[dict]:
     findings = []
     with open(filepath, encoding='utf-8') as f:
@@ -182,6 +196,7 @@ def audit_file(filepath: Path, must_never, tier0_core_apexes,
                 domain, must_never, tier0_core_apexes, hosting_subs, hosting_apexes,
                 reviewed_hosting=reviewed_hosting,
                 suspicious_patterns=suspicious_patterns,
+                functional_hosts=functional_hosts,
             )
             if category != 'SAFE':
                 findings.append({
@@ -236,6 +251,7 @@ def main() -> int:
     cfg = load_config()
     must_never, tier0_core_apexes, hosting_subs, hosting_apexes, reviewed_hosting = build_classifiers(cfg)
     suspicious_patterns = load_suspicious_patterns(cfg)
+    functional_hosts = load_functional_hosts(cfg)
 
     if not SRC_DIR.exists():
         print(f'[audit] ERROR: src/security/ not found at {SRC_DIR}')
@@ -247,6 +263,7 @@ def main() -> int:
             txt_file, must_never, tier0_core_apexes, hosting_subs, hosting_apexes,
             reviewed_hosting=reviewed_hosting,
             suspicious_patterns=suspicious_patterns,
+            functional_hosts=functional_hosts,
         )
         all_findings.extend(findings)
 

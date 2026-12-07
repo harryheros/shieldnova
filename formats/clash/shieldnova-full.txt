@@ -1,7 +1,7 @@
 # ShieldNova - Full (Global)
 # Homepage: https://github.com/harryheros/shieldnova
-# Built: 2026-12-02 15:23:19 UTC
-# Total: 1315
+# Built: 2026-12-07 03:34:46 UTC
+# Total: 1350
 payload:
   - DOMAIN-SUFFIX,google-analytics.com
   - DOMAIN-SUFFIX,googletagmanager.com
@@ -10,6 +10,7 @@ payload:
   - DOMAIN-SUFFIX,doubleclick.net
   - DOMAIN-SUFFIX,app-measurement.com
   - DOMAIN-SUFFIX,crashlytics.com
+  - DOMAIN-SUFFIX,firebaselogging-pa.googleapis.com
   - DOMAIN-SUFFIX,pixel.facebook.com
   - DOMAIN-SUFFIX,analytics.facebook.com
   - DOMAIN-SUFFIX,adjust.com
@@ -17,6 +18,13 @@ payload:
   - DOMAIN-SUFFIX,kochava.com
   - DOMAIN-SUFFIX,singular.net
   - DOMAIN-SUFFIX,tenjin.com
+  - DOMAIN-SUFFIX,appsflyersdk.com
+  - DOMAIN-SUFFIX,appsflyer-cn.com
+  - DOMAIN-SUFFIX,whappsflyer.com
+  - DOMAIN-SUFFIX,consent.adjust.io
+  - DOMAIN-SUFFIX,consent.adjust.net.in
+  - DOMAIN-SUFFIX,consent.adjust.world
+  - DOMAIN-SUFFIX,consent.adjust.cn
   - DOMAIN-SUFFIX,mixpanel.com
   - DOMAIN-SUFFIX,amplitude.com
   - DOMAIN-SUFFIX,segment.io
@@ -33,6 +41,15 @@ payload:
   - DOMAIN-SUFFIX,nr-data.net
   - DOMAIN-SUFFIX,telemetrydeck.com
   - DOMAIN-SUFFIX,plausible.io
+  - DOMAIN-SUFFIX,ios.bugly.tencent.com
+  - DOMAIN-SUFFIX,galileotelemetry.tencent.com
+  - DOMAIN-SUFFIX,tgalileo.com
+  - DOMAIN-SUFFIX,vibeacon.onezapp.com
+  - DOMAIN-SUFFIX,svibeacon.onezapp.com
+  - DOMAIN-SUFFIX,vibeaconstr.onezapp.com
+  - DOMAIN-SUFFIX,adash.m.taobao.com
+  - DOMAIN-SUFFIX,mcs.tobsnssdk.com
+  - DOMAIN-SUFFIX,gator.uba.ap-southeast-1.volces.com
   - DOMAIN-SUFFIX,snap.licdn.com
   - DOMAIN-SUFFIX,ads.linkedin.com
   - DOMAIN-SUFFIX,sc-static.net
@@ -47,6 +64,7 @@ payload:
   - DOMAIN-SUFFIX,2o7.net
   - DOMAIN-SUFFIX,everesttech.net
   - DOMAIN-SUFFIX,fingerprintjs.com
+  - DOMAIN-SUFFIX,turingfraud.net
   - DOMAIN-SUFFIX,cookiebot.com
   - DOMAIN-SUFFIX,cookieinformation.com
   - DOMAIN-SUFFIX,onetrust.com
@@ -93,6 +111,24 @@ payload:
   - DOMAIN-SUFFIX,fyber.com
   - DOMAIN-SUFFIX,liftoff.io
   - DOMAIN-SUFFIX,moloco.com
+  - DOMAIN-SUFFIX,applvn.com
+  - DOMAIN-SUFFIX,rayjump.com
+  - DOMAIN-SUFFIX,mtgglobals.com
+  - DOMAIN-SUFFIX,supersonicads.com
+  - DOMAIN-SUFFIX,inmobicdn.net
+  - DOMAIN-SUFFIX,smaato.net
+  - DOMAIN-SUFFIX,pangle.io
+  - DOMAIN-SUFFIX,tiktokpangle.us
+  - DOMAIN-SUFFIX,tiktokpangle-b.us
+  - DOMAIN-SUFFIX,tiktokpangle-cdn-us.com
+  - DOMAIN-SUFFIX,analytics.pangle-ads.com
+  - DOMAIN-SUFFIX,app-ads-services.com
+  - DOMAIN-SUFFIX,tradplusad.com
+  - DOMAIN-SUFFIX,maticooads.com
+  - DOMAIN-SUFFIX,bidease.com
+  - DOMAIN-SUFFIX,taxssp.com
+  - DOMAIN-SUFFIX,taxsdk.com
+  - DOMAIN-SUFFIX,taxsdkgo.com
   - DOMAIN-SUFFIX,criteo.com
   - DOMAIN-SUFFIX,criteo.net
   - DOMAIN-SUFFIX,taboola.com
@@ -659,7 +695,6 @@ payload:
   - DOMAIN-SUFFIX,goodlandfp.com
   - DOMAIN-SUFFIX,happynewyearhehe.com
   - DOMAIN-SUFFIX,humaneanimalpartner.screenconnect.com
-  - DOMAIN-SUFFIX,repo.huaweicloud.com
   - DOMAIN-SUFFIX,runelitepluginhub.net
   - DOMAIN-SUFFIX,sugarfreedcup.co.za
   - DOMAIN-SUFFIX,tmcksa.com

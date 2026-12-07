@@ -98,6 +98,19 @@ class TestBuiltLists(unittest.TestCase):
         self.assertEqual(sorted(rules), sorted(ln for ln in adguard.splitlines() if ln.startswith('||')))
         self.assertIn(f'! Total: {len(rules)}\n', built)
 
+    def test_notes_on_what_is_not_blocked_kept(self):
+        # src notes such as "! NOTE: hubspot.com NOT blocked — ..." explain a
+        # choice; through 2.2.4 the build took every "! NOTE:" line for an old
+        # generated header and dropped it, leaving the rest of a two-line note.
+        notes = sorted({ln.rstrip() for f in sorted((REPO / 'src').rglob('*.txt'))
+                        for ln in f.read_text(encoding='utf-8').splitlines()
+                        if ln.startswith('! NOTE:')})
+        self.assertGreater(len(notes), 10)
+        built = '\n'.join((self.tmp / 'dist' / name).read_text(encoding='utf-8')
+                          for name in ('shieldnova-full-cn.txt', 'shieldnova-full-hktw.txt',
+                                       'shieldnova-full-aggressive.txt'))
+        self.assertEqual([n for n in notes if n not in built], [])
+
 
 class TestPublishedLists(unittest.TestCase):
     """The committed dist/ files themselves (what subscribers download)."""

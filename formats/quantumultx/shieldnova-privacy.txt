@@ -2,8 +2,8 @@
 # Author: Harry (https://github.com/harryheros)
 # Homepage: https://github.com/harryheros/shieldnova
 # License: CC BY-NC-SA 4.0
-# Built: 2026-11-15 06:32:05 UTC
-# Total: 56
+# Built: 2026-12-07 03:34:46 UTC
+# Total: 74
 
 HOST-SUFFIX,google-analytics.com,reject
 HOST-SUFFIX,googletagmanager.com,reject
@@ -12,6 +12,7 @@ HOST-SUFFIX,googleadservices.com,reject
 HOST-SUFFIX,doubleclick.net,reject
 HOST-SUFFIX,app-measurement.com,reject
 HOST-SUFFIX,crashlytics.com,reject
+HOST-SUFFIX,firebaselogging-pa.googleapis.com,reject
 HOST-SUFFIX,pixel.facebook.com,reject
 HOST-SUFFIX,analytics.facebook.com,reject
 HOST-SUFFIX,adjust.com,reject
@@ -19,6 +20,13 @@ HOST-SUFFIX,appsflyer.com,reject
 HOST-SUFFIX,kochava.com,reject
 HOST-SUFFIX,singular.net,reject
 HOST-SUFFIX,tenjin.com,reject
+HOST-SUFFIX,appsflyersdk.com,reject
+HOST-SUFFIX,appsflyer-cn.com,reject
+HOST-SUFFIX,whappsflyer.com,reject
+HOST-SUFFIX,consent.adjust.io,reject
+HOST-SUFFIX,consent.adjust.net.in,reject
+HOST-SUFFIX,consent.adjust.world,reject
+HOST-SUFFIX,consent.adjust.cn,reject
 HOST-SUFFIX,mixpanel.com,reject
 HOST-SUFFIX,amplitude.com,reject
 HOST-SUFFIX,segment.io,reject
@@ -35,6 +43,15 @@ HOST-SUFFIX,newrelic.com,reject
 HOST-SUFFIX,nr-data.net,reject
 HOST-SUFFIX,telemetrydeck.com,reject
 HOST-SUFFIX,plausible.io,reject
+HOST-SUFFIX,ios.bugly.tencent.com,reject
+HOST-SUFFIX,galileotelemetry.tencent.com,reject
+HOST-SUFFIX,tgalileo.com,reject
+HOST-SUFFIX,vibeacon.onezapp.com,reject
+HOST-SUFFIX,svibeacon.onezapp.com,reject
+HOST-SUFFIX,vibeaconstr.onezapp.com,reject
+HOST-SUFFIX,adash.m.taobao.com,reject
+HOST-SUFFIX,mcs.tobsnssdk.com,reject
+HOST-SUFFIX,gator.uba.ap-southeast-1.volces.com,reject
 HOST-SUFFIX,snap.licdn.com,reject
 HOST-SUFFIX,ads.linkedin.com,reject
 HOST-SUFFIX,sc-static.net,reject
@@ -49,6 +66,7 @@ HOST-SUFFIX,demdex.net,reject
 HOST-SUFFIX,2o7.net,reject
 HOST-SUFFIX,everesttech.net,reject
 HOST-SUFFIX,fingerprintjs.com,reject
+HOST-SUFFIX,turingfraud.net,reject
 HOST-SUFFIX,cookiebot.com,reject
 HOST-SUFFIX,cookieinformation.com,reject
 HOST-SUFFIX,onetrust.com,reject

@@ -2,8 +2,8 @@
 # Author: Harry (https://github.com/harryheros)
 # Homepage: https://github.com/harryheros/shieldnova
 # License: CC BY-NC-SA 4.0
-# Built: 2026-12-02 15:23:19 UTC
-# Total: 1330
+# Built: 2026-12-07 03:34:46 UTC
+# Total: 1366
 
 DOMAIN-SUFFIX,google-analytics.com,REJECT
 DOMAIN-SUFFIX,googletagmanager.com,REJECT
@@ -12,6 +12,7 @@ DOMAIN-SUFFIX,googleadservices.com,REJECT
 DOMAIN-SUFFIX,doubleclick.net,REJECT
 DOMAIN-SUFFIX,app-measurement.com,REJECT
 DOMAIN-SUFFIX,crashlytics.com,REJECT
+DOMAIN-SUFFIX,firebaselogging-pa.googleapis.com,REJECT
 DOMAIN-SUFFIX,pixel.facebook.com,REJECT
 DOMAIN-SUFFIX,analytics.facebook.com,REJECT
 DOMAIN-SUFFIX,adjust.com,REJECT
@@ -19,6 +20,13 @@ DOMAIN-SUFFIX,appsflyer.com,REJECT
 DOMAIN-SUFFIX,kochava.com,REJECT
 DOMAIN-SUFFIX,singular.net,REJECT
 DOMAIN-SUFFIX,tenjin.com,REJECT
+DOMAIN-SUFFIX,appsflyersdk.com,REJECT
+DOMAIN-SUFFIX,appsflyer-cn.com,REJECT
+DOMAIN-SUFFIX,whappsflyer.com,REJECT
+DOMAIN-SUFFIX,consent.adjust.io,REJECT
+DOMAIN-SUFFIX,consent.adjust.net.in,REJECT
+DOMAIN-SUFFIX,consent.adjust.world,REJECT
+DOMAIN-SUFFIX,consent.adjust.cn,REJECT
 DOMAIN-SUFFIX,mixpanel.com,REJECT
 DOMAIN-SUFFIX,amplitude.com,REJECT
 DOMAIN-SUFFIX,segment.io,REJECT
@@ -35,6 +43,15 @@ DOMAIN-SUFFIX,newrelic.com,REJECT
 DOMAIN-SUFFIX,nr-data.net,REJECT
 DOMAIN-SUFFIX,telemetrydeck.com,REJECT
 DOMAIN-SUFFIX,plausible.io,REJECT
+DOMAIN-SUFFIX,ios.bugly.tencent.com,REJECT
+DOMAIN-SUFFIX,galileotelemetry.tencent.com,REJECT
+DOMAIN-SUFFIX,tgalileo.com,REJECT
+DOMAIN-SUFFIX,vibeacon.onezapp.com,REJECT
+DOMAIN-SUFFIX,svibeacon.onezapp.com,REJECT
+DOMAIN-SUFFIX,vibeaconstr.onezapp.com,REJECT
+DOMAIN-SUFFIX,adash.m.taobao.com,REJECT
+DOMAIN-SUFFIX,mcs.tobsnssdk.com,REJECT
+DOMAIN-SUFFIX,gator.uba.ap-southeast-1.volces.com,REJECT
 DOMAIN-SUFFIX,snap.licdn.com,REJECT
 DOMAIN-SUFFIX,ads.linkedin.com,REJECT
 DOMAIN-SUFFIX,sc-static.net,REJECT
@@ -49,6 +66,7 @@ DOMAIN-SUFFIX,demdex.net,REJECT
 DOMAIN-SUFFIX,2o7.net,REJECT
 DOMAIN-SUFFIX,everesttech.net,REJECT
 DOMAIN-SUFFIX,fingerprintjs.com,REJECT
+DOMAIN-SUFFIX,turingfraud.net,REJECT
 DOMAIN-SUFFIX,cookiebot.com,REJECT
 DOMAIN-SUFFIX,cookieinformation.com,REJECT
 DOMAIN-SUFFIX,onetrust.com,REJECT
@@ -95,6 +113,24 @@ DOMAIN-SUFFIX,chartboost.com,REJECT
 DOMAIN-SUFFIX,fyber.com,REJECT
 DOMAIN-SUFFIX,liftoff.io,REJECT
 DOMAIN-SUFFIX,moloco.com,REJECT
+DOMAIN-SUFFIX,applvn.com,REJECT
+DOMAIN-SUFFIX,rayjump.com,REJECT
+DOMAIN-SUFFIX,mtgglobals.com,REJECT
+DOMAIN-SUFFIX,supersonicads.com,REJECT
+DOMAIN-SUFFIX,inmobicdn.net,REJECT
+DOMAIN-SUFFIX,smaato.net,REJECT
+DOMAIN-SUFFIX,pangle.io,REJECT
+DOMAIN-SUFFIX,tiktokpangle.us,REJECT
+DOMAIN-SUFFIX,tiktokpangle-b.us,REJECT
+DOMAIN-SUFFIX,tiktokpangle-cdn-us.com,REJECT
+DOMAIN-SUFFIX,analytics.pangle-ads.com,REJECT
+DOMAIN-SUFFIX,app-ads-services.com,REJECT
+DOMAIN-SUFFIX,tradplusad.com,REJECT
+DOMAIN-SUFFIX,maticooads.com,REJECT
+DOMAIN-SUFFIX,bidease.com,REJECT
+DOMAIN-SUFFIX,taxssp.com,REJECT
+DOMAIN-SUFFIX,taxsdk.com,REJECT
+DOMAIN-SUFFIX,taxsdkgo.com,REJECT
 DOMAIN-SUFFIX,criteo.com,REJECT
 DOMAIN-SUFFIX,criteo.net,REJECT
 DOMAIN-SUFFIX,taboola.com,REJECT
@@ -661,7 +697,6 @@ DOMAIN-SUFFIX,get.activiated.win,REJECT
 DOMAIN-SUFFIX,goodlandfp.com,REJECT
 DOMAIN-SUFFIX,happynewyearhehe.com,REJECT
 DOMAIN-SUFFIX,humaneanimalpartner.screenconnect.com,REJECT
-DOMAIN-SUFFIX,repo.huaweicloud.com,REJECT
 DOMAIN-SUFFIX,runelitepluginhub.net,REJECT
 DOMAIN-SUFFIX,sugarfreedcup.co.za,REJECT
 DOMAIN-SUFFIX,tmcksa.com,REJECT
@@ -1332,6 +1367,7 @@ DOMAIN-SUFFIX,braze.com,REJECT
 DOMAIN-SUFFIX,customer.io,REJECT
 DOMAIN-SUFFIX,arkoselabs.com,REJECT
 DOMAIN-SUFFIX,perimeterx.net,REJECT
+DOMAIN-SUFFIX,imasdk.googleapis.com,REJECT
 DOMAIN-SUFFIX,getui.com,REJECT
 DOMAIN-SUFFIX,igexin.com,REJECT
 DOMAIN-SUFFIX,jpush.cn,REJECT

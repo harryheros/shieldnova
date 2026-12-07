@@ -43,7 +43,10 @@
 ||tdatamaster.com^                          ! TalkingData - data analytics
 
 ! --- China A/B Testing & Data Platforms ---
-||volcengine.com^                           ! ByteDance Volcengine - cloud analytics
+||gator.volces.com^                         ! Volcengine DataFinder / A/B Testing - event collection
+||datasail01-cn-beijing.volceapplog.com^    ! Volcengine DataSail - event collection
+! NOTE: volcengine.com and volces.com are NOT blocked as a whole: they also carry
+! the Volcengine cloud console and cloud APIs (e.g. ark.cn-beijing.volces.com).
 ||tongji.baidu.com^                         ! Baidu Tongji - web analytics dashboard
 ||tj.gdt.qq.com^                            ! Tencent GDT - ad analytics
 ||dataeye.com^                              ! DataEye - mobile game analytics

@@ -26,6 +26,7 @@ CONFIG   = ROOT / 'config' / 'critical_domains.json'
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import _psl
 from _common import RULE_RE as _ADGUARD_RE  # noqa: E402
+from _common import functional_hosts_blocked, load_functional_hosts
 
 
 def extract_domain_from_line(line: str) -> str | None:
@@ -127,6 +128,7 @@ def run_checks(blocked: dict[str, set[str]], cfg: dict) -> int:
     tier1         = [(d, desc) for d, desc in cfg['tier1']['domains']]
     tier2_roots   = [(d, desc) for d, desc in cfg['tier2_roots']['domains']]
     tracking_exc  = set(cfg['tracking_exceptions']['domains'])
+    functional    = load_functional_hosts(cfg)
 
     violations = 0
 
@@ -178,6 +180,16 @@ def run_checks(blocked: dict[str, set[str]], cfg: dict) -> int:
             for hit in [d for d in domains if d == root or d == f'www.{root}']:
                 file_violations.append(
                     f'  [TIER-2 ROOT] {hit!r} ({description} root domain blocked) in {filename}'
+                )
+                violations += 1
+
+        # ── Functional hosts (every file, aggressive included) ────────────
+        # A rule for the host or for any domain above it would stop
+        # something people use: map tiles, push, media, mirrors, consoles.
+        for d in sorted(domains):
+            for host in functional_hosts_blocked(d, functional):
+                file_violations.append(
+                    f'  [FUNCTIONAL] {d!r} would block {host} ({functional[host]}) in {filename}'
                 )
                 violations += 1
 

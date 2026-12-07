@@ -2,8 +2,8 @@
 # Author: Harry (https://github.com/harryheros)
 # Homepage: https://github.com/harryheros/shieldnova
 # License: CC BY-NC-SA 4.0
-# Built: 2026-11-15 06:32:05 UTC
-# Total: 59
+# Built: 2026-12-07 03:28:07 UTC
+# Total: 77
 
 DOMAIN-SUFFIX,googlesyndication.com,REJECT
 DOMAIN-SUFFIX,doubleclick.net,REJECT
@@ -41,6 +41,24 @@ DOMAIN-SUFFIX,chartboost.com,REJECT
 DOMAIN-SUFFIX,fyber.com,REJECT
 DOMAIN-SUFFIX,liftoff.io,REJECT
 DOMAIN-SUFFIX,moloco.com,REJECT
+DOMAIN-SUFFIX,applvn.com,REJECT
+DOMAIN-SUFFIX,rayjump.com,REJECT
+DOMAIN-SUFFIX,mtgglobals.com,REJECT
+DOMAIN-SUFFIX,supersonicads.com,REJECT
+DOMAIN-SUFFIX,inmobicdn.net,REJECT
+DOMAIN-SUFFIX,smaato.net,REJECT
+DOMAIN-SUFFIX,pangle.io,REJECT
+DOMAIN-SUFFIX,tiktokpangle.us,REJECT
+DOMAIN-SUFFIX,tiktokpangle-b.us,REJECT
+DOMAIN-SUFFIX,tiktokpangle-cdn-us.com,REJECT
+DOMAIN-SUFFIX,analytics.pangle-ads.com,REJECT
+DOMAIN-SUFFIX,app-ads-services.com,REJECT
+DOMAIN-SUFFIX,tradplusad.com,REJECT
+DOMAIN-SUFFIX,maticooads.com,REJECT
+DOMAIN-SUFFIX,bidease.com,REJECT
+DOMAIN-SUFFIX,taxssp.com,REJECT
+DOMAIN-SUFFIX,taxsdk.com,REJECT
+DOMAIN-SUFFIX,taxsdkgo.com,REJECT
 DOMAIN-SUFFIX,criteo.com,REJECT
 DOMAIN-SUFFIX,criteo.net,REJECT
 DOMAIN-SUFFIX,taboola.com,REJECT

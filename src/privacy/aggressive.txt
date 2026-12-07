@@ -30,6 +30,9 @@
 ||arkoselabs.com^                           ! Arkose Labs - blocks CAPTCHA on EA, Microsoft, etc.
 ||perimeterx.net^                           ! PerimeterX - blocks access to many e-commerce sites
 
+! --- Video Ad SDK (may stop some video players) ---
+||imasdk.googleapis.com^                    ! Google IMA video ads SDK - some players will not start without it
+
 ! --- China Push Services (WILL cause missed notifications) ---
 ||getui.com^                                ! Getui - push notifications for many China apps
 ||igexin.com^                               ! Igexin (Getui) - push SDK

@@ -1,7 +1,7 @@
 # ShieldNova - Security Protection
 # Homepage: https://github.com/harryheros/shieldnova
-# Built: 2026-12-02 15:23:18 UTC
-# Total: 1202
+# Built: 2026-12-07 03:28:07 UTC
+# Total: 1201
 payload:
   - DOMAIN-SUFFIX,16shop.co
   - DOMAIN-SUFFIX,logincdn.net
@@ -546,7 +546,6 @@ payload:
   - DOMAIN-SUFFIX,goodlandfp.com
   - DOMAIN-SUFFIX,happynewyearhehe.com
   - DOMAIN-SUFFIX,humaneanimalpartner.screenconnect.com
-  - DOMAIN-SUFFIX,repo.huaweicloud.com
   - DOMAIN-SUFFIX,runelitepluginhub.net
   - DOMAIN-SUFFIX,sugarfreedcup.co.za
   - DOMAIN-SUFFIX,tmcksa.com

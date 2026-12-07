@@ -2,8 +2,8 @@
 # Author: Harry (https://github.com/harryheros)
 # Homepage: https://github.com/harryheros/shieldnova
 # License: CC BY-NC-SA 4.0
-# Built: 2026-11-15 06:32:05 UTC
-# Total: 59
+# Built: 2026-12-07 03:28:07 UTC
+# Total: 77
 
 HOST-SUFFIX,googlesyndication.com,reject
 HOST-SUFFIX,doubleclick.net,reject
@@ -41,6 +41,24 @@ HOST-SUFFIX,chartboost.com,reject
 HOST-SUFFIX,fyber.com,reject
 HOST-SUFFIX,liftoff.io,reject
 HOST-SUFFIX,moloco.com,reject
+HOST-SUFFIX,applvn.com,reject
+HOST-SUFFIX,rayjump.com,reject
+HOST-SUFFIX,mtgglobals.com,reject
+HOST-SUFFIX,supersonicads.com,reject
+HOST-SUFFIX,inmobicdn.net,reject
+HOST-SUFFIX,smaato.net,reject
+HOST-SUFFIX,pangle.io,reject
+HOST-SUFFIX,tiktokpangle.us,reject
+HOST-SUFFIX,tiktokpangle-b.us,reject
+HOST-SUFFIX,tiktokpangle-cdn-us.com,reject
+HOST-SUFFIX,analytics.pangle-ads.com,reject
+HOST-SUFFIX,app-ads-services.com,reject
+HOST-SUFFIX,tradplusad.com,reject
+HOST-SUFFIX,maticooads.com,reject
+HOST-SUFFIX,bidease.com,reject
+HOST-SUFFIX,taxssp.com,reject
+HOST-SUFFIX,taxsdk.com,reject
+HOST-SUFFIX,taxsdkgo.com,reject
 HOST-SUFFIX,criteo.com,reject
 HOST-SUFFIX,criteo.net,reject
 HOST-SUFFIX,taboola.com,reject

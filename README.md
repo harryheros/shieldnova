@@ -2,7 +2,7 @@
 
 > Compatibility-first domain filter lists for privacy, ad blocking and security.
 
-[![Version](https://img.shields.io/badge/version-v2.2.4-blue.svg)](https://github.com/harryheros/shieldnova/releases)
+[![Version](https://img.shields.io/badge/version-v2.2.5-blue.svg)](https://github.com/harryheros/shieldnova/releases)
 [![License](https://img.shields.io/badge/license-CC%20BY--NC--SA%204.0-blue.svg)](#license)
 [![Weekly update](https://github.com/harryheros/shieldnova/actions/workflows/update.yml/badge.svg)](https://github.com/harryheros/shieldnova/actions/workflows/update.yml)
 
@@ -70,6 +70,7 @@ src/  hand-curated privacy / ads / security rules + allowlist
 ```
 
 - **Security lists** are rolling windows of at most 500 auto-fetched domains per file, alongside hand-curated ones. A fetched entry is retired when its feed stops listing it, after 180 days, or to make room for fresh entries (up to 100 per file per run). Hand-curated rules are never touched, and a failed or truncated feed never triggers removals. Every change is logged in `dist/fetch_stats.json`.
+- **Hosts people use**: hosts that carry map tiles, push registration, media, package mirrors or cloud consoles are listed in `config/critical_domains.json`. No rule may block one, directly or through a domain above it; a build that would fails. Rules under a company name the tracker (`beacon.qq.com`), never the company (`qq.com`).
 - **Allowlist**: domains in `src/allowlist/core.txt` are removed from every output.
 - **Updates**: every Monday 02:00 UTC, or on demand. A failed run opens a GitHub issue. What each update changed: [`dist/updates.md`](dist/updates.md); release history: [CHANGELOG.md](./CHANGELOG.md).
 

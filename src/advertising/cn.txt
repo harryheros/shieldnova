@@ -27,6 +27,11 @@
 ! --- ByteDance / Pangle ---
 ||pangolin-sdk-toutiao.com^                 ! ByteDance Pangle ad SDK
 ||pglstatp-toutiao.com^                     ! ByteDance ad stats
+||pangolin-sdk-toutiao-b.com^               ! ByteDance Pangle ad SDK - API endpoints
+||pangolin-sdk-toutiao1.com^                ! ByteDance Pangle ad SDK - API endpoints
+||api-access.pangolin-sdk-toutiao2.com^     ! ByteDance Pangle ad SDK - API endpoint
+||api-access.pangolin-sdk-toutiao3.com^     ! ByteDance Pangle ad SDK - API endpoint
+||api-access.pangolin-sdk-toutiao4.com^     ! ByteDance Pangle ad SDK - API endpoint
 
 ! --- Other China Ad Networks ---
 ||adview.cn^                                ! AdView mobile ad aggregation

@@ -60,7 +60,9 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import _psl
 from _common import (  # noqa: E402
     __version__,
+    functional_hosts_blocked,
     is_valid_domain,
+    load_functional_hosts,
 )
 
 USER_AGENT = f'ShieldNova/{__version__} (+https://github.com/harryheros/shieldnova)'
@@ -853,6 +855,29 @@ def live_domains(content: str, source: str = '') -> set:
     return out
 
 
+def _load_functional_hosts() -> dict[str, str]:
+    """Hosts no rule may block (config/critical_domains.json, functional_hosts)."""
+    try:
+        with open(CONFIG, encoding='utf-8') as f:
+            return load_functional_hosts(json.load(f))
+    except (OSError, ValueError, TypeError, AttributeError) as e:
+        log(f'WARN: functional hosts not loaded from {CONFIG}: {e}')
+        return {}
+
+
+FUNCTIONAL_HOSTS: dict[str, str] = _load_functional_hosts()
+
+
+def drop_functional_hosts(domains: set, hosts: dict | None = None) -> tuple[set, list]:
+    """Never block a host people use: a feed that lists one file on a
+    package mirror (URLhaus listed repo.huaweicloud.com) names a threat on
+    the host, not the host. Drops every domain whose rule would block a
+    functional host. -> (domains kept, domains dropped)."""
+    hosts = FUNCTIONAL_HOSTS if hosts is None else hosts
+    dropped = sorted(d for d in domains if functional_hosts_blocked(d, hosts))
+    return domains - set(dropped), dropped
+
+
 def drop_public_suffixes(domains: set) -> tuple[set, list]:
     """Never block a public suffix (Public Suffix List, both sections):
     blocking `ddns.net` or `github.io` blocks every user under it.
@@ -1073,6 +1098,9 @@ def main():
         eligible, suffixes = drop_public_suffixes(eligible)
         if suffixes:
             log(f'  Skipped {len(suffixes)} public suffix(es): {", ".join(suffixes[:10])}')
+        eligible, functional = drop_functional_hosts(eligible)
+        if functional:
+            log(f'  Skipped {len(functional)} functional host(s): {", ".join(functional[:10])}')
         live = live_domains(content, source_name) if source_name in LIVENESS_SOURCES else set()
         sane = len(live) >= MIN_FEED_SIZE.get(source_name, 0) if source_name in LIVENESS_SOURCES else True
         if source_name in LIVENESS_SOURCES and not sane:
@@ -1087,6 +1115,7 @@ def main():
             'platform_skipped': sum(platform_skipped.values()),
             'platform_skipped_by_apex': platform_skipped,
             'public_suffix_skipped': suffixes,
+            'functional_host_skipped': functional,
             'new': 0,
         }
 

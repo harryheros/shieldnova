@@ -4,9 +4,9 @@
 ! Homepage: https://github.com/harryheros/shieldnova
 ! License: CC BY-NC-SA 4.0
 ! Profile: Conservative / Compatibility-First
-! Built: 2026-12-01 00:39:50 UTC
-! Total: 59
-! Breakdown: ads=59, allowlist_removed=0
+! Built: 2026-12-07 03:31:00 UTC
+! Total: 77
+! Breakdown: ads=77, allowlist_removed=0
 
 ! ============================================================================
 ! ShieldNova - Advertising / Global Core
@@ -92,6 +92,43 @@
 ! Moloco mobile ad platform
 ||moloco.com^
 
+! --- Mobile Ad SDKs: further domains of the same networks ---
+! AppLovin - ad delivery
+||applvn.com^
+! Mintegral - ad SDK and delivery
+||rayjump.com^
+||mtgglobals.com^
+! ironSource - ad SDK (init.supersonicads.com)
+||supersonicads.com^
+! InMobi - ad content CDN
+||inmobicdn.net^
+! Smaato - ad SDK and delivery
+||smaato.net^
+! Pangle - ad SDK
+||pangle.io^
+! Pangle - ad SDK endpoints
+||tiktokpangle.us^
+||tiktokpangle-b.us^
+! Pangle - ad content CDN
+||tiktokpangle-cdn-us.com^
+! Pangle - ad analytics
+||analytics.pangle-ads.com^
+! Google - in-app ad services (no other use found)
+||app-ads-services.com^
+
+! --- Mobile Ad Mediation / Exchanges ---
+! TradPlus - ad mediation SDK
+||tradplusad.com^
+! zMaticoo - mobile ad SDK
+||maticooads.com^
+! Bidease - mobile ad exchange
+||bidease.com^
+! TaurusX - mobile ad SSP
+||taxssp.com^
+! TaurusX - ad SDK configuration
+||taxsdk.com^
+||taxsdkgo.com^
+
 ! --- Retargeting / Content Ads ---
 ! Criteo retargeting ads
 ||criteo.com^
@@ -146,4 +183,5 @@
 ! PropellerAds pop-under / push ads
 ||propellerads.com^
 
+! NOTE: Amazon ad services (aps.amazon.com etc.) are NOT blocked because
 ! blocking can break product pages and checkout on Amazon-owned sites.

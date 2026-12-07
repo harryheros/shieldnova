@@ -3,6 +3,56 @@
 Releases, newest first. The weekly threat-intelligence refreshes are listed
 in [dist/updates.md](./dist/updates.md).
 
+## 2.2.5 (2026-12-07)
+
+- **Hosts people use are never blocked**: `config/critical_domains.json`
+  now lists functional hosts: map tiles, push registration, media
+  storage, open-source package mirrors and cloud consoles. No rule may
+  block one, directly or through a domain above it (`qq.com` would block
+  `weixin.qq.com`). The false-positive gate fails such a build, the
+  fetcher drops such feed entries, and the post-fetch audit removes any
+  already in the security lists. Rules that name a tracker under the same
+  company (`beacon.qq.com`) are unaffected.
+- **Three over-broad blocks removed**:
+  - `repo.huaweicloud.com`, Huawei Cloud's open-source package mirror,
+    listed by URLhaus for one file on it. Package installs through the
+    mirror failed in every list that includes the security module.
+  - `volcengine.com`, the whole Volcengine site including its cloud
+    console, blocked for its analytics service. Its event collectors are
+    blocked instead: `gator.volces.com` and
+    `datasail01-cn-beijing.volceapplog.com` in the mainland China edition,
+    `gator.uba.ap-southeast-1.volces.com` and `mcs.tobsnssdk.com` in all
+    editions.
+  - `obs.line-scdn.net`, LINE's object storage for images and media in
+    chats, albums and official accounts, listed as ad assets in the Hong
+    Kong and Taiwan edition.
+- **More ad SDKs and trackers**, each checked against the vendor's own
+  documentation, SDK or privacy manifest before it was added:
+  - Ads: further domains of networks already blocked (AppLovin
+    `applvn.com`, Mintegral `rayjump.com` and `mtgglobals.com`, ironSource
+    `supersonicads.com`, InMobi `inmobicdn.net`, Smaato `smaato.net`,
+    Pangle `pangle.io` and its US endpoints), the TradPlus, zMaticoo,
+    Bidease and TaurusX ad platforms, and Google's `app-ads-services.com`.
+    Pangle's other mainland China endpoints are in the mainland China
+    edition.
+  - Attribution: the domains AppsFlyer (`appsflyersdk.com`,
+    `appsflyer-cn.com`, `whappsflyer.com`) and Adjust (`consent.adjust.*`)
+    declare as tracking domains in their own iOS privacy manifests.
+  - Telemetry and analytics in apps used worldwide: Tencent Bugly (iOS),
+    Tencent Galileo, Tencent's beacon analytics upload, Alibaba UT
+    (`adash.m.taobao.com`) and Firebase SDK logging.
+  - Device fingerprinting: `turingfraud.net`, which collects device traits
+    in the background of apps such as Tencent Video. Blocking it ended an
+    occasional login error (15006) in Tencent Video's US app.
+  - Aggressive edition only: Google's IMA video ad SDK (some video players
+    do not start without it).
+- **Notes on what is not blocked are published**: the build took every
+  `! NOTE:` line in `src/` for an old generated header and dropped it, so
+  the lists lost the notes that say why a domain is deliberately left
+  alone (`hubspot.com`, `branch.io`, push services), or kept only their
+  second line. They now appear in `dist/`.
+- New test: `scripts/test_rule_precision.py` (runs in CI).
+
 ## 2.2.4 (2026-12-01)
 
 - **The `dist/` lists work in AdGuard Home and AdGuard DNS**: every rule

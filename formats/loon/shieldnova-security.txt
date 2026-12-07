@@ -2,8 +2,8 @@
 # Author: Harry (https://github.com/harryheros)
 # Homepage: https://github.com/harryheros/shieldnova
 # License: CC BY-NC-SA 4.0
-# Built: 2026-12-02 15:23:19 UTC
-# Total: 1202
+# Built: 2026-12-07 03:28:07 UTC
+# Total: 1201
 
 DOMAIN-SUFFIX,16shop.co,REJECT
 DOMAIN-SUFFIX,logincdn.net,REJECT
@@ -548,7 +548,6 @@ DOMAIN-SUFFIX,get.activiated.win,REJECT
 DOMAIN-SUFFIX,goodlandfp.com,REJECT
 DOMAIN-SUFFIX,happynewyearhehe.com,REJECT
 DOMAIN-SUFFIX,humaneanimalpartner.screenconnect.com,REJECT
-DOMAIN-SUFFIX,repo.huaweicloud.com,REJECT
 DOMAIN-SUFFIX,runelitepluginhub.net,REJECT
 DOMAIN-SUFFIX,sugarfreedcup.co.za,REJECT
 DOMAIN-SUFFIX,tmcksa.com,REJECT

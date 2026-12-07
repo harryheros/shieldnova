@@ -392,7 +392,33 @@
       "bat.bing.com",
       "ads.microsoft.com",
       "ads.tiktok.com",
-      "analytics.tiktok.com"
+      "analytics.tiktok.com",
+      "firebaselogging-pa.googleapis.com",
+      "imasdk.googleapis.com"
+    ]
+  },
+  "functional_hosts": {
+    "_comment": "Hosts that carry a function people use. No rule may block one: a rule for the host itself or for any domain above it (qq.com would block weixin.qq.com) fails the build; feed entries that would are dropped at fetch time and removed by the post-fetch audit. Rules for a tracker under the same company stay allowed (beacon.qq.com). Format: [host, what stops working].",
+    "hosts": [
+      ["gtimg.cn",                              "Tencent static files for QQ, WeChat and Tencent Video; Tencent Maps tiles"],
+      ["is.autonavi.com",                       "Amap (Gaode) map tiles: wprd01-04 / webst01-04.is.autonavi.com"],
+      ["xx.fbcdn.net",                          "Meta CDN: photos, videos and static files of Facebook and Instagram"],
+      ["obs.line-scdn.net",                     "LINE object storage: images and media in chats, albums and official accounts"],
+      ["fcmtoken.googleapis.com",               "Firebase Cloud Messaging token registration: push notifications"],
+      ["firebaseinstallations.googleapis.com",  "Firebase Installations: required for push notifications"],
+      ["firebaseremoteconfig.googleapis.com",   "Firebase Remote Config: app settings and feature switches"],
+      ["repo.huaweicloud.com",                  "Huawei Cloud open-source mirror (PyPI, Maven, npm, OS packages)"],
+      ["mirrors.huaweicloud.com",               "Huawei Cloud open-source mirror"],
+      ["mirrors.aliyun.com",                    "Alibaba Cloud open-source mirror"],
+      ["mirrors.cloud.tencent.com",             "Tencent Cloud open-source mirror"],
+      ["console.volcengine.com",                "Volcengine cloud console"],
+      ["ark.cn-beijing.volces.com",             "Volcengine Ark model API"],
+      ["cloud.tencent.com",                     "Tencent Cloud console and documentation"],
+      ["weixin.qq.com",                         "WeChat web and login"],
+      ["res.wx.qq.com",                         "WeChat web resources"],
+      ["acs4public.m.taobao.com",               "Alibaba Cloud mobile push: long connection"],
+      ["accscdn4public.m.taobao.com",           "Alibaba Cloud mobile push: long connection"],
+      ["www.baidu.com",                         "Baidu search"]
     ]
   },
   "reviewed_hosting_domains": {

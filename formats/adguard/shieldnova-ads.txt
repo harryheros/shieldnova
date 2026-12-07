@@ -1,10 +1,10 @@
 ! Title: ShieldNova - Ads Protection
 ! Description: Low-risk ad networks, exchanges, and ad-serving domains.
-! Version: 2026-11-15 06:32:05 UTC
+! Version: 2026-12-07 03:28:07 UTC
 ! Author: Harry (https://github.com/harryheros)
 ! Homepage: https://github.com/harryheros/shieldnova
 ! License: CC BY-NC-SA 4.0
-! Total: 59
+! Total: 77
 
 ||googlesyndication.com^
 ||doubleclick.net^
@@ -42,6 +42,24 @@
 ||fyber.com^
 ||liftoff.io^
 ||moloco.com^
+||applvn.com^
+||rayjump.com^
+||mtgglobals.com^
+||supersonicads.com^
+||inmobicdn.net^
+||smaato.net^
+||pangle.io^
+||tiktokpangle.us^
+||tiktokpangle-b.us^
+||tiktokpangle-cdn-us.com^
+||analytics.pangle-ads.com^
+||app-ads-services.com^
+||tradplusad.com^
+||maticooads.com^
+||bidease.com^
+||taxssp.com^
+||taxsdk.com^
+||taxsdkgo.com^
 ||criteo.com^
 ||criteo.net^
 ||taboola.com^

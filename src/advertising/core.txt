@@ -46,6 +46,28 @@
 ||liftoff.io^                               ! Liftoff mobile ad platform
 ||moloco.com^                               ! Moloco mobile ad platform
 
+! --- Mobile Ad SDKs: further domains of the same networks ---
+||applvn.com^                               ! AppLovin - ad delivery
+||rayjump.com^                              ! Mintegral - ad SDK and delivery
+||mtgglobals.com^                           ! Mintegral - ad SDK and delivery
+||supersonicads.com^                        ! ironSource - ad SDK (init.supersonicads.com)
+||inmobicdn.net^                            ! InMobi - ad content CDN
+||smaato.net^                               ! Smaato - ad SDK and delivery
+||pangle.io^                                ! Pangle - ad SDK
+||tiktokpangle.us^                          ! Pangle - ad SDK endpoints
+||tiktokpangle-b.us^                        ! Pangle - ad SDK endpoints
+||tiktokpangle-cdn-us.com^                  ! Pangle - ad content CDN
+||analytics.pangle-ads.com^                 ! Pangle - ad analytics
+||app-ads-services.com^                     ! Google - in-app ad services (no other use found)
+
+! --- Mobile Ad Mediation / Exchanges ---
+||tradplusad.com^                           ! TradPlus - ad mediation SDK
+||maticooads.com^                           ! zMaticoo - mobile ad SDK
+||bidease.com^                              ! Bidease - mobile ad exchange
+||taxssp.com^                               ! TaurusX - mobile ad SSP
+||taxsdk.com^                               ! TaurusX - ad SDK configuration
+||taxsdkgo.com^                             ! TaurusX - ad SDK configuration
+
 ! --- Retargeting / Content Ads ---
 ||criteo.com^                               ! Criteo retargeting ads
 ||criteo.net^                               ! Criteo ad delivery

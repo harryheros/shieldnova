@@ -4,9 +4,9 @@
 ! Homepage: https://github.com/harryheros/shieldnova
 ! License: CC BY-NC-SA 4.0
 ! Profile: Conservative / Compatibility-First
-! Built: 2026-12-02 15:23:18 UTC
-! Total: 1202
-! Breakdown: phishing=500, malware=500, cryptojacking=202, deduped_total=1202, allowlist_removed=0
+! Built: 2026-12-07 03:31:00 UTC
+! Total: 1201
+! Breakdown: phishing=500, malware=499, cryptojacking=202, deduped_total=1201, allowlist_removed=0
 
 ! ============================================================================
 ! ShieldNova - Security / Phishing
@@ -22,7 +22,9 @@
 ! Fake login page CDN infrastructure
 ||logincdn.net^
 
+! NOTE: Dynamic DNS services (duckdns.org, hopto.org, sytes.net, etc.)
 ! are NOT blocked. Many users rely on them for home server remote access.
+! NOTE: URL shorteners (adf.ly, shorte.st, bit.do, etc.) are NOT blocked.
 ! Many forums and download sites use them for legitimate links.
 
 ! --- Auto-fetched from phishing_database (2026-11-16) ---
@@ -559,6 +561,10 @@
 ! Somoto - PUP/adware distribution
 ||somoto.com^
 
+! NOTE: softonic.com, download.com are NOT blocked — legitimate portals.
+! NOTE: propellerads.com, popcash.net are NOT blocked — small sites use them.
+! NOTE: onesignal.com, pushwoosh.com are NOT blocked — legitimate push services.
+
 ! --- Auto-fetched from threatfox (2026-11-09) ---
 ! auto: threatfox
 ||linkkedin.life^
@@ -600,7 +606,6 @@
 ||goodlandfp.com^
 ||happynewyearhehe.com^
 ||humaneanimalpartner.screenconnect.com^
-||repo.huaweicloud.com^
 ||runelitepluginhub.net^
 ||sugarfreedcup.co.za^
 ||tmcksa.com^

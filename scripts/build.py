@@ -121,10 +121,12 @@ def read_rules(filepath):
     if not os.path.exists(filepath):
         return rules
 
+    # "! NOTE:" is not among them: builds never write one, and src uses it
+    # for notes on what is deliberately not blocked (dropped through 2.2.4).
     generated_headers = (
         '! Title:', '! Description:', '! Author:', '! Homepage:',
         '! License:', '! Updated:', '! Built:', '! Total:',
-        '! STATUS:', '! NOTE:', '! PURPOSE:', '! Profile:',
+        '! STATUS:', '! PURPOSE:', '! Profile:',
         '! Breakdown:'
     )
 

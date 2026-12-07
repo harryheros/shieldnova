@@ -4,9 +4,9 @@
 ! Homepage: https://github.com/harryheros/shieldnova
 ! License: CC BY-NC-SA 4.0
 ! Profile: Conservative / Compatibility-First
-! Built: 2026-12-01 00:39:50 UTC
-! Total: 56
-! Breakdown: privacy=56, allowlist_removed=0
+! Built: 2026-12-07 03:34:46 UTC
+! Total: 74
+! Breakdown: privacy=74, allowlist_removed=0
 
 ! ============================================================================
 ! ShieldNova - Privacy / Global Core
@@ -32,12 +32,15 @@
 ||app-measurement.com^
 ! Firebase Crashlytics - crash reporting telemetry
 ||crashlytics.com^
+! Firebase - SDK logging and telemetry upload
+||firebaselogging-pa.googleapis.com^
 
 ! --- Meta / Facebook (tracking-only endpoints) ---
 ! Facebook Pixel - cross-site conversion tracking
 ||pixel.facebook.com^
 ! Facebook Analytics endpoint
 ||analytics.facebook.com^
+! NOTE: graph.facebook.com and connect.facebook.net are NOT blocked here
 ! because they are required for Facebook Login and social features.
 
 ! --- Mobile Attribution (pure tracking SDKs, no user features) ---
@@ -51,6 +54,18 @@
 ||singular.net^
 ! Tenjin - mobile ad revenue analytics
 ||tenjin.com^
+! AppsFlyer - SDK attribution endpoints
+||appsflyersdk.com^
+||appsflyer-cn.com^
+||whappsflyer.com^
+! Adjust - attribution (declared tracking domain)
+||consent.adjust.io^
+||consent.adjust.net.in^
+||consent.adjust.world^
+||consent.adjust.cn^
+! NOTE: AppsFlyer and Adjust list these as tracking domains in their own iOS
+! privacy manifests; iOS already blocks them when a user declines tracking.
+! NOTE: branch.io / app.link NOT blocked — they handle deep links and
 ! share URLs. Blocking breaks "open in app" functionality.
 
 ! --- Product Analytics & Session Replay ---
@@ -89,7 +104,28 @@
 ! Plausible - privacy-focused analytics
 ||plausible.io^
 
+! --- App Telemetry and Analytics SDKs (apps used worldwide) ---
+! Tencent Bugly - iOS crash reporting
+||ios.bugly.tencent.com^
+! Tencent Galileo - app telemetry
+||galileotelemetry.tencent.com^
+! Tencent Galileo - app telemetry (international)
+||tgalileo.com^
+! Tencent - app analytics upload
+||vibeacon.onezapp.com^
+||svibeacon.onezapp.com^
+||vibeaconstr.onezapp.com^
+! Alibaba UT - app analytics collection
+||adash.m.taobao.com^
+! BytePlus DataFinder - event collection
+||mcs.tobsnssdk.com^
+! BytePlus A/B Testing - event collection
+||gator.uba.ap-southeast-1.volces.com^
+! NOTE: rules here name the collector, never the company domain: qq.com,
+! tencent.com, taobao.com and volces.com carry apps and services people use.
+
 ! --- Ad Tracking Networks ---
+! NOTE: Ad infrastructure domains (doubleclick, criteo, adnxs, pubmatic,
 ! openx, rubiconproject, casalemedia, outbrain, taboola, quantserve,
 ! scorecardresearch, googleadservices) are in the Advertising module.
 ! They are not duplicated here to keep modules clean.
@@ -103,6 +139,7 @@
 ||sc-static.net^
 ! Snapchat - conversion tracking pixel
 ||tr.snapchat.com^
+! NOTE: platform.twitter.com and platform.linkedin.com NOT blocked —
 ! they serve embedded content (tweets, LinkedIn posts) on websites.
 
 ! --- Marketing Automation (pure tracking infra) ---
@@ -124,10 +161,17 @@
 ||2o7.net^
 ! Adobe Advertising - ad tracking
 ||everesttech.net^
+! NOTE: hubspot.com NOT blocked — many company websites are hosted on it.
+! NOTE: intercom.io NOT blocked — it powers in-app customer support chat.
+! NOTE: braze.com NOT blocked — some apps depend on it for push notifications.
+! NOTE: customer.io NOT blocked — email unsubscribe links go through it.
 
 ! --- Fingerprinting (pure fingerprinting, safe to block) ---
 ! FingerprintJS - browser fingerprinting
 ||fingerprintjs.com^
+! Device-risk fingerprinting in apps (seen in Tencent Video)
+||turingfraud.net^
+! NOTE: arkoselabs.com and perimeterx.net NOT blocked — they serve
 ! CAPTCHAs and bot verification. Blocking prevents login on many sites.
 
 ! --- Consent / Cookie Tracking ---

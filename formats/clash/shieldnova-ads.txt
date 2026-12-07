@@ -1,7 +1,7 @@
 # ShieldNova - Ads Protection
 # Homepage: https://github.com/harryheros/shieldnova
-# Built: 2026-11-15 06:32:05 UTC
-# Total: 59
+# Built: 2026-12-07 03:28:07 UTC
+# Total: 77
 payload:
   - DOMAIN-SUFFIX,googlesyndication.com
   - DOMAIN-SUFFIX,doubleclick.net
@@ -39,6 +39,24 @@ payload:
   - DOMAIN-SUFFIX,fyber.com
   - DOMAIN-SUFFIX,liftoff.io
   - DOMAIN-SUFFIX,moloco.com
+  - DOMAIN-SUFFIX,applvn.com
+  - DOMAIN-SUFFIX,rayjump.com
+  - DOMAIN-SUFFIX,mtgglobals.com
+  - DOMAIN-SUFFIX,supersonicads.com
+  - DOMAIN-SUFFIX,inmobicdn.net
+  - DOMAIN-SUFFIX,smaato.net
+  - DOMAIN-SUFFIX,pangle.io
+  - DOMAIN-SUFFIX,tiktokpangle.us
+  - DOMAIN-SUFFIX,tiktokpangle-b.us
+  - DOMAIN-SUFFIX,tiktokpangle-cdn-us.com
+  - DOMAIN-SUFFIX,analytics.pangle-ads.com
+  - DOMAIN-SUFFIX,app-ads-services.com
+  - DOMAIN-SUFFIX,tradplusad.com
+  - DOMAIN-SUFFIX,maticooads.com
+  - DOMAIN-SUFFIX,bidease.com
+  - DOMAIN-SUFFIX,taxssp.com
+  - DOMAIN-SUFFIX,taxsdk.com
+  - DOMAIN-SUFFIX,taxsdkgo.com
   - DOMAIN-SUFFIX,criteo.com
   - DOMAIN-SUFFIX,criteo.net
   - DOMAIN-SUFFIX,taboola.com

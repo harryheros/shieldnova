@@ -15,6 +15,7 @@
 ||doubleclick.net^                          ! Google DoubleClick - display ad tracking
 ||app-measurement.com^                      ! Firebase Analytics - mobile app measurement
 ||crashlytics.com^                          ! Firebase Crashlytics - crash reporting telemetry
+||firebaselogging-pa.googleapis.com^        ! Firebase - SDK logging and telemetry upload
 
 ! --- Meta / Facebook (tracking-only endpoints) ---
 ||pixel.facebook.com^                       ! Facebook Pixel - cross-site conversion tracking
@@ -28,6 +29,15 @@
 ||kochava.com^                              ! Kochava - mobile attribution
 ||singular.net^                             ! Singular - marketing analytics
 ||tenjin.com^                               ! Tenjin - mobile ad revenue analytics
+||appsflyersdk.com^                         ! AppsFlyer - SDK attribution endpoints
+||appsflyer-cn.com^                         ! AppsFlyer - SDK attribution endpoints
+||whappsflyer.com^                          ! AppsFlyer - SDK attribution endpoints
+||consent.adjust.io^                        ! Adjust - attribution (declared tracking domain)
+||consent.adjust.net.in^                    ! Adjust - attribution (declared tracking domain)
+||consent.adjust.world^                     ! Adjust - attribution (declared tracking domain)
+||consent.adjust.cn^                        ! Adjust - attribution (declared tracking domain)
+! NOTE: AppsFlyer and Adjust list these as tracking domains in their own iOS
+! privacy manifests; iOS already blocks them when a user declines tracking.
 ! NOTE: branch.io / app.link NOT blocked — they handle deep links and
 ! share URLs. Blocking breaks "open in app" functionality.
 
@@ -50,6 +60,19 @@
 ||nr-data.net^                              ! New Relic beacon collection endpoint
 ||telemetrydeck.com^                        ! TelemetryDeck - anonymous app telemetry
 ||plausible.io^                             ! Plausible - privacy-focused analytics
+
+! --- App Telemetry and Analytics SDKs (apps used worldwide) ---
+||ios.bugly.tencent.com^                    ! Tencent Bugly - iOS crash reporting
+||galileotelemetry.tencent.com^             ! Tencent Galileo - app telemetry
+||tgalileo.com^                             ! Tencent Galileo - app telemetry (international)
+||vibeacon.onezapp.com^                     ! Tencent - app analytics upload
+||svibeacon.onezapp.com^                    ! Tencent - app analytics upload
+||vibeaconstr.onezapp.com^                  ! Tencent - app analytics upload
+||adash.m.taobao.com^                       ! Alibaba UT - app analytics collection
+||mcs.tobsnssdk.com^                        ! BytePlus DataFinder - event collection
+||gator.uba.ap-southeast-1.volces.com^      ! BytePlus A/B Testing - event collection
+! NOTE: rules here name the collector, never the company domain: qq.com,
+! tencent.com, taobao.com and volces.com carry apps and services people use.
 
 ! --- Ad Tracking Networks ---
 ! NOTE: Ad infrastructure domains (doubleclick, criteo, adnxs, pubmatic,
@@ -82,6 +105,7 @@
 
 ! --- Fingerprinting (pure fingerprinting, safe to block) ---
 ||fingerprintjs.com^                        ! FingerprintJS - browser fingerprinting
+||turingfraud.net^                          ! Device-risk fingerprinting in apps (seen in Tencent Video)
 ! NOTE: arkoselabs.com and perimeterx.net NOT blocked — they serve
 ! CAPTCHAs and bot verification. Blocking prevents login on many sites.
 

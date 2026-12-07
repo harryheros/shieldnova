@@ -1,13 +1,13 @@
 # ShieldNova Build Stats
 
-Built: 2026-12-01 01:17:55 UTC
+Built: 2026-12-07 03:34:46 UTC
 
 | File | Total | Breakdown |
 |---|---:|---|
-| `shieldnova-privacy.txt` | 56 | privacy=56, allowlist_removed=0 |
-| `shieldnova-ads.txt` | 59 | ads=59, allowlist_removed=0 |
-| `shieldnova-security.txt` | 1202 | phishing=500, malware=500, cryptojacking=202, deduped_total=1202, allowlist_removed=0 |
-| `shieldnova-full.txt` | 1315 | privacy=56, ads=59, security=1202, deduped_total=1315, allowlist_removed=0 |
-| `shieldnova-full-cn.txt` | 1366 | privacy_global=56, privacy_cn=30, ads_global=59, ads_cn=21, security=1202, deduped_total=1366, allowlist_removed=0 |
-| `shieldnova-full-hktw.txt` | 1353 | privacy_global=56, privacy_hktw=18, ads_global=59, ads_hktw=20, security=1202, deduped_total=1353, allowlist_removed=0 |
-| `shieldnova-full-aggressive.txt` | 1330 | privacy_global=56, privacy_aggressive=15, ads=59, security=1202, deduped_total=1330, allowlist_removed=0 |
+| `shieldnova-privacy.txt` | 74 | privacy=74, allowlist_removed=0 |
+| `shieldnova-ads.txt` | 77 | ads=77, allowlist_removed=0 |
+| `shieldnova-security.txt` | 1201 | phishing=500, malware=499, cryptojacking=202, deduped_total=1201, allowlist_removed=0 |
+| `shieldnova-full.txt` | 1350 | privacy=74, ads=77, security=1201, deduped_total=1350, allowlist_removed=0 |
+| `shieldnova-full-cn.txt` | 1407 | privacy_global=74, privacy_cn=31, ads_global=77, ads_cn=26, security=1201, deduped_total=1407, allowlist_removed=0 |
+| `shieldnova-full-hktw.txt` | 1387 | privacy_global=74, privacy_hktw=18, ads_global=77, ads_hktw=19, security=1201, deduped_total=1387, allowlist_removed=0 |
+| `shieldnova-full-aggressive.txt` | 1366 | privacy_global=74, privacy_aggressive=16, ads=77, security=1201, deduped_total=1366, allowlist_removed=0 |

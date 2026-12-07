@@ -4,9 +4,9 @@
 ! Homepage: https://github.com/harryheros/shieldnova
 ! License: CC BY-NC-SA 4.0
 ! Profile: Conservative / Compatibility-First
-! Built: 2026-12-02 15:23:19 UTC
-! Total: 1366
-! Breakdown: privacy_global=56, privacy_cn=30, ads_global=59, ads_cn=21, security=1202, deduped_total=1366, allowlist_removed=0
+! Built: 2026-12-07 03:34:46 UTC
+! Total: 1407
+! Breakdown: privacy_global=74, privacy_cn=31, ads_global=77, ads_cn=26, security=1201, deduped_total=1407, allowlist_removed=0
 
 ! ============================================================================
 ! ShieldNova - Privacy / Global Core
@@ -32,12 +32,15 @@
 ||app-measurement.com^
 ! Firebase Crashlytics - crash reporting telemetry
 ||crashlytics.com^
+! Firebase - SDK logging and telemetry upload
+||firebaselogging-pa.googleapis.com^
 
 ! --- Meta / Facebook (tracking-only endpoints) ---
 ! Facebook Pixel - cross-site conversion tracking
 ||pixel.facebook.com^
 ! Facebook Analytics endpoint
 ||analytics.facebook.com^
+! NOTE: graph.facebook.com and connect.facebook.net are NOT blocked here
 ! because they are required for Facebook Login and social features.
 
 ! --- Mobile Attribution (pure tracking SDKs, no user features) ---
@@ -51,6 +54,18 @@
 ||singular.net^
 ! Tenjin - mobile ad revenue analytics
 ||tenjin.com^
+! AppsFlyer - SDK attribution endpoints
+||appsflyersdk.com^
+||appsflyer-cn.com^
+||whappsflyer.com^
+! Adjust - attribution (declared tracking domain)
+||consent.adjust.io^
+||consent.adjust.net.in^
+||consent.adjust.world^
+||consent.adjust.cn^
+! NOTE: AppsFlyer and Adjust list these as tracking domains in their own iOS
+! privacy manifests; iOS already blocks them when a user declines tracking.
+! NOTE: branch.io / app.link NOT blocked — they handle deep links and
 ! share URLs. Blocking breaks "open in app" functionality.
 
 ! --- Product Analytics & Session Replay ---
@@ -89,7 +104,28 @@
 ! Plausible - privacy-focused analytics
 ||plausible.io^
 
+! --- App Telemetry and Analytics SDKs (apps used worldwide) ---
+! Tencent Bugly - iOS crash reporting
+||ios.bugly.tencent.com^
+! Tencent Galileo - app telemetry
+||galileotelemetry.tencent.com^
+! Tencent Galileo - app telemetry (international)
+||tgalileo.com^
+! Tencent - app analytics upload
+||vibeacon.onezapp.com^
+||svibeacon.onezapp.com^
+||vibeaconstr.onezapp.com^
+! Alibaba UT - app analytics collection
+||adash.m.taobao.com^
+! BytePlus DataFinder - event collection
+||mcs.tobsnssdk.com^
+! BytePlus A/B Testing - event collection
+||gator.uba.ap-southeast-1.volces.com^
+! NOTE: rules here name the collector, never the company domain: qq.com,
+! tencent.com, taobao.com and volces.com carry apps and services people use.
+
 ! --- Ad Tracking Networks ---
+! NOTE: Ad infrastructure domains (doubleclick, criteo, adnxs, pubmatic,
 ! openx, rubiconproject, casalemedia, outbrain, taboola, quantserve,
 ! scorecardresearch, googleadservices) are in the Advertising module.
 ! They are not duplicated here to keep modules clean.
@@ -103,6 +139,7 @@
 ||sc-static.net^
 ! Snapchat - conversion tracking pixel
 ||tr.snapchat.com^
+! NOTE: platform.twitter.com and platform.linkedin.com NOT blocked —
 ! they serve embedded content (tweets, LinkedIn posts) on websites.
 
 ! --- Marketing Automation (pure tracking infra) ---
@@ -124,10 +161,17 @@
 ||2o7.net^
 ! Adobe Advertising - ad tracking
 ||everesttech.net^
+! NOTE: hubspot.com NOT blocked — many company websites are hosted on it.
+! NOTE: intercom.io NOT blocked — it powers in-app customer support chat.
+! NOTE: braze.com NOT blocked — some apps depend on it for push notifications.
+! NOTE: customer.io NOT blocked — email unsubscribe links go through it.
 
 ! --- Fingerprinting (pure fingerprinting, safe to block) ---
 ! FingerprintJS - browser fingerprinting
 ||fingerprintjs.com^
+! Device-risk fingerprinting in apps (seen in Tencent Video)
+||turingfraud.net^
+! NOTE: arkoselabs.com and perimeterx.net NOT blocked — they serve
 ! CAPTCHAs and bot verification. Blocking prevents login on many sites.
 
 ! --- Consent / Cookie Tracking ---
@@ -239,6 +283,43 @@
 ! Moloco mobile ad platform
 ||moloco.com^
 
+! --- Mobile Ad SDKs: further domains of the same networks ---
+! AppLovin - ad delivery
+||applvn.com^
+! Mintegral - ad SDK and delivery
+||rayjump.com^
+||mtgglobals.com^
+! ironSource - ad SDK (init.supersonicads.com)
+||supersonicads.com^
+! InMobi - ad content CDN
+||inmobicdn.net^
+! Smaato - ad SDK and delivery
+||smaato.net^
+! Pangle - ad SDK
+||pangle.io^
+! Pangle - ad SDK endpoints
+||tiktokpangle.us^
+||tiktokpangle-b.us^
+! Pangle - ad content CDN
+||tiktokpangle-cdn-us.com^
+! Pangle - ad analytics
+||analytics.pangle-ads.com^
+! Google - in-app ad services (no other use found)
+||app-ads-services.com^
+
+! --- Mobile Ad Mediation / Exchanges ---
+! TradPlus - ad mediation SDK
+||tradplusad.com^
+! zMaticoo - mobile ad SDK
+||maticooads.com^
+! Bidease - mobile ad exchange
+||bidease.com^
+! TaurusX - mobile ad SSP
+||taxssp.com^
+! TaurusX - ad SDK configuration
+||taxsdk.com^
+||taxsdkgo.com^
+
 ! --- Retargeting / Content Ads ---
 ! Criteo retargeting ads
 ||criteo.com^
@@ -293,6 +374,7 @@
 ! PropellerAds pop-under / push ads
 ||propellerads.com^
 
+! NOTE: Amazon ad services (aps.amazon.com etc.) are NOT blocked because
 ! blocking can break product pages and checkout on Amazon-owned sites.
 ! ============================================================================
 ! ShieldNova - Security / Phishing
@@ -308,7 +390,9 @@
 ! Fake login page CDN infrastructure
 ||logincdn.net^
 
+! NOTE: Dynamic DNS services (duckdns.org, hopto.org, sytes.net, etc.)
 ! are NOT blocked. Many users rely on them for home server remote access.
+! NOTE: URL shorteners (adf.ly, shorte.st, bit.do, etc.) are NOT blocked.
 ! Many forums and download sites use them for legitimate links.
 
 ! --- Auto-fetched from phishing_database (2026-11-16) ---
@@ -845,6 +929,10 @@
 ! Somoto - PUP/adware distribution
 ||somoto.com^
 
+! NOTE: softonic.com, download.com are NOT blocked — legitimate portals.
+! NOTE: propellerads.com, popcash.net are NOT blocked — small sites use them.
+! NOTE: onesignal.com, pushwoosh.com are NOT blocked — legitimate push services.
+
 ! --- Auto-fetched from threatfox (2026-11-09) ---
 ! auto: threatfox
 ||linkkedin.life^
@@ -886,7 +974,6 @@
 ||goodlandfp.com^
 ||happynewyearhehe.com^
 ||humaneanimalpartner.screenconnect.com^
-||repo.huaweicloud.com^
 ||runelitepluginhub.net^
 ||sugarfreedcup.co.za^
 ||tmcksa.com^
@@ -1698,8 +1785,12 @@
 ||tdatamaster.com^
 
 ! --- China A/B Testing & Data Platforms ---
-! ByteDance Volcengine - cloud analytics
-||volcengine.com^
+! Volcengine DataFinder / A/B Testing - event collection
+||gator.volces.com^
+! Volcengine DataSail - event collection
+||datasail01-cn-beijing.volceapplog.com^
+! NOTE: volcengine.com and volces.com are NOT blocked as a whole: they also carry
+! the Volcengine cloud console and cloud APIs (e.g. ark.cn-beijing.volces.com).
 ! Baidu Tongji - web analytics dashboard
 ||tongji.baidu.com^
 ! Tencent GDT - ad analytics
@@ -1711,6 +1802,7 @@
 ! Tingyun - APM / performance monitoring
 ||tingyun.com^
 
+! NOTE: getui.com / igexin.com / jpush.cn NOT blocked — they handle
 ! push notifications for many China apps. Blocking causes missed messages.
 ! ============================================================================
 ! ShieldNova - Advertising / China Mainland
@@ -1756,6 +1848,13 @@
 ||pangolin-sdk-toutiao.com^
 ! ByteDance ad stats
 ||pglstatp-toutiao.com^
+! ByteDance Pangle ad SDK - API endpoints
+||pangolin-sdk-toutiao-b.com^
+||pangolin-sdk-toutiao1.com^
+! ByteDance Pangle ad SDK - API endpoint
+||api-access.pangolin-sdk-toutiao2.com^
+||api-access.pangolin-sdk-toutiao3.com^
+||api-access.pangolin-sdk-toutiao4.com^
 
 ! --- Other China Ad Networks ---
 ! AdView mobile ad aggregation

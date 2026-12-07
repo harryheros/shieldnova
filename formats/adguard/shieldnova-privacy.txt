@@ -1,10 +1,10 @@
 ! Title: ShieldNova - Privacy Protection
 ! Description: Low-risk analytics, attribution, fingerprinting, and telemetry blocking.
-! Version: 2026-11-15 06:32:05 UTC
+! Version: 2026-12-07 03:34:46 UTC
 ! Author: Harry (https://github.com/harryheros)
 ! Homepage: https://github.com/harryheros/shieldnova
 ! License: CC BY-NC-SA 4.0
-! Total: 56
+! Total: 74
 
 ||google-analytics.com^
 ||googletagmanager.com^
@@ -13,6 +13,7 @@
 ||doubleclick.net^
 ||app-measurement.com^
 ||crashlytics.com^
+||firebaselogging-pa.googleapis.com^
 ||pixel.facebook.com^
 ||analytics.facebook.com^
 ||adjust.com^
@@ -20,6 +21,13 @@
 ||kochava.com^
 ||singular.net^
 ||tenjin.com^
+||appsflyersdk.com^
+||appsflyer-cn.com^
+||whappsflyer.com^
+||consent.adjust.io^
+||consent.adjust.net.in^
+||consent.adjust.world^
+||consent.adjust.cn^
 ||mixpanel.com^
 ||amplitude.com^
 ||segment.io^
@@ -36,6 +44,15 @@
 ||nr-data.net^
 ||telemetrydeck.com^
 ||plausible.io^
+||ios.bugly.tencent.com^
+||galileotelemetry.tencent.com^
+||tgalileo.com^
+||vibeacon.onezapp.com^
+||svibeacon.onezapp.com^
+||vibeaconstr.onezapp.com^
+||adash.m.taobao.com^
+||mcs.tobsnssdk.com^
+||gator.uba.ap-southeast-1.volces.com^
 ||snap.licdn.com^
 ||ads.linkedin.com^
 ||sc-static.net^
@@ -50,6 +67,7 @@
 ||2o7.net^
 ||everesttech.net^
 ||fingerprintjs.com^
+||turingfraud.net^
 ||cookiebot.com^
 ||cookieinformation.com^
 ||onetrust.com^

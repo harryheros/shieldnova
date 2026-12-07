@@ -47,6 +47,7 @@ jobs:
           python3 scripts/test_readme.py
           python3 scripts/test_dist_format.py
           python3 scripts/test_threat_parsing.py
+          python3 scripts/test_rule_precision.py
 
       # Threat intel fetch runs weekly since v2.2: the security lists are a
       # rolling window of *currently active* threats (see fetch_threat_intel.py),
