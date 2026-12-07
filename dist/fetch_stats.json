@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-02 15:23:07 UTC",
+  "fetched_at": "2026-12-07 03:43:42 UTC",
   "dry_run": false,
   "policy": {
     "max_per_source": 250,
@@ -10,36 +10,44 @@
   "sources": {
     "urlhaus": {
       "status": "ok",
-      "raw": 118,
-      "platform_skipped": 14144,
+      "raw": 146,
+      "platform_skipped": 40723,
       "platform_skipped_by_apex": {
-        "raw.githubusercontent.com": 10090,
-        "github.com": 4026,
-        "pages.dev": 6,
-        "gitlab.com": 16,
-        "cloudapp.azure.com": 5,
+        "raw.githubusercontent.com": 36672,
+        "github.com": 4005,
+        "discordapp.com": 1,
+        "pages.dev": 8,
+        "googleusercontent.com": 20,
+        "gitlab.com": 13,
+        "githubusercontent.com": 1,
+        "firebasestorage.googleapis.com": 1,
+        "storage.googleapis.com": 1,
         "drive.google.com": 1
       },
       "public_suffix_skipped": [],
-      "new": 28
+      "functional_host_skipped": [
+        "repo.huaweicloud.com"
+      ],
+      "new": 67
     },
     "threatfox": {
       "status": "ok",
-      "raw": 1921,
-      "platform_skipped": 40,
+      "raw": 4066,
+      "platform_skipped": 20,
       "platform_skipped_by_apex": {
-        "pastebin.com": 2,
+        "pages.dev": 4,
         "t.me": 1,
-        "vercel.app": 20,
-        "pages.dev": 7,
-        "github.com": 6,
-        "netlify.app": 1,
+        "github.com": 7,
+        "workers.dev": 3,
+        "dropbox.com": 1,
+        "raw.githubusercontent.com": 1,
         "cloudapp.azure.com": 1,
         "amazonaws.com": 1,
         "azurefd.net": 1
       },
       "public_suffix_skipped": [],
-      "new": 72
+      "functional_host_skipped": [],
+      "new": 33
     },
     "nocoin": {
       "status": "ok",
@@ -49,21 +57,22 @@
         "now.sh": 1
       },
       "public_suffix_skipped": [],
+      "functional_host_skipped": [],
       "new": 0
     },
     "phishing_database": {
       "status": "ok",
-      "raw": 299301,
-      "platform_skipped": 86777,
+      "raw": 300048,
+      "platform_skipped": 87086,
       "platform_skipped_by_apex": {
-        "pages.dev": 12724,
-        "workers.dev": 3884,
+        "pages.dev": 12728,
+        "workers.dev": 3892,
         "weebly.com": 6900,
-        "vercel.app": 10653,
+        "vercel.app": 10949,
         "azurewebsites.net": 710,
         "webflow.io": 11742,
         "netlify.app": 3901,
-        "amazonaws.com": 733,
+        "amazonaws.com": 734,
         "github.io": 7497,
         "appspot.com": 12973,
         "googleusercontent.com": 81,
@@ -143,14 +152,15 @@
         "w9z1vupcj.localto.net",
         "wzi7eobzn.localto.net"
       ],
+      "functional_host_skipped": [],
       "new": 100
     }
   },
   "targets": {
     "malware": {
       "evicted_age": 0,
-      "evicted_not_in_feed": 22,
-      "evicted_fifo": 78,
+      "evicted_not_in_feed": 30,
+      "evicted_fifo": 69,
       "liveness_checked_sources": [
         "urlhaus"
       ],
@@ -179,5 +189,5 @@
     }
   },
   "total_added": 200,
-  "total_removed": 200
+  "total_removed": 199
 }
