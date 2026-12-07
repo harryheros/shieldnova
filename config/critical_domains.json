@@ -400,7 +400,7 @@
   "functional_hosts": {
     "_comment": "Hosts that carry a function people use. No rule may block one: a rule for the host itself or for any domain above it (qq.com would block weixin.qq.com) fails the build; feed entries that would are dropped at fetch time and removed by the post-fetch audit. Rules for a tracker under the same company stay allowed (beacon.qq.com). Format: [host, what stops working].",
     "hosts": [
-      ["gtimg.cn",                              "Tencent static files for QQ, WeChat and Tencent Video; Tencent Maps tiles"],
+      ["gtimg.cn",                              "Tencent static files for QQ, WeChat and other Tencent apps; Tencent Maps tiles"],
       ["is.autonavi.com",                       "Amap (Gaode) map tiles: wprd01-04 / webst01-04.is.autonavi.com"],
       ["xx.fbcdn.net",                          "Meta CDN: photos, videos and static files of Facebook and Instagram"],
       ["obs.line-scdn.net",                     "LINE object storage: images and media in chats, albums and official accounts"],

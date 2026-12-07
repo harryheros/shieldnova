@@ -105,7 +105,7 @@
 
 ! --- Fingerprinting (pure fingerprinting, safe to block) ---
 ||fingerprintjs.com^                        ! FingerprintJS - browser fingerprinting
-||turingfraud.net^                          ! Device-risk fingerprinting in apps (seen in Tencent Video)
+||turingfraud.net^                          ! Device fingerprinting - verification tracking and analytics
 ! NOTE: arkoselabs.com and perimeterx.net NOT blocked — they serve
 ! CAPTCHAs and bot verification. Blocking prevents login on many sites.
 

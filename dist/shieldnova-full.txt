@@ -4,7 +4,7 @@
 ! Homepage: https://github.com/harryheros/shieldnova
 ! License: CC BY-NC-SA 4.0
 ! Profile: Conservative / Compatibility-First
-! Built: 2026-12-07 03:43:56 UTC
+! Built: 2026-12-07 03:47:02 UTC
 ! Total: 1351
 ! Breakdown: privacy=74, ads=77, security=1202, deduped_total=1351, allowlist_removed=0
 
@@ -169,7 +169,7 @@
 ! --- Fingerprinting (pure fingerprinting, safe to block) ---
 ! FingerprintJS - browser fingerprinting
 ||fingerprintjs.com^
-! Device-risk fingerprinting in apps (seen in Tencent Video)
+! Device fingerprinting - verification tracking and analytics
 ||turingfraud.net^
 ! NOTE: arkoselabs.com and perimeterx.net NOT blocked — they serve
 ! CAPTCHAs and bot verification. Blocking prevents login on many sites.

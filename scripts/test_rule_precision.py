@@ -73,8 +73,7 @@ FULL = [
     'galileotelemetry.tencent.com', 'sg.tgalileo.com',
     'vibeacon.onezapp.com', 'svibeacon.onezapp.com', 'vibeaconstr.onezapp.com',
     'adash.m.taobao.com', 'mcs.tobsnssdk.com', 'gator.uba.ap-southeast-1.volces.com',
-    # device fingerprinting in the background; blocking it ended an
-    # occasional login error (15006) in Tencent Video's US app
+    # device fingerprinting for verification tracking and analytics
     'www.turingfraud.net',
 ]
 
