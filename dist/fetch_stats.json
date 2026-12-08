@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-07 10:56:54 UTC",
+  "fetched_at": "2026-12-08 07:59:03 UTC",
   "dry_run": false,
   "policy": {
     "max_per_source": 250,
@@ -10,37 +10,37 @@
   "sources": {
     "urlhaus": {
       "status": "ok",
-      "raw": 151,
-      "platform_skipped": 45114,
+      "raw": 138,
+      "platform_skipped": 70582,
       "platform_skipped_by_apex": {
-        "raw.githubusercontent.com": 41051,
-        "github.com": 4016,
-        "dropbox.com": 1,
-        "workers.dev": 1,
-        "discordapp.com": 3,
-        "pages.dev": 8,
-        "googleusercontent.com": 20,
-        "githubusercontent.com": 1,
-        "firebasestorage.googleapis.com": 1,
+        "raw.githubusercontent.com": 66742,
+        "gitlab.com": 13,
+        "github.com": 3807,
+        "discordapp.com": 1,
+        "pages.dev": 10,
+        "githubusercontent.com": 5,
+        "firebasestorage.googleapis.com": 2,
         "storage.googleapis.com": 1,
-        "gitlab.com": 10,
         "drive.google.com": 1
       },
       "public_suffix_skipped": [],
       "functional_host_skipped": [
         "repo.huaweicloud.com"
       ],
-      "new": 25
+      "new": 40
     },
     "threatfox": {
       "status": "ok",
-      "raw": 4417,
-      "platform_skipped": 17,
+      "raw": 4295,
+      "platform_skipped": 31,
       "platform_skipped_by_apex": {
-        "github.com": 3,
-        "workers.dev": 5,
+        "vercel.app": 17,
+        "githubusercontent.com": 1,
+        "pages.dev": 3,
+        "herokuapp.com": 1,
+        "github.com": 2,
+        "workers.dev": 2,
         "netlify.app": 1,
-        "pages.dev": 4,
         "t.me": 1,
         "cloudapp.azure.com": 1,
         "amazonaws.com": 1,
@@ -48,7 +48,7 @@
       },
       "public_suffix_skipped": [],
       "functional_host_skipped": [],
-      "new": 75
+      "new": 60
     },
     "nocoin": {
       "status": "ok",
@@ -63,7 +63,7 @@
     },
     "phishing_database": {
       "status": "ok",
-      "raw": 300048,
+      "raw": 300057,
       "platform_skipped": 87086,
       "platform_skipped_by_apex": {
         "pages.dev": 12728,
@@ -160,8 +160,8 @@
   "targets": {
     "malware": {
       "evicted_age": 0,
-      "evicted_not_in_feed": 3,
-      "evicted_fifo": 97,
+      "evicted_not_in_feed": 21,
+      "evicted_fifo": 79,
       "liveness_checked_sources": [
         "urlhaus"
       ],

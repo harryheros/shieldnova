@@ -1,110 +1,10 @@
 # ShieldNova - Security Protection
 # Homepage: https://github.com/harryheros/shieldnova
-# Built: 2026-12-07 10:57:06 UTC
+# Built: 2026-12-08 08:00:01 UTC
 # Total: 1202
 payload:
   - DOMAIN-SUFFIX,16shop.co
   - DOMAIN-SUFFIX,logincdn.net
-  - DOMAIN-SUFFIX,4003659.com
-  - DOMAIN-SUFFIX,48thti854.xyz
-  - DOMAIN-SUFFIX,4wxx671p56kwulhvsszqylqn.qwo231sdx.club
-  - DOMAIN-SUFFIX,586b63e6473105292.temporary.link
-  - DOMAIN-SUFFIX,5gfgfhfgg44g4.blogspot.ba
-  - DOMAIN-SUFFIX,6ijrggx2uxod.qwo231sdx.club
-  - DOMAIN-SUFFIX,advancedphysio.in
-  - DOMAIN-SUFFIX,advertising-appeal-review-center.d3rak7ylq0zkdn.amplifyapp.com
-  - DOMAIN-SUFFIX,ajedrezadmin.wa-moving.com
-  - DOMAIN-SUFFIX,alkjfaslk.ga
-  - DOMAIN-SUFFIX,allegrolokalnie.00912-491-g0a9s.shop
-  - DOMAIN-SUFFIX,amrs.com.pk
-  - DOMAIN-SUFFIX,andylausounds.com
-  - DOMAIN-SUFFIX,app-ngoyowh749384280048.qt4jzy1ros-zqy3jd8xq3kg.p.temp-site.link
-  - DOMAIN-SUFFIX,app.aavelp.com
-  - DOMAIN-SUFFIX,app.heartout.io
-  - DOMAIN-SUFFIX,apple-maps.com.de
-  - DOMAIN-SUFFIX,asyhiap6354.anakembok.de
-  - DOMAIN-SUFFIX,att-107129.square.site
-  - DOMAIN-SUFFIX,auditcb.cz
-  - DOMAIN-SUFFIX,axcount-login.smpolsekkdrj.my.id
-  - DOMAIN-SUFFIX,bafybeia73omtu2e7gzjnfdbxy36bluezyy6fbysqw2kmfqndaly34zxof4.ipfs.nftstorage.link
-  - DOMAIN-SUFFIX,beriingaj762.000webhostapp.com
-  - DOMAIN-SUFFIX,bpitub.com
-  - DOMAIN-SUFFIX,c1e11c8d2670.ngrok.io
-  - DOMAIN-SUFFIX,caonazul.com
-  - DOMAIN-SUFFIX,closdgs.jwronline.com
-  - DOMAIN-SUFFIX,codashpp-indo-2021.duckdns.org
-  - DOMAIN-SUFFIX,collectweaponupgrade.com
-  - DOMAIN-SUFFIX,coloradopinball.com
-  - DOMAIN-SUFFIX,confident-shannon.5-196-27-16.plesk.page
-  - DOMAIN-SUFFIX,cwin.org.np
-  - DOMAIN-SUFFIX,dating4free.us
-  - DOMAIN-SUFFIX,dwqgrthhgsa.americanunfinished.com
-  - DOMAIN-SUFFIX,entry-auth-cgi-bin-mail-biglobe-63f4592429838.pesat.co
-  - DOMAIN-SUFFIX,estilmenut.com
-  - DOMAIN-SUFFIX,eu-236.top
-  - DOMAIN-SUFFIX,event38.se.ke
-  - DOMAIN-SUFFIX,executivetavel.com
-  - DOMAIN-SUFFIX,fa7a87f1.xhdeyis71j.shop
-  - DOMAIN-SUFFIX,fbs-10254040000-req-25465887869210025.duckdns.org
-  - DOMAIN-SUFFIX,ff-exchange.top
-  - DOMAIN-SUFFIX,freefiregarena-gift2021.ygto.com
-  - DOMAIN-SUFFIX,geminimn.godaddysites.com
-  - DOMAIN-SUFFIX,gfdru.org
-  - DOMAIN-SUFFIX,greshnie.ru
-  - DOMAIN-SUFFIX,grouppwhttspphottudungneww2.xxuz.com
-  - DOMAIN-SUFFIX,grup-bokep-terbaru1.duckdns.org
-  - DOMAIN-SUFFIX,grup-invite2022.duckdns.org
-  - DOMAIN-SUFFIX,guquanchina.com
-  - DOMAIN-SUFFIX,hadiah-ffgratis2022.duckdns.org
-  - DOMAIN-SUFFIX,hdviurjndbbdgzxetsbwdbbdgzxetsbwdbbdgzxetsbwdb.0g0ps0.cn
-  - DOMAIN-SUFFIX,headabovetherim.com
-  - DOMAIN-SUFFIX,heilyke.com
-  - DOMAIN-SUFFIX,hmtyx.blogspot.is
-  - DOMAIN-SUFFIX,imtokenv.ltd
-  - DOMAIN-SUFFIX,in.fbcom-617640559.astyf.net
-  - DOMAIN-SUFFIX,instabot.apocopate.top
-  - DOMAIN-SUFFIX,ivar-b32ece.ingress-bonde.ewp.live
-  - DOMAIN-SUFFIX,izonemartworldwide.com
-  - DOMAIN-SUFFIX,jetigen.kz
-  - DOMAIN-SUFFIX,jp.gom-yk.top
-  - DOMAIN-SUFFIX,juno-106439.weeblysite.com
-  - DOMAIN-SUFFIX,komis-warszawa.pl
-  - DOMAIN-SUFFIX,ktpkfbwjmt.duckdns.org
-  - DOMAIN-SUFFIX,kucoin-logi14.godaddysites.com
-  - DOMAIN-SUFFIX,limit-fbk-747083104.wareed.net
-  - DOMAIN-SUFFIX,lucah146.my-telegram.my.id
-  - DOMAIN-SUFFIX,m.whxfdc.com
-  - DOMAIN-SUFFIX,mail-redelivery-rm.com
-  - DOMAIN-SUFFIX,mail.pmto2022.duckdns.org
-  - DOMAIN-SUFFIX,mail.shykfrp.com
-  - DOMAIN-SUFFIX,mail.touslespneus365.be
-  - DOMAIN-SUFFIX,massege.aaiblab.co
-  - DOMAIN-SUFFIX,mcclellanparksecuresharefileonline.on.fleek.co
-  - DOMAIN-SUFFIX,metamask-wallet.cn
-  - DOMAIN-SUFFIX,netflix-billing-resolve.info
-  - DOMAIN-SUFFIX,netflix-paiement-en-ligne.com
-  - DOMAIN-SUFFIX,next-point-4000000054879526439.tk
-  - DOMAIN-SUFFIX,nina-dobrev-photos.sosugary.com
-  - DOMAIN-SUFFIX,petcollarfactory.com
-  - DOMAIN-SUFFIX,practicalslightrouter.trish872.repl.co
-  - DOMAIN-SUFFIX,pub-8cb2f3c9e37348ab887c2354685a984b.r2.dev
-  - DOMAIN-SUFFIX,pub-acc327163eeb410bac3630b4251ca13f.r2.dev
-  - DOMAIN-SUFFIX,pub-b0dffcf85c4e4e0da701472e315fbc10.r2.dev
-  - DOMAIN-SUFFIX,pub-bb18b066162048c9bec0ff3bc2217800.r2.dev
-  - DOMAIN-SUFFIX,pub-d483a085a76d445eaee7c66ed25b087c.r2.dev
-  - DOMAIN-SUFFIX,pub-d613fd5e521c4dd888f0abd575bf4791.r2.dev
-  - DOMAIN-SUFFIX,pub-e3af7f1aacf549a5b74afc9d906276c5.r2.dev
-  - DOMAIN-SUFFIX,puroletor.com-payqiy.vip
-  - DOMAIN-SUFFIX,quinobsertifor-99c8e7.ingress-comporellon.easywp.com
-  - DOMAIN-SUFFIX,r2orz.abooster-appspage.com
-  - DOMAIN-SUFFIX,raquelsandracontreraslopez.com
-  - DOMAIN-SUFFIX,remove-device-attempt.com
-  - DOMAIN-SUFFIX,ucmcdozt.aero.tt
-  - DOMAIN-SUFFIX,wap.horrorguerrero.com
-  - DOMAIN-SUFFIX,whats-ls.vip
-  - DOMAIN-SUFFIX,www-papycha.fr
-  - DOMAIN-SUFFIX,102rota.ru
-  - DOMAIN-SUFFIX,2irh7ednaidx.qwrk.my.id
   - DOMAIN-SUFFIX,5819cec9.ribchk.com.cn
   - DOMAIN-SUFFIX,797alg.com
   - DOMAIN-SUFFIX,85ynhs.sbs
@@ -503,6 +403,106 @@ payload:
   - DOMAIN-SUFFIX,sap2631k8i.cc
   - DOMAIN-SUFFIX,suite-help-trezor.typedream.app
   - DOMAIN-SUFFIX,taqwahajjumrah.com
+  - DOMAIN-SUFFIX,0s2.me
+  - DOMAIN-SUFFIX,10hpk.systeme.io
+  - DOMAIN-SUFFIX,1b1fd78a.wt9782.cn
+  - DOMAIN-SUFFIX,1zlbjag5szlo0zcvq44vqrgoq.qwo231sdx.club
+  - DOMAIN-SUFFIX,2022.waryuclub.net
+  - DOMAIN-SUFFIX,23443242ll.546645654654645.repl.co
+  - DOMAIN-SUFFIX,24gwef3.blogspot.tw
+  - DOMAIN-SUFFIX,7p4mdvy3efd4tm2o6gu46cxnjez4czmts5tq23anjc5lxprqllcq.arweave.net
+  - DOMAIN-SUFFIX,8ssallvbbe19vuocjfjqt2xxulf6.qwo231sdx.club
+  - DOMAIN-SUFFIX,9hgyfivgj77yyfgylwpm.cybertruck.eu.com
+  - DOMAIN-SUFFIX,accionts-creidit.ddns.net
+  - DOMAIN-SUFFIX,acikdenizdijitalkredi.buzz
+  - DOMAIN-SUFFIX,aleks.com.mx
+  - DOMAIN-SUFFIX,angolacomunica.com
+  - DOMAIN-SUFFIX,aowpqeoikgjr942.ga
+  - DOMAIN-SUFFIX,app.exemetrics.com
+  - DOMAIN-SUFFIX,apple-dft.live
+  - DOMAIN-SUFFIX,at-t-currently-com-2023.square.site
+  - DOMAIN-SUFFIX,atau-aktifkan-danaa.ww-laku.cfd
+  - DOMAIN-SUFFIX,att-103949-108722.weeblysite.com
+  - DOMAIN-SUFFIX,att-105707-102076.square.site
+  - DOMAIN-SUFFIX,authenticate-my-transfers.com
+  - DOMAIN-SUFFIX,avanteexports.com
+  - DOMAIN-SUFFIX,azde.tk
+  - DOMAIN-SUFFIX,bafybeicgbdmo7grb2vqr3qqe57t2p4pbdcpjgmokwjdu4snzlyxyrc6e5q.ipfs.dweb.link
+  - DOMAIN-SUFFIX,bamcolombia-personas.online
+  - DOMAIN-SUFFIX,bebebapu.com
+  - DOMAIN-SUFFIX,bet365365.tw
+  - DOMAIN-SUFFIX,bnp-paribas-france.fr.gd
+  - DOMAIN-SUFFIX,clientassist-coinbase.com
+  - DOMAIN-SUFFIX,danaa-indonesiiaxx.resmi-ukd4.xyz
+  - DOMAIN-SUFFIX,desayunosgreen.com.pe
+  - DOMAIN-SUFFIX,dev-kfgy.pantheonsite.io
+  - DOMAIN-SUFFIX,downier-parts.000webhostapp.com
+  - DOMAIN-SUFFIX,eavjr.icu
+  - DOMAIN-SUFFIX,ebfgn.blogspot.am
+  - DOMAIN-SUFFIX,enviedetempete.com
+  - DOMAIN-SUFFIX,exam.coeazareportal.info
+  - DOMAIN-SUFFIX,expedition-unknown.com
+  - DOMAIN-SUFFIX,fb-recovery-10000076828-it.tk
+  - DOMAIN-SUFFIX,foor1.com
+  - DOMAIN-SUFFIX,freeclubs71.duckdns.org
+  - DOMAIN-SUFFIX,garenafreefire-new-event.duckdns.org
+  - DOMAIN-SUFFIX,getirsrefund.com
+  - DOMAIN-SUFFIX,gofordesr.co.vu
+  - DOMAIN-SUFFIX,gogledglf.shoprenter.hu
+  - DOMAIN-SUFFIX,grosscom.com
+  - DOMAIN-SUFFIX,grub-ciwiciwi-viral014.duckdns.org
+  - DOMAIN-SUFFIX,grubbokepluarnegeri.duckdns.org
+  - DOMAIN-SUFFIX,grupvideoviralll-2021.duckdns.org
+  - DOMAIN-SUFFIX,grupwa1.gleeze.com
+  - DOMAIN-SUFFIX,guestrescue.com
+  - DOMAIN-SUFFIX,gut-sandow.de
+  - DOMAIN-SUFFIX,halifax.co.uk.app-review-4853.info
+  - DOMAIN-SUFFIX,hallowed-shame.surge.sh
+  - DOMAIN-SUFFIX,help-center562.crabdance.com
+  - DOMAIN-SUFFIX,ig-copyright-help-support.cf
+  - DOMAIN-SUFFIX,iks.adjuntus.com.br
+  - DOMAIN-SUFFIX,informed.deliverygs.top
+  - DOMAIN-SUFFIX,itemhouse-683023.com
+  - DOMAIN-SUFFIX,kamon-inn.com
+  - DOMAIN-SUFFIX,kosherskitours.com
+  - DOMAIN-SUFFIX,lapotosinaexpress.com
+  - DOMAIN-SUFFIX,lbmx.co.nz.paintechnology.in
+  - DOMAIN-SUFFIX,logged-blockchain.servehttp.com
+  - DOMAIN-SUFFIX,lojaemliquidacaocarnaval.com
+  - DOMAIN-SUFFIX,m.samajkihalchal.com
+  - DOMAIN-SUFFIX,magazinl.fun
+  - DOMAIN-SUFFIX,magicdesigns.ca
+  - DOMAIN-SUFFIX,mail.dog2puppy.thats.im
+  - DOMAIN-SUFFIX,mail.fb-items-barter.club
+  - DOMAIN-SUFFIX,marketplace-realestate-id6962746924.arianewaterheater.com
+  - DOMAIN-SUFFIX,masuk-grup-wa-viralah2022.duckdns.org
+  - DOMAIN-SUFFIX,matthieudelcroix.eu
+  - DOMAIN-SUFFIX,metaboo.site
+  - DOMAIN-SUFFIX,mymailmaintenanceupgrading-108520.weeblysite.com
+  - DOMAIN-SUFFIX,nch-410527635.sangekasra.ir
+  - DOMAIN-SUFFIX,new-3bill.online
+  - DOMAIN-SUFFIX,newmothercentral.buzz
+  - DOMAIN-SUFFIX,news-interface-account-updates-gner2021.net
+  - DOMAIN-SUFFIX,nksvikpzrodfklph.net
+  - DOMAIN-SUFFIX,nnnnnnnoooooooy76.000webhostapp.com
+  - DOMAIN-SUFFIX,officevoicemessage-listenmessageu68-voicemessaglistenvoicemessa.s3.eu-de.cloud-object-storage.appdomain.cloud
+  - DOMAIN-SUFFIX,onlineclientesatisfeito.com
+  - DOMAIN-SUFFIX,paypai.com-j2.xyz
+  - DOMAIN-SUFFIX,personalopen.com
+  - DOMAIN-SUFFIX,posts-5474597309.smarttechno.hr
+  - DOMAIN-SUFFIX,pub-0a0cdacc0abc4db5a80b277d69751847.r2.dev
+  - DOMAIN-SUFFIX,pub-bc1e0ceb2427470694a44b8255ec52ba.r2.dev
+  - DOMAIN-SUFFIX,rvgaaw.hentaiwonderland.com
+  - DOMAIN-SUFFIX,s3.orl-pl.co
+  - DOMAIN-SUFFIX,san656.915vip23.xyz
+  - DOMAIN-SUFFIX,start-exodusweb-help.teachable.com
+  - DOMAIN-SUFFIX,startapp.icu
+  - DOMAIN-SUFFIX,support.sagoji.sa.com
+  - DOMAIN-SUFFIX,thehcaresystem.com
+  - DOMAIN-SUFFIX,tikmaillnow.comtcp.tcp.tcp.virtualaccess1.tikmaillnow.com
+  - DOMAIN-SUFFIX,usps.com-trackfek.top
+  - DOMAIN-SUFFIX,w97g7.musemind.design
+  - DOMAIN-SUFFIX,zhiyang-edu.cn
   - DOMAIN-SUFFIX,onclkds.com
   - DOMAIN-SUFFIX,clksite.com
   - DOMAIN-SUFFIX,clkrev.com
@@ -510,86 +510,6 @@ payload:
   - DOMAIN-SUFFIX,amonetize.com
   - DOMAIN-SUFFIX,outbrowse.com
   - DOMAIN-SUFFIX,somoto.com
-  - DOMAIN-SUFFIX,ngrety.com
-  - DOMAIN-SUFFIX,ns1.kcsc.tf
-  - DOMAIN-SUFFIX,ns2.microoosoft.com
-  - DOMAIN-SUFFIX,panel.dazegu36.xyz
-  - DOMAIN-SUFFIX,phoneqwert.cc
-  - DOMAIN-SUFFIX,qqdd4drbvk3yuocystnqyonb26yo7kosfraotartvdcro6i57ausykqd.onion
-  - DOMAIN-SUFFIX,rainqor.com
-  - DOMAIN-SUFFIX,secure-update-1.online
-  - DOMAIN-SUFFIX,site.dev.hutechweb.com
-  - DOMAIN-SUFFIX,teystyjeem.com
-  - DOMAIN-SUFFIX,trilliot6776.icu
-  - DOMAIN-SUFFIX,webgleam.info
-  - DOMAIN-SUFFIX,worldsgates.com
-  - DOMAIN-SUFFIX,zendriol.com
-  - DOMAIN-SUFFIX,files.trade4rex.com
-  - DOMAIN-SUFFIX,fluxtrion.info
-  - DOMAIN-SUFFIX,kittycraftplugins.net
-  - DOMAIN-SUFFIX,sugarfreedcupcake.co.za
-  - DOMAIN-SUFFIX,1marsh.com
-  - DOMAIN-SUFFIX,adobepophealth.com
-  - DOMAIN-SUFFIX,anvil-ceis-hscwh.pro
-  - DOMAIN-SUFFIX,arboaretto.adv.br
-  - DOMAIN-SUFFIX,aritmiagenesh.com
-  - DOMAIN-SUFFIX,artiglobe.com
-  - DOMAIN-SUFFIX,arvind567shahsh.com
-  - DOMAIN-SUFFIX,arvosash.com
-  - DOMAIN-SUFFIX,at2.227api.com
-  - DOMAIN-SUFFIX,bankafrika.org
-  - DOMAIN-SUFFIX,bizsyncgenius.at
-  - DOMAIN-SUFFIX,bower.com.pe
-  - DOMAIN-SUFFIX,bridalsolutionslansing.com
-  - DOMAIN-SUFFIX,brikeb.com
-  - DOMAIN-SUFFIX,browngreeer.com
-  - DOMAIN-SUFFIX,bulanaman.com
-  - DOMAIN-SUFFIX,calculateur-franchise.fr
-  - DOMAIN-SUFFIX,carrielsur.cl
-  - DOMAIN-SUFFIX,chickenpoken.com
-  - DOMAIN-SUFFIX,cloudmane.online
-  - DOMAIN-SUFFIX,cloudmicro.tech
-  - DOMAIN-SUFFIX,cocanewline.com
-  - DOMAIN-SUFFIX,ctrl.cffcad8e6e.icu
-  - DOMAIN-SUFFIX,daisktroalpreoa.pro
-  - DOMAIN-SUFFIX,defenr.com
-  - DOMAIN-SUFFIX,delawarebookrecovery.com
-  - DOMAIN-SUFFIX,dev.theokanegroup.com
-  - DOMAIN-SUFFIX,diegomaster.com
-  - DOMAIN-SUFFIX,drcpherrera.com
-  - DOMAIN-SUFFIX,drlinaaminaljomoaat.com
-  - DOMAIN-SUFFIX,dwordname.com
-  - DOMAIN-SUFFIX,ecoparalelo.com.br
-  - DOMAIN-SUFFIX,elevatedengreserve.com
-  - DOMAIN-SUFFIX,facevaluenft.com
-  - DOMAIN-SUFFIX,faircloud512421.buzz
-  - DOMAIN-SUFFIX,fivepointschiro.com
-  - DOMAIN-SUFFIX,fixx.sbs
-  - DOMAIN-SUFFIX,freygor.com
-  - DOMAIN-SUFFIX,fserd.icu
-  - DOMAIN-SUFFIX,g.jp113.net
-  - DOMAIN-SUFFIX,girlsonpi823.life
-  - DOMAIN-SUFFIX,globalsteamclub.com
-  - DOMAIN-SUFFIX,goxlr.store
-  - DOMAIN-SUFFIX,goxlr.studio
-  - DOMAIN-SUFFIX,igo0gle.com
-  - DOMAIN-SUFFIX,ipsandwich.com
-  - DOMAIN-SUFFIX,ispnet.de
-  - DOMAIN-SUFFIX,k.idx68.org
-  - DOMAIN-SUFFIX,kapuleti.com
-  - DOMAIN-SUFFIX,kasebyar.ai
-  - DOMAIN-SUFFIX,kg88.cymru
-  - DOMAIN-SUFFIX,korunder.com
-  - DOMAIN-SUFFIX,luyohomecareservices.com
-  - DOMAIN-SUFFIX,mail-my-account.com
-  - DOMAIN-SUFFIX,manon-msbeauty.fr
-  - DOMAIN-SUFFIX,mk.bali98.org
-  - DOMAIN-SUFFIX,mvnetworking.com
-  - DOMAIN-SUFFIX,my-accounts-gooogle.com
-  - DOMAIN-SUFFIX,myjqueryss.com
-  - DOMAIN-SUFFIX,ngui-foundation.org
-  - DOMAIN-SUFFIX,njbkontruksi.com
-  - DOMAIN-SUFFIX,nmliron.com
   - DOMAIN-SUFFIX,nohu78.tech
   - DOMAIN-SUFFIX,ns1.fiducaire.lu
   - DOMAIN-SUFFIX,nsfdfdfdf.xyz
@@ -624,7 +544,6 @@ payload:
   - DOMAIN-SUFFIX,balladquartz.com
   - DOMAIN-SUFFIX,dhl-paketstatus.de
   - DOMAIN-SUFFIX,fern46.com
-  - DOMAIN-SUFFIX,files.kaiten.ru
   - DOMAIN-SUFFIX,firo.to
   - DOMAIN-SUFFIX,genddos.st
   - DOMAIN-SUFFIX,hand.genddos.st
@@ -707,18 +626,15 @@ payload:
   - DOMAIN-SUFFIX,www.vortexnode.kdns.fr
   - DOMAIN-SUFFIX,2026eww.oss-cn-hongkong.aliyuncs.com
   - DOMAIN-SUFFIX,22lp1.784bcct.life
-  - DOMAIN-SUFFIX,activation-full.sbs
   - DOMAIN-SUFFIX,aisizhushouaisl.oss-cn-hongkong.aliyuncs.com
   - DOMAIN-SUFFIX,asd123456-1511914515.cos.ap-shanghai.myqcloud.com
   - DOMAIN-SUFFIX,c2.hostcon.st
-  - DOMAIN-SUFFIX,c2.reg3ork.bond
   - DOMAIN-SUFFIX,cdn.coredelivr.com
   - DOMAIN-SUFFIX,cheatscan.club
   - DOMAIN-SUFFIX,dleoxp.tos-cn-beijing.volces.com
   - DOMAIN-SUFFIX,download-online.top
   - DOMAIN-SUFFIX,drisneycdn.com
   - DOMAIN-SUFFIX,dx.fixlow.shop
-  - DOMAIN-SUFFIX,dx.kipifs.icu
   - DOMAIN-SUFFIX,dxx.fixlow.shop
   - DOMAIN-SUFFIX,easy-chat-168.oss-cn-hongkong.aliyuncs.com
   - DOMAIN-SUFFIX,firmamentclient.com
@@ -727,9 +643,6 @@ payload:
   - DOMAIN-SUFFIX,guanfangapp.oss-ap-southeast-1.aliyuncs.com
   - DOMAIN-SUFFIX,guanwang1688.oss-ap-southeast-1.aliyuncs.com
   - DOMAIN-SUFFIX,haiwnagsapp.com
-  - DOMAIN-SUFFIX,hp.kipifs.icu
-  - DOMAIN-SUFFIX,ios88.my
-  - DOMAIN-SUFFIX,jenavps.site
   - DOMAIN-SUFFIX,kkam.download
   - DOMAIN-SUFFIX,live.sysinternals.com
   - DOMAIN-SUFFIX,longshotrecomp.com
@@ -745,31 +658,21 @@ payload:
   - DOMAIN-SUFFIX,r.lolololololpopop.com
   - DOMAIN-SUFFIX,rbxaimbot.com
   - DOMAIN-SUFFIX,refund-nts-hometax.wuaze.com
-  - DOMAIN-SUFFIX,roblox-executor.net
   - DOMAIN-SUFFIX,sail71.com
   - DOMAIN-SUFFIX,skyblock-addons.org
   - DOMAIN-SUFFIX,skyblock-extras.org
   - DOMAIN-SUFFIX,skyblockaddons.org
   - DOMAIN-SUFFIX,skyblocker.me
-  - DOMAIN-SUFFIX,skyblocker.st
   - DOMAIN-SUFFIX,skyblockextras.org
   - DOMAIN-SUFFIX,skyblockprofileviewer.com
   - DOMAIN-SUFFIX,skyhanni.me
   - DOMAIN-SUFFIX,skyhanni.st
   - DOMAIN-SUFFIX,spook.cat
   - DOMAIN-SUFFIX,trail-99.com
-  - DOMAIN-SUFFIX,tunnel-gateway.sbs
   - DOMAIN-SUFFIX,vpn-online-free.click
   - DOMAIN-SUFFIX,www.adnanrahim.co
-  - DOMAIN-SUFFIX,www.ern-register.de
-  - DOMAIN-SUFFIX,www.ern-system.de
   - DOMAIN-SUFFIX,www.haiwangapps.com
-  - DOMAIN-SUFFIX,www.kommunal-vergabe.de
-  - DOMAIN-SUFFIX,www.lvr-system.de
-  - DOMAIN-SUFFIX,www.lvz-system.de
   - DOMAIN-SUFFIX,www.nb1d5v.com
-  - DOMAIN-SUFFIX,www.vergabe-zentral.de
-  - DOMAIN-SUFFIX,www.viabogados.com
   - DOMAIN-SUFFIX,xy2-1469461062.cos.ap-jakarta.myqcloud.com
   - DOMAIN-SUFFIX,2y5pzfkr.hagel1891.com
   - DOMAIN-SUFFIX,365finalexpensegroup.com
@@ -807,7 +710,6 @@ payload:
   - DOMAIN-SUFFIX,1wvfp73huh.ufs.sh
   - DOMAIN-SUFFIX,dh.1121103.xyz
   - DOMAIN-SUFFIX,feedweave14.com
-  - DOMAIN-SUFFIX,goodlandfp.com
   - DOMAIN-SUFFIX,happynewyearhehe.com
   - DOMAIN-SUFFIX,humaneanimalpartner.screenconnect.com
   - DOMAIN-SUFFIX,runelitepluginhub.net
@@ -911,7 +813,6 @@ payload:
   - DOMAIN-SUFFIX,cf-webapi.cfd
   - DOMAIN-SUFFIX,curiumreborn.phantomstealer.st
   - DOMAIN-SUFFIX,dashijie2026.oss-ap-southeast-7.aliyuncs.com
-  - DOMAIN-SUFFIX,donutsmpclient.net
   - DOMAIN-SUFFIX,ftp.vietnam852.com
   - DOMAIN-SUFFIX,havenleaf3.com
   - DOMAIN-SUFFIX,hll912-1484535448.cos.ap-hongkong.myqcloud.com
@@ -922,7 +823,6 @@ payload:
   - DOMAIN-SUFFIX,mirror.phantomstealer.st
   - DOMAIN-SUFFIX,mm2027.oss-cn-hangzhou.aliyuncs.com
   - DOMAIN-SUFFIX,outline-willow.com
-  - DOMAIN-SUFFIX,probnx.com
   - DOMAIN-SUFFIX,pub-ad86ac82a03a47edba1b8c889708a32d.r2.dev
   - DOMAIN-SUFFIX,res.stackra.io
   - DOMAIN-SUFFIX,sourcemirrors.org
@@ -1003,6 +903,106 @@ payload:
   - DOMAIN-SUFFIX,wolfserviceco.hu
   - DOMAIN-SUFFIX,wstarymstylu.pl
   - DOMAIN-SUFFIX,www.amazinganimalbooks.com
+  - DOMAIN-SUFFIX,195.178.110.200.sslip.io
+  - DOMAIN-SUFFIX,amcchina.com
+  - DOMAIN-SUFFIX,blinuxshell.ir
+  - DOMAIN-SUFFIX,busybox.net
+  - DOMAIN-SUFFIX,c.tvbox2.org
+  - DOMAIN-SUFFIX,deltaoutline8.com
+  - DOMAIN-SUFFIX,elwqelwqele.duckdns.org
+  - DOMAIN-SUFFIX,file-loader.sbs
+  - DOMAIN-SUFFIX,hhautoinvestment.co.tz
+  - DOMAIN-SUFFIX,k.vietnam852.com
+  - DOMAIN-SUFFIX,matlabworks.com
+  - DOMAIN-SUFFIX,noithaticon.vn
+  - DOMAIN-SUFFIX,post-49.com
+  - DOMAIN-SUFFIX,pub-9f713b44098e49fc88246a955a24dd58.r2.dev
+  - DOMAIN-SUFFIX,release-activation.sbs
+  - DOMAIN-SUFFIX,render-96.com
+  - DOMAIN-SUFFIX,runewild.org
+  - DOMAIN-SUFFIX,s6k.hypstock.info
+  - DOMAIN-SUFFIX,scope68.com
+  - DOMAIN-SUFFIX,screenconnect.pro
+  - DOMAIN-SUFFIX,site.hfgjjkrewjk.com
+  - DOMAIN-SUFFIX,site.vietnam852.com
+  - DOMAIN-SUFFIX,spaceware.to
+  - DOMAIN-SUFFIX,static.filecr.com
+  - DOMAIN-SUFFIX,studiogioeli.it
+  - DOMAIN-SUFFIX,taunahi.st
+  - DOMAIN-SUFFIX,teambounder.com
+  - DOMAIN-SUFFIX,thegeneralipsscanner.co
+  - DOMAIN-SUFFIX,tk-1500200614.cos.ap-guangzhou.myqcloud.com
+  - DOMAIN-SUFFIX,tmjet.org
+  - DOMAIN-SUFFIX,trek40.com
+  - DOMAIN-SUFFIX,tribot.co.uk
+  - DOMAIN-SUFFIX,updpkg.net
+  - DOMAIN-SUFFIX,vscode-service119.lol
+  - DOMAIN-SUFFIX,www.config-set.online
+  - DOMAIN-SUFFIX,www.config-test.online
+  - DOMAIN-SUFFIX,www.elixirfoundry.xyz
+  - DOMAIN-SUFFIX,xaerosminimap.com
+  - DOMAIN-SUFFIX,yy-1511015798.cos.ap-guangzhou.myqcloud.com
+  - DOMAIN-SUFFIX,zuawjtuceszhrdvkgsrd.supabase.co
+  - DOMAIN-SUFFIX,abracidf.com
+  - DOMAIN-SUFFIX,ajwr.com.au
+  - DOMAIN-SUFFIX,appmind.center
+  - DOMAIN-SUFFIX,artilleria.tv
+  - DOMAIN-SUFFIX,believes-electronic-leather-extra.trycloudflare.com
+  - DOMAIN-SUFFIX,biovestin.eu
+  - DOMAIN-SUFFIX,bowmanpacific.com
+  - DOMAIN-SUFFIX,brunner.cx
+  - DOMAIN-SUFFIX,c9.batu777login.org
+  - DOMAIN-SUFFIX,casavolp.com
+  - DOMAIN-SUFFIX,cie-unicyt.org
+  - DOMAIN-SUFFIX,comicconmania.com
+  - DOMAIN-SUFFIX,composed-annex-eve-additional.trycloudflare.com
+  - DOMAIN-SUFFIX,den-electoral-right-rentals.trycloudflare.com
+  - DOMAIN-SUFFIX,easymedicalcard.com
+  - DOMAIN-SUFFIX,ekspertlift.ru
+  - DOMAIN-SUFFIX,email-vocabulary-suggested-swing.trycloudflare.com
+  - DOMAIN-SUFFIX,enter-code-cdn.info
+  - DOMAIN-SUFFIX,extraordinary-statistical-segments-mighty.trycloudflare.com
+  - DOMAIN-SUFFIX,ezybrew.com.au
+  - DOMAIN-SUFFIX,friendofmissional.org
+  - DOMAIN-SUFFIX,fudupdate.com
+  - DOMAIN-SUFFIX,funfairwaterpark.com
+  - DOMAIN-SUFFIX,geek-prerequisite-tray-surname.trycloudflare.com
+  - DOMAIN-SUFFIX,graficasra-her.es
+  - DOMAIN-SUFFIX,happydreamadventure.com
+  - DOMAIN-SUFFIX,hbdpharma.xyz
+  - DOMAIN-SUFFIX,idcool.codes
+  - DOMAIN-SUFFIX,induced-mails-perry-floor.trycloudflare.com
+  - DOMAIN-SUFFIX,innovativesitecreations.com
+  - DOMAIN-SUFFIX,institutoaprimorarpse.com.br
+  - DOMAIN-SUFFIX,internetserchinkas.co
+  - DOMAIN-SUFFIX,kleansquare.com
+  - DOMAIN-SUFFIX,kufq.fr
+  - DOMAIN-SUFFIX,lindasartanddesign.xyz
+  - DOMAIN-SUFFIX,loerpos.pro
+  - DOMAIN-SUFFIX,lovefoundation.org
+  - DOMAIN-SUFFIX,masharikiadvocates.co.ug
+  - DOMAIN-SUFFIX,menamdp.org
+  - DOMAIN-SUFFIX,nano-hightech.de
+  - DOMAIN-SUFFIX,ni.barudak288.com
+  - DOMAIN-SUFFIX,novashieldpartners.com
+  - DOMAIN-SUFFIX,nyugdij.cfholdingportal.hu
+  - DOMAIN-SUFFIX,oznet.sbs
+  - DOMAIN-SUFFIX,privatehub.icu
+  - DOMAIN-SUFFIX,ragimedical.com.br
+  - DOMAIN-SUFFIX,restapi-web.sbs
+  - DOMAIN-SUFFIX,robertanoemiph.it
+  - DOMAIN-SUFFIX,sdn35-pkp.sch.id
+  - DOMAIN-SUFFIX,sdrifle.com
+  - DOMAIN-SUFFIX,tagprojetosincentivados.com
+  - DOMAIN-SUFFIX,tehomics.link
+  - DOMAIN-SUFFIX,the-ssc.co.uk
+  - DOMAIN-SUFFIX,thepublicperspectives.com
+  - DOMAIN-SUFFIX,top-business-blog.com
+  - DOMAIN-SUFFIX,tudelanicos.com
+  - DOMAIN-SUFFIX,williammatchin.com
+  - DOMAIN-SUFFIX,winner-served-cell-updates.trycloudflare.com
+  - DOMAIN-SUFFIX,yuliyayantsevich.by
+  - DOMAIN-SUFFIX,zaerkos.rest
   - DOMAIN-SUFFIX,coinhive.com
   - DOMAIN-SUFFIX,coinhiveproxy.com
   - DOMAIN-SUFFIX,authedmine.com
