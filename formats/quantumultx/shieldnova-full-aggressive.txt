@@ -2,8 +2,8 @@
 # Author: Harry (https://github.com/harryheros)
 # Homepage: https://github.com/harryheros/shieldnova
 # License: CC BY-NC-SA 4.0
-# Built: 2026-12-07 10:57:07 UTC
-# Total: 1367
+# Built: 2026-12-08 07:54:29 UTC
+# Total: 1357
 
 HOST-SUFFIX,google-analytics.com,reject
 HOST-SUFFIX,googletagmanager.com,reject
@@ -43,15 +43,6 @@ HOST-SUFFIX,newrelic.com,reject
 HOST-SUFFIX,nr-data.net,reject
 HOST-SUFFIX,telemetrydeck.com,reject
 HOST-SUFFIX,plausible.io,reject
-HOST-SUFFIX,ios.bugly.tencent.com,reject
-HOST-SUFFIX,galileotelemetry.tencent.com,reject
-HOST-SUFFIX,tgalileo.com,reject
-HOST-SUFFIX,vibeacon.onezapp.com,reject
-HOST-SUFFIX,svibeacon.onezapp.com,reject
-HOST-SUFFIX,vibeaconstr.onezapp.com,reject
-HOST-SUFFIX,adash.m.taobao.com,reject
-HOST-SUFFIX,mcs.tobsnssdk.com,reject
-HOST-SUFFIX,gator.uba.ap-southeast-1.volces.com,reject
 HOST-SUFFIX,snap.licdn.com,reject
 HOST-SUFFIX,ads.linkedin.com,reject
 HOST-SUFFIX,sc-static.net,reject
@@ -66,7 +57,6 @@ HOST-SUFFIX,demdex.net,reject
 HOST-SUFFIX,2o7.net,reject
 HOST-SUFFIX,everesttech.net,reject
 HOST-SUFFIX,fingerprintjs.com,reject
-HOST-SUFFIX,turingfraud.net,reject
 HOST-SUFFIX,cookiebot.com,reject
 HOST-SUFFIX,cookieinformation.com,reject
 HOST-SUFFIX,onetrust.com,reject

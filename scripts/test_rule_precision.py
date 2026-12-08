@@ -68,21 +68,24 @@ FULL = [
     # attribution, declared as tracking domains by the SDKs themselves
     'att-launches.appsflyersdk.com', 'att-attr.appsflyer-cn.com',
     'att-conversions.whappsflyer.com', 'consent.adjust.io', 'consent.adjust.cn',
-    # telemetry and analytics
-    'firebaselogging-pa.googleapis.com', 'ios.bugly.tencent.com',
-    'galileotelemetry.tencent.com', 'sg.tgalileo.com',
-    'vibeacon.onezapp.com', 'svibeacon.onezapp.com', 'vibeaconstr.onezapp.com',
-    'adash.m.taobao.com', 'mcs.tobsnssdk.com', 'gator.uba.ap-southeast-1.volces.com',
-    # device fingerprinting for verification tracking and analytics
-    'www.turingfraud.net',
+    # telemetry
+    'firebaselogging-pa.googleapis.com',
 ]
 
 # Blocked in shieldnova-full-cn on top of FULL.
 CN = [
-    'gator.volces.com', 'datasail01-cn-beijing.volceapplog.com',
     'api-access.pangolin-sdk-toutiao-b.com', 'api-access.pangolin-sdk-toutiao1.com',
     'api-access.pangolin-sdk-toutiao2.com', 'api-access.pangolin-sdk-toutiao3.com',
     'api-access.pangolin-sdk-toutiao4.com',
+]
+
+# Added in 2.2.5, removed in 2.2.6: in some apps video playback stopped
+# after a few minutes. Not to be blocked again in any edition.
+REMOVED = [
+    'ios.bugly.tencent.com', 'galileotelemetry.tencent.com', 'sg.tgalileo.com',
+    'vibeacon.onezapp.com', 'svibeacon.onezapp.com', 'vibeaconstr.onezapp.com',
+    'adash.m.taobao.com', 'mcs.tobsnssdk.com', 'gator.uba.ap-southeast-1.volces.com',
+    'www.turingfraud.net', 'gator.volces.com', 'datasail01-cn-beijing.volceapplog.com',
 ]
 
 # Only in the aggressive edition: blocking them may cost something.
@@ -219,9 +222,12 @@ class TestVerifiedRules(unittest.TestCase):
             with self.subTest(bundle=bundle):
                 self.assertEqual(Outputs.present(bundle, AGGRESSIVE_ONLY), [])
 
-    def test_volcengine_blocked_by_endpoint_not_by_company(self):
-        # Its analytics collectors are blocked; the console and the model API are not.
-        self.assertEqual(Outputs.missing('shieldnova-full-cn.txt', ['gator.volces.com']), [])
+    def test_removed_in_226(self):
+        for bundle in BUNDLES + ['shieldnova-privacy.txt']:
+            with self.subTest(bundle=bundle):
+                self.assertEqual(Outputs.present(bundle, REMOVED), [])
+
+    def test_volcengine_console_not_blocked(self):
         self.assertEqual(Outputs.present('shieldnova-full-cn.txt',
                                          ['console.volcengine.com', 'www.volcengine.com',
                                           'ark.cn-beijing.volces.com']), [])

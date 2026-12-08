@@ -1,7 +1,7 @@
 # ShieldNova - Full (Hong Kong & Taiwan)
 # Homepage: https://github.com/harryheros/shieldnova
-# Built: 2026-12-07 10:57:06 UTC
-# Total: 1388
+# Built: 2026-12-08 07:54:29 UTC
+# Total: 1378
 payload:
   - DOMAIN-SUFFIX,google-analytics.com
   - DOMAIN-SUFFIX,googletagmanager.com
@@ -41,15 +41,6 @@ payload:
   - DOMAIN-SUFFIX,nr-data.net
   - DOMAIN-SUFFIX,telemetrydeck.com
   - DOMAIN-SUFFIX,plausible.io
-  - DOMAIN-SUFFIX,ios.bugly.tencent.com
-  - DOMAIN-SUFFIX,galileotelemetry.tencent.com
-  - DOMAIN-SUFFIX,tgalileo.com
-  - DOMAIN-SUFFIX,vibeacon.onezapp.com
-  - DOMAIN-SUFFIX,svibeacon.onezapp.com
-  - DOMAIN-SUFFIX,vibeaconstr.onezapp.com
-  - DOMAIN-SUFFIX,adash.m.taobao.com
-  - DOMAIN-SUFFIX,mcs.tobsnssdk.com
-  - DOMAIN-SUFFIX,gator.uba.ap-southeast-1.volces.com
   - DOMAIN-SUFFIX,snap.licdn.com
   - DOMAIN-SUFFIX,ads.linkedin.com
   - DOMAIN-SUFFIX,sc-static.net
@@ -64,7 +55,6 @@ payload:
   - DOMAIN-SUFFIX,2o7.net
   - DOMAIN-SUFFIX,everesttech.net
   - DOMAIN-SUFFIX,fingerprintjs.com
-  - DOMAIN-SUFFIX,turingfraud.net
   - DOMAIN-SUFFIX,cookiebot.com
   - DOMAIN-SUFFIX,cookieinformation.com
   - DOMAIN-SUFFIX,onetrust.com

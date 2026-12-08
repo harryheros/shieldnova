@@ -1,10 +1,10 @@
 ! Title: ShieldNova - Full + Aggressive Privacy
 ! Description: Full protection with stricter privacy rules. May affect some app functionality.
-! Version: 2026-12-07 10:57:07 UTC
+! Version: 2026-12-08 07:54:29 UTC
 ! Author: Harry (https://github.com/harryheros)
 ! Homepage: https://github.com/harryheros/shieldnova
 ! License: CC BY-NC-SA 4.0
-! Total: 1367
+! Total: 1357
 
 ||google-analytics.com^
 ||googletagmanager.com^
@@ -44,15 +44,6 @@
 ||nr-data.net^
 ||telemetrydeck.com^
 ||plausible.io^
-||ios.bugly.tencent.com^
-||galileotelemetry.tencent.com^
-||tgalileo.com^
-||vibeacon.onezapp.com^
-||svibeacon.onezapp.com^
-||vibeaconstr.onezapp.com^
-||adash.m.taobao.com^
-||mcs.tobsnssdk.com^
-||gator.uba.ap-southeast-1.volces.com^
 ||snap.licdn.com^
 ||ads.linkedin.com^
 ||sc-static.net^
@@ -67,7 +58,6 @@
 ||2o7.net^
 ||everesttech.net^
 ||fingerprintjs.com^
-||turingfraud.net^
 ||cookiebot.com^
 ||cookieinformation.com^
 ||onetrust.com^

@@ -4,9 +4,9 @@
 ! Homepage: https://github.com/harryheros/shieldnova
 ! License: CC BY-NC-SA 4.0
 ! Profile: Conservative / Compatibility-First
-! Built: 2026-12-07 10:57:06 UTC
-! Total: 1367
-! Breakdown: privacy_global=74, privacy_aggressive=16, ads=77, security=1202, deduped_total=1367, allowlist_removed=0
+! Built: 2026-12-08 07:54:29 UTC
+! Total: 1357
+! Breakdown: privacy_global=64, privacy_aggressive=16, ads=77, security=1202, deduped_total=1357, allowlist_removed=0
 
 ! ============================================================================
 ! ShieldNova - Privacy / Global Core
@@ -104,26 +104,6 @@
 ! Plausible - privacy-focused analytics
 ||plausible.io^
 
-! --- App Telemetry and Analytics SDKs (apps used worldwide) ---
-! Tencent Bugly - iOS crash reporting
-||ios.bugly.tencent.com^
-! Tencent Galileo - app telemetry
-||galileotelemetry.tencent.com^
-! Tencent Galileo - app telemetry (international)
-||tgalileo.com^
-! Tencent - app analytics upload
-||vibeacon.onezapp.com^
-||svibeacon.onezapp.com^
-||vibeaconstr.onezapp.com^
-! Alibaba UT - app analytics collection
-||adash.m.taobao.com^
-! BytePlus DataFinder - event collection
-||mcs.tobsnssdk.com^
-! BytePlus A/B Testing - event collection
-||gator.uba.ap-southeast-1.volces.com^
-! NOTE: rules here name the collector, never the company domain: qq.com,
-! tencent.com, taobao.com and volces.com carry apps and services people use.
-
 ! --- Ad Tracking Networks ---
 ! NOTE: Ad infrastructure domains (doubleclick, criteo, adnxs, pubmatic,
 ! openx, rubiconproject, casalemedia, outbrain, taboola, quantserve,
@@ -169,8 +149,6 @@
 ! --- Fingerprinting (pure fingerprinting, safe to block) ---
 ! FingerprintJS - browser fingerprinting
 ||fingerprintjs.com^
-! Device fingerprinting - verification tracking and analytics
-||turingfraud.net^
 ! NOTE: arkoselabs.com and perimeterx.net NOT blocked — they serve
 ! CAPTCHAs and bot verification. Blocking prevents login on many sites.
 

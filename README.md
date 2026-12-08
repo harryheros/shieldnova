@@ -2,7 +2,7 @@
 
 > Compatibility-first domain filter lists for privacy, ad blocking and security.
 
-[![Version](https://img.shields.io/badge/version-v2.2.5-blue.svg)](https://github.com/harryheros/shieldnova/releases)
+[![Version](https://img.shields.io/badge/version-v2.2.6-blue.svg)](https://github.com/harryheros/shieldnova/releases)
 [![License](https://img.shields.io/badge/license-CC%20BY--NC--SA%204.0-blue.svg)](#license)
 [![Weekly update](https://github.com/harryheros/shieldnova/actions/workflows/update.yml/badge.svg)](https://github.com/harryheros/shieldnova/actions/workflows/update.yml)
 

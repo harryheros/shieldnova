@@ -3,6 +3,12 @@
 Releases, newest first. The weekly threat-intelligence refreshes are listed
 in [dist/updates.md](./dist/updates.md).
 
+## 2.2.6 (2026-12-08)
+
+- **Video playback fixed**: in some apps, video stopped after a few
+  minutes and played again only after the app was restarted. The 12 app
+  telemetry rules added in 2.2.5 are removed.
+
 ## 2.2.5 (2026-12-07)
 
 - **More app trackers blocked**: 44 rules for mobile ad SDKs, attribution

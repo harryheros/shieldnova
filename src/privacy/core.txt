@@ -61,19 +61,6 @@
 ||telemetrydeck.com^                        ! TelemetryDeck - anonymous app telemetry
 ||plausible.io^                             ! Plausible - privacy-focused analytics
 
-! --- App Telemetry and Analytics SDKs (apps used worldwide) ---
-||ios.bugly.tencent.com^                    ! Tencent Bugly - iOS crash reporting
-||galileotelemetry.tencent.com^             ! Tencent Galileo - app telemetry
-||tgalileo.com^                             ! Tencent Galileo - app telemetry (international)
-||vibeacon.onezapp.com^                     ! Tencent - app analytics upload
-||svibeacon.onezapp.com^                    ! Tencent - app analytics upload
-||vibeaconstr.onezapp.com^                  ! Tencent - app analytics upload
-||adash.m.taobao.com^                       ! Alibaba UT - app analytics collection
-||mcs.tobsnssdk.com^                        ! BytePlus DataFinder - event collection
-||gator.uba.ap-southeast-1.volces.com^      ! BytePlus A/B Testing - event collection
-! NOTE: rules here name the collector, never the company domain: qq.com,
-! tencent.com, taobao.com and volces.com carry apps and services people use.
-
 ! --- Ad Tracking Networks ---
 ! NOTE: Ad infrastructure domains (doubleclick, criteo, adnxs, pubmatic,
 ! openx, rubiconproject, casalemedia, outbrain, taboola, quantserve,
@@ -105,7 +92,6 @@
 
 ! --- Fingerprinting (pure fingerprinting, safe to block) ---
 ||fingerprintjs.com^                        ! FingerprintJS - browser fingerprinting
-||turingfraud.net^                          ! Device fingerprinting - verification tracking and analytics
 ! NOTE: arkoselabs.com and perimeterx.net NOT blocked — they serve
 ! CAPTCHAs and bot verification. Blocking prevents login on many sites.
 
