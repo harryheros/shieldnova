@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-14 16:48:37 UTC",
+  "fetched_at": "2026-12-21 08:21:34 UTC",
   "dry_run": false,
   "policy": {
     "max_per_source": 250,
@@ -10,38 +10,43 @@
   "sources": {
     "urlhaus": {
       "status": "ok",
-      "raw": 135,
-      "platform_skipped": 109332,
+      "raw": 183,
+      "platform_skipped": 149583,
       "platform_skipped_by_apex": {
-        "raw.githubusercontent.com": 104701,
+        "raw.githubusercontent.com": 145362,
+        "pages.dev": 10,
+        "github.com": 4166,
+        "dropbox.com": 1,
+        "discordapp.com": 1,
         "gitlab.com": 27,
-        "github.com": 4583,
-        "github.io": 4,
-        "pages.dev": 11,
-        "vercel.app": 1,
+        "mediafire.com": 1,
+        "amazonaws.com": 1,
+        "github.io": 5,
+        "githubusercontent.com": 5,
         "firebasestorage.googleapis.com": 1,
         "jsdelivr.net": 2,
-        "storage.googleapis.com": 1,
-        "drive.google.com": 1
+        "storage.googleapis.com": 1
       },
       "public_suffix_skipped": [],
       "functional_host_skipped": [],
-      "new": 57
+      "new": 100
     },
     "threatfox": {
       "status": "ok",
-      "raw": 554,
-      "platform_skipped": 17,
+      "raw": 834,
+      "platform_skipped": 36,
       "platform_skipped_by_apex": {
-        "github.com": 4,
-        "amazonaws.com": 5,
-        "t.me": 3,
+        "amazonaws.com": 28,
         "pages.dev": 2,
-        "workers.dev": 3
+        "fastly.net": 1,
+        "raw.githubusercontent.com": 1,
+        "telegram.org": 1,
+        "jsdelivr.net": 1,
+        "github.com": 2
       },
       "public_suffix_skipped": [],
       "functional_host_skipped": [],
-      "new": 43
+      "new": 0
     },
     "nocoin": {
       "status": "ok",
@@ -56,7 +61,7 @@
     },
     "phishing_database": {
       "status": "ok",
-      "raw": 300062,
+      "raw": 300180,
       "platform_skipped": 87086,
       "platform_skipped_by_apex": {
         "pages.dev": 12728,
@@ -153,8 +158,8 @@
   "targets": {
     "malware": {
       "evicted_age": 0,
-      "evicted_not_in_feed": 57,
-      "evicted_fifo": 43,
+      "evicted_not_in_feed": 53,
+      "evicted_fifo": 47,
       "liveness_checked_sources": [
         "urlhaus"
       ],

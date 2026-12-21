@@ -4,7 +4,7 @@
 ! Homepage: https://github.com/harryheros/shieldnova
 ! License: CC BY-NC-SA 4.0
 ! Profile: Conservative / Compatibility-First
-! Built: 2026-12-14 16:54:39 UTC
+! Built: 2026-12-21 08:24:28 UTC
 ! Total: 1378
 ! Breakdown: privacy_global=64, privacy_hktw=18, ads_global=77, ads_hktw=19, security=1202, deduped_total=1378, allowlist_removed=0
 
@@ -375,109 +375,6 @@
 
 ! --- Auto-fetched from phishing_database (2026-12-07) ---
 ! auto: phishing_database
-||5qs3tj8i2fqz.munty.co^
-||6hhymaxeqmv5w5xyogt2tyl33e--www-paypal-com.translate.goog^
-||6nxfaccnd4nj1.richardl.xyz^
-||904painting.com^
-||9qw09o.40261.81935.m.shuaihu99.com^
-||adaptists.com^
-||aggiornamefresto.xyz^
-||airbnb.checkin-rooms1.com^
-||airbnb.thomas-jan.fr^
-||amazom6.top^
-||amazomn.club^
-||americexpress-verifyzone.web5143.cweb02.gamingweb.de^
-||appeal-cc9834565ei.surge.sh^
-||armychildrenschools.serveirc.com^
-||armzon.co.jp.amlafvq.cn^
-||arnazoon.co.rdgjif.cn^
-||arvestidentity-bnk.ath.cx^
-||att.owes5.xyz^
-||attcom-108726.weeblysite.com^
-||auscorpaccountants.com.au^
-||bafkreig3uzw2bwrnqsgsxteay5fwdw7y7uke4inhbcnhkbxupotjkn2fg4.ipfs.dweb.link^
-||bafybeib67akc3pdd75vo3tzyq6f4fntw5ltcacdww5ebcasnmcw2eqltfu.ipfs.dweb.link^
-||bafybeifqgmmoxvqcvd43qelwyqywlc6bb5z3enzb5cp2h5pm6olacvzwpu.ipfs.cf-ipfs.com^
-||banknoterounduphy0152.com^
-||baseline-eg.net^
-||bc-hydr02d.com^
-||billing.uk.securebankinggroup.com^
-||bimcellcfnsgece.com^
-||binaryresistor.com^
-||boyfriendgirlfriend.000webhostapp.com^
-||bweqq.blogspot.tw^
-||ca65149.tw1.ru^
-||casablancastrutdasikal.cfolks.pl^
-||cdn010-whatsapp.69.ocry.com^
-||cloud.kumudinipharma.com.bd^
-||contacts365supporteams.s3.ap.cloud-object-storage.appdomain.cloud^
-||cpanel05wh.bkk1.cloud.z.com^
-||dev-rmfrpflr222r0.pantheonsite.io^
-||diamond-gratis-coda-shop.duckdns.org^
-||dikyml.tk^
-||dispositivo-localizado.com^
-||fb-recover-help-1000001234598763507730214.tk^
-||findmy.locateapp.info^
-||formularioclave.online^
-||free-newjoin18xvoirls8.duckdns.org^
-||gardenelements.com.au^
-||glaciercirpia.co.kr^
-||grub-18-ku-beb.duckdns.org^
-||grup-whatsapphot.duckdns.org^
-||gruponach-webv2.com^
-||henkel.freshmaineair.com^
-||homepubgm.com^
-||hondotechstor.com^
-||hsbc.secured-auth-device.com^
-||hvl.ths.mybluehost.me^
-||hxrawzlyklee.net^
-||icloud.auth.net.in^
-||imterbank-extracash.com^
-||insta-check-profile.design^
-||inteligenciacomercial.cl^
-||jjggyvdww.ytyukai.cn^
-||jp.abot.vn^
-||kikabees.com^
-||kimclarkwriter.com^
-||kohlebuersten-gomes.eu^
-||ku-coinloginecr.godaddysites.com^
-||lindabelloruiz.com^
-||litakerinsurance.com.dragonflydowser.com^
-||login-screen-102425.square.site^
-||m.hf3666.com^
-||magalu-oferta.com^
-||mail.sllr.gametiktok.my.id^
-||mail.verifikasi-facebouk.duckdns.org^
-||maps-iphone.live^
-||meaningful-deeds-grabbed.duckdns.org^
-||mfb-10061578.trend99.click^
-||mx4.zohaibkhurshid.com^
-||my-site-106310-109049.weeblysite.com^
-||myethearwaelltat.com^
-||netflixnewfree.blogspot.sn^
-||netflx14-inf0s8.com^
-||news-mobilelegends.com^
-||news2023umlgf2n.matzid.com^
-||nimblescarceadware--five-nine.repl.co^
-||okepterbarufresh2022.duckdns.org^
-||openvcs-sexluncah.sumber-inportal.my.id^
-||petr.kreativnikopec.eu^
-||pjcm.net^
-||plataformaperbnzonasegvra1.com^
-||prestation-urgence-canadienne.ca^
-||pub-f3f40dbfb5a8433b99c34aef38e8f9f8.r2.dev^
-||pux.gemsters.com^
-||rakutenofficial.com^
-||read-38506088.bid-digital.com^
-||rvcpromotions.com^
-||sap09143yz.cc^
-||store.communityshopsitem.com^
-||ybo-wswhatsapp.cc^
-
-! --- Auto-fetched from phishing_database (2026-12-07) ---
-! auto: phishing_database
-||04tattoostudio.com^
-||24x7team-apples.experttip.online^
 ||3l9ji.anqi88.cn^
 ||55185156.neu3829ism.shop^
 ||5tghjhjyth5g4g44h.blogspot.com.ee^
@@ -885,6 +782,109 @@
 ||texawa.cc^
 ||uk-dwplim.icu^
 ||viacredi.cooperativa.sbs^
+
+! --- Auto-fetched from phishing_database (2026-12-21) ---
+! auto: phishing_database
+||0419hl.com^
+||060822.my.id^
+||454gh55.buzz^
+||5836599.cc^
+||5fa90557-ac25-491c-8bfa-07d15e86a939.usrfiles.com^
+||602472jb98wc.fastfiles.co^
+||625424.selcdn.ru^
+||6fjaaq.938032.com^
+||a0465989.xsph.ru^
+||aaq.kjuhgyt.cloudns.biz^
+||abhomy.cn^
+||accounts.partner-center-meta.com^
+||adilzayri-b82354.ingress-earth.ewp.live^
+||ahmad-nasir.viral-terkini.my.id^
+||aktifka4npaylattersx.bkay.my.id^
+||amazom.bio^
+||app.itaucardseguranca.tk^
+||apple-location-inc.com^
+||atlantajetterservice.com^
+||att-yahoo-mail-109785.square.site^
+||attsecurityadminss.square.site^
+||autenticazionesicura.org^
+||bafybeibig7vmruppemc72mztvq4yhdrujcdtiaoxsm6fhwsiscuuygq2fi.ipfs.cf-ipfs.com^
+||bafybeic35ga5zy32dqxm6sjxm6gbpvyt5cgbn4cr5zsy62odpes3ihobta.ipfs.dweb.link^
+||bafybeiec5fjzy55kczpjhvc2dfqjaqtwhblqnykrxnuf65rq2uwabqqhz4.ipfs.cf-ipfs.com^
+||berkshirelnp.org^
+||bmykcllil.com^
+||bol.mercantilsantac.repl.co^
+||brave-faraday.47-87-134-3.plesk.page^
+||brxtqipznn.duckdns.org^
+||bscase.ru^
+||cancelatuseguroalfabogot.replit.app^
+||coinabesperologin.gitbook.io^
+||consumerspanel.neocities.org^
+||continentalpacifictextile.com^
+||courtesydiner.com.usrfiles.com^
+||csebusiness.org^
+||curly-wave-9189.on.fleek.co^
+||cw56526.tmweb.ru^
+||dis.teamones.com^
+||dqklnlzzxts2xzkw.adamandco.co.uk^
+||e50538e6-f421-47b1-8819-7a252fa48140.usrfiles.com^
+||ebayverif.click^
+||en-ledger.io^
+||envitament.com^
+||example000.duckdns.org^
+||facebook.com-cnqvgbhr.isiolo.go.ke^
+||facebookreport79.tk^
+||facebookus-0272255209.theamberzaidi.com^
+||facturadepago.ddns.net^
+||fb-loginznuezan.vip-xyza1.cfd^
+||fejs.ga.dnsfordomains.ru^
+||grubbokep.gabung-grub.duckdns.org^
+||guitars-calgary-put-cigarettes.trycloudflare.com^
+||help-copyrightsinfo.xyz^
+||hikywel7nr.tennisblueprint.net^
+||hotel-917364.eu^
+||hw3leonardand.000webhostapp.com^
+||instagram-jp.com^
+||irnx-whatsepp.com^
+||itzkopubfwn.work^
+||jumpy-reassurance-202201.framer.app^
+||jyskemedierwdk.ru^
+||kontrol-d-h-l-lieferung.com^
+||kuiconlogin.godaddysites.com^
+||lalanhokiygy.my.id^
+||longsliekeep.com^
+||lwwsovietico.com^
+||makingtraditions.com^
+||marketplace-56372992.com^
+||metafeedback6238849.click^
+||metammtamaklogin.mystrikingly.com^
+||mobilelegends-free-skin9307.cd-id.com^
+||mryqn.blogspot.sn^
+||mx.hw60.ru^
+||my-nndd-109607-109199.weeblysite.com^
+||mysecure-wellsfargo.duckdns.org^
+||nanjing.nbscad.com^
+||natchotuk.com^
+||ncaps.my^
+||ogladamykamery.jornadascientificasqfb.com^
+||online-secureuser.com^
+||ontrackmtb.com.br^
+||oowxx1a.tripod.com^
+||outlook-webapp-owa0rmicrith146uq--infoaxewa.repl.co^
+||panelastramontinashow.com^
+||particulier-cpameli.info^
+||pcsplidahz.duckdns.org^
+||portalv4lidac1ones.ct.ws^
+||promocao.magaziinedaluiiza.com^
+||pub-5d9f0485d2384c96ab79d5b8f742f6ec.r2.dev^
+||pub-d50f4726ff054cd7b68736279643f20a.r2.dev^
+||pub-f00481e4745b40229663847b750c4d4e.r2.dev^
+||regularscatter.com^
+||resub-32736878.dargolshop.com^
+||revenue.refubgry.cc^
+||royalmail.package-delivery.co^
+||samueq.cf^
+||welcome-coin-base-usa.framer.ai^
+||zodiac-sat.com.ua^
 ! ============================================================================
 ! ShieldNova - Security / Malware
 ! Malware distribution infrastructure with ZERO legitimate use cases.
@@ -913,53 +913,6 @@
 
 ! --- Auto-fetched from threatfox (2026-12-02) ---
 ! auto: threatfox
-||applymilaninstitute.com^
-||aryalalexsh.com^
-||asset-trades.com^
-||bandar1.org^
-||bandi4d.org^
-||beagrinn.za.com^
-||blmdiscount.com^
-||bookingsupport.online^
-||brglesitta.com^
-||brno.me^
-||camelotparkbakersfield.com^
-||catalystleader.net^
-||chitownpublishing.com^
-||conhosst.com^
-||corrdesa.co.uk^
-||d4.bakso018.org^
-||dallatorrevaldinon.it^
-||dezword.com^
-||dfghdfhg.com^
-||dozeindustrie.com^
-||egtfoundation.org^
-||feonn.com^
-||fischgehoertzumleben.de^
-||ftwealthmgt.com^
-||golf-matters.com^
-||hadujaza.com^
-||hubet7799.biz^
-||karaoke.subaupgrade.info^
-||kkudndkwatnfevcaqeefytqnh.top^
-||kubet66.com^
-||l.jot4d.org^
-||lc5jg8n3.bulancahaya.com^
-||lucamancuso.it^
-||m.572truvabet.com^
-||mairiededourtenga.bf^
-||maxgreen.in^
-||mundotravelsm.com^
-||nce-college.com^
-||ns1.asurances.lu^
-||p.bakso018.org^
-||papm-gmbh.com^
-||portlandcor.fun^
-||rankshift.cfd^
-||rapidfinact.com^
-||revistawam.com^
-||royal558.casino^
-||sbaanews.id^
 ||securequoteme.com^
 ||senegalameublement.com^
 ||shermango.com^
@@ -984,28 +937,21 @@
 ! auto: urlhaus
 ||22lp1.784bcct.life^
 ||aisizhushouaisl.oss-cn-hongkong.aliyuncs.com^
-||c2.hostcon.st^
 ||cdn.coredelivr.com^
-||dleoxp.tos-cn-beijing.volces.com^
-||drisneycdn.com^
 ||firmamentclient.com^
 ||growthpoint.co.tz^
-||haiwnagsapp.com^
 ||live.sysinternals.com^
 ||nextlevelagency.com^
 ||nimbus-loft.com^
 ||odinclient.com^
 ||odinclient.net^
 ||pentest-pages.six-two.dev^
-||qelvhash.com^
 ||refund-nts-hometax.wuaze.com^
 ||sail71.com^
-||skyblock-addons.org^
 ||skyblocker.me^
 ||skyblockprofileviewer.com^
 ||skyhanni.me^
 ||skyhanni.st^
-||trail-99.com^
 ||www.adnanrahim.co^
 ||xy2-1469461062.cos.ap-jakarta.myqcloud.com^
 
@@ -1044,12 +990,6 @@
 ||webpagehelp.online^
 ||www.salesf0rce.club^
 ||xbazar.it^
-
-! --- Auto-fetched from urlhaus (2026-12-07) ---
-! auto: urlhaus
-||1wvfp73huh.ufs.sh^
-||sugarfreedcup.co.za^
-||tmcksa.com^
 
 ! --- Auto-fetched from threatfox (2026-12-07) ---
 ! auto: threatfox
@@ -1145,26 +1085,12 @@
 
 ! --- Auto-fetched from urlhaus (2026-12-07) ---
 ! auto: urlhaus
-||atomicplanets.cc^
-||bonboncraft.com^
-||boost-19.com^
-||boramar.es^
 ||casasmediterraneas.com^
 ||curiumreborn.phantomstealer.st^
-||dashijie2026.oss-ap-southeast-7.aliyuncs.com^
-||havenleaf3.com^
-||hll912-1484535448.cos.ap-hongkong.myqcloud.com^
-||imperia243.com^
 ||lumen-ivory.com^
-||meadow-facet.com^
 ||mirror.phantomstealer.st^
-||mm2027.oss-cn-hangzhou.aliyuncs.com^
 ||outline-willow.com^
-||pub-ad86ac82a03a47edba1b8c889708a32d.r2.dev^
-||res.stackra.io^
-||sourcemirrors.org^
 ||tools.bombay.st^
-||v120733.dpvps.com.au^
 
 ! --- Auto-fetched from threatfox (2026-12-07) ---
 ! auto: threatfox
@@ -1247,16 +1173,13 @@
 ! --- Auto-fetched from urlhaus (2026-12-08) ---
 ! auto: urlhaus
 ||amcchina.com^
-||blinuxshell.ir^
 ||busybox.net^
-||elwqelwqele.duckdns.org^
 ||hhautoinvestment.co.tz^
 ||noithaticon.vn^
 ||post-49.com^
 ||pub-9f713b44098e49fc88246a955a24dd58.r2.dev^
 ||render-96.com^
 ||runewild.org^
-||s6k.hypstock.info^
 ||scope68.com^
 ||site.hfgjjkrewjk.com^
 ||static.filecr.com^
@@ -1265,8 +1188,6 @@
 ||thegeneralipsscanner.co^
 ||tk-1500200614.cos.ap-guangzhou.myqcloud.com^
 ||trek40.com^
-||yy-1511015798.cos.ap-guangzhou.myqcloud.com^
-||zuawjtuceszhrdvkgsrd.supabase.co^
 
 ! --- Auto-fetched from threatfox (2026-12-08) ---
 ! auto: threatfox
@@ -1333,28 +1254,18 @@
 
 ! --- Auto-fetched from urlhaus (2026-12-14) ---
 ! auto: urlhaus
-||264108.xyz^
-||2glossy.com^
-||a.asdwq8.top^
-||activation-gate.sbs^
 ||apk.penpalapp.me^
-||bd.0fykj.com^
 ||breezeclient.org^
 ||bright.moonlightcodex.us^
-||chromesex64.oss-cn-hongkong.aliyuncs.com^
-||cmcfd.cfd^
 ||corzclient.cc^
 ||dw7ibk87023bonus.top^
 ||echovoicechat.com^
-||fd2.eu^
 ||hana.by^
 ||huzz-client.com^
 ||jinxclothing.com^
 ||jp.lsp121.eu.org^
-||lcdark.online^
 ||leap-bronze.com^
 ||lol.businesstour.net^
-||maccy.at^
 ||meadow-onyx.com^
 ||mparivahan-nxtgen10.org^
 ||mparivahannextgenm.org^
@@ -1365,31 +1276,17 @@
 ||press98.com^
 ||pub-9156483da38d45109355f96a7ae12cc1.r2.dev^
 ||pub-d619ce1f64de492eb1dbbcef3356b789.r2.dev^
-||rbxnexus.pro^
-||rbxtool.me^
-||rbxtools.to^
 ||remote.apcsolutions.tech^
 ||romulti.me^
-||runeliteplus.net^
 ||sblock.top^
 ||sc.syiml.com^
-||securefileproof.date^
-||shwe5.com^
-||site.jiancai008.com^
 ||skyblock-addons.com^
 ||skyblocker.st^
 ||sooyun-hongkong.com.cn^
 ||stitch15.com^
-||straydogsinmyass.duckdns.org^
-||sugarfreedcupcake.co.za^
-||syscore.sbs^
-||toosilky.com^
 ||wielixclient.net^
 ||www.krungsriv1.com^
 ||www.lightcord.net^
-||www.lightcord.one^
-||xfer.micasoft.co^
-||zagpz.icu^
 
 ! --- Auto-fetched from threatfox (2026-12-14) ---
 ! auto: threatfox
@@ -1436,6 +1333,109 @@
 ||x4t.beta180.org^
 ||zf.benkel69.com^
 ||zorvix.cc^
+
+! --- Auto-fetched from urlhaus (2026-12-21) ---
+! auto: urlhaus
+||0utpusetup.tos-cn-shanghai.volces.com^
+||4eclient.com^
+||a.lvhuiming.com^
+||adsvertcheckcl.com^
+||antimalwarediagnostics.st^
+||apptool63.cc^
+||assets.plesk.com^
+||balladquartz.com^
+||bazaarflipper.com^
+||breeze-client.com^
+||c2.taunahi.sbs^
+||captcha.trip-79.at^
+||captcha.trip81co.co^
+||cdn.xz-jmf.cfd^
+||chi.or.kr^
+||cloud-client.org^
+||cloudconnect.ink^
+||crmocv.ru^
+||crystalclient.org^
+||crystalpvpclient.com^
+||donutclients.st^
+||donutdupe.org^
+||easy-chat-168.oss-cn-hongkong.aliyuncs.com^
+||entropyclient.net^
+||fern46.com^
+||floppaclient.com^
+||ghproxy.net^
+||gistgithub.live^
+||gxd.bgplay.cn^
+||install.protected.net^
+||ios.qnios.cn^
+||jasperclient.org^
+||jp-maimai.com^
+||key-release.sbs^
+||larpcity-download.com^
+||linenquill.com^
+||marlowclient.com^
+||marlowclient.net^
+||mparivahan-challanlink.org^
+||mparivahanchallan0001.duckdns.org^
+||mparivahangovt.org^
+||mparivahannxtgen-m.org^
+||mparivahannxtgen-mm.net^
+||multiroblx.com^
+||namagil.com^
+||nebulaclient.co^
+||nextgebmparivahan-m8.net^
+||nextgenmparivahan.qpon^
+||noamskyblock.com^
+||notenoughupdate.net^
+||nova-client.st^
+||odinclient.st^
+||officialverification.help^
+||opsecmod.st^
+||oringo-client.net^
+||oss-asdhiuhnsdwudsad.com^
+||pizzaclient.org^
+||polarclient.net^
+||polarclient.sbs^
+||prestigeclient.net^
+||prukr.store^
+||radium-client.net^
+||roblox-executor.net^
+||romulti.net^
+||roshade.to^
+||runebet.net^
+||satinmaple4.com^
+||scamshield247.sfo3.cdn.digitaloceanspaces.com^
+||sg2-maimai.com^
+||skx47.link^
+||skyblock-extras.org^
+||skyblockaddons.org^
+||skyblockextras.org^
+||skyblockop.site^
+||skyblockoverhaul.org^
+||skyblockriftmod.com^
+||skyoceanmod.com^
+||splice.wtf^
+||sprucewillow17.com^
+||stellaspicy.com^
+||taunahi.sbs^
+||taunahi.us^
+||techlabbangladesh.com^
+||test.lbcdelivery.com^
+||tfip87.at^
+||tgvcsw65243.eu.cc^
+||themiamicarwash.com^
+||tip83.at^
+||tip85.at^
+||tip87.at^
+||tip89.at^
+||tip90.at^
+||tip90.co^
+||trip98.at^
+||trx9527.eu.cc^
+||tunnelfiles.sbs^
+||vpn-vektor.online^
+||wearsilent.com^
+||wielixclient.com^
+||www.sdnau254.com^
 ! ============================================================================
 ! ShieldNova - Security / Cryptojacking
 ! Conservative blocklist for well-known browser mining infrastructure.
