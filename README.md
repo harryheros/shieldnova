@@ -84,4 +84,4 @@ src/  hand-curated privacy / ads / security rules + allowlist
 - **In DNSNova**: free to use as a filter list in [DNSNova](https://github.com/harryheros/dnsnova), commercial deployments included; see COMMERCIAL_LICENSE.md for the exact terms.
 - **Third-party data** (abuse.ch URLhaus and ThreatFox, adblock-nocoin-list, Phishing.Database) remains with its owners and licenses. ShieldNova's license covers only its own curation, classification, annotations, formatting and allowlists. Commercial use of the abuse.ch data may need a Spamhaus subscription of its own — see [THIRD_PARTY_NOTICES.md](./THIRD_PARTY_NOTICES.md).
 
-Part of the [Nova infrastructure toolkit](https://github.com/harryheros).
+Part of the [Nova family](https://github.com/harryheros).
