@@ -1,6 +1,6 @@
 {
   "profile": "Conservative / Compatibility-First",
-  "built": "2026-12-08 07:54:29 UTC",
+  "built": "2026-12-27 01:21:51 UTC",
   "allowlist_entries": 0,
   "invalid_rules_skipped": 0,
   "bundles": [
@@ -28,12 +28,12 @@
       "filename": "shieldnova-security.txt",
       "title": "Security Protection",
       "description": "Conservative phishing, malware, scam, and cryptojacking domains.",
-      "total": 1202,
+      "total": 1192,
       "breakdown": {
         "phishing": 500,
         "malware": 500,
-        "cryptojacking": 202,
-        "deduped_total": 1202,
+        "cryptojacking": 192,
+        "deduped_total": 1192,
         "allowlist_removed": 0
       }
     },
@@ -41,12 +41,12 @@
       "filename": "shieldnova-full.txt",
       "title": "Full (Global)",
       "description": "Complete protection with a conservative compatibility-first profile.",
-      "total": 1341,
+      "total": 1331,
       "breakdown": {
         "privacy": 64,
         "ads": 77,
-        "security": 1202,
-        "deduped_total": 1341,
+        "security": 1192,
+        "deduped_total": 1331,
         "allowlist_removed": 0
       }
     },
@@ -54,14 +54,14 @@
       "filename": "shieldnova-full-cn.txt",
       "title": "Full (China Mainland)",
       "description": "Complete protection with additional China mainland trackers and ad domains.",
-      "total": 1396,
+      "total": 1386,
       "breakdown": {
         "privacy_global": 64,
         "privacy_cn": 29,
         "ads_global": 77,
         "ads_cn": 26,
-        "security": 1202,
-        "deduped_total": 1396,
+        "security": 1192,
+        "deduped_total": 1386,
         "allowlist_removed": 0
       }
     },
@@ -69,14 +69,14 @@
       "filename": "shieldnova-full-hktw.txt",
       "title": "Full (Hong Kong & Taiwan)",
       "description": "Complete protection with additional Hong Kong and Taiwan domains.",
-      "total": 1378,
+      "total": 1368,
       "breakdown": {
         "privacy_global": 64,
         "privacy_hktw": 18,
         "ads_global": 77,
         "ads_hktw": 19,
-        "security": 1202,
-        "deduped_total": 1378,
+        "security": 1192,
+        "deduped_total": 1368,
         "allowlist_removed": 0
       }
     },
@@ -84,13 +84,13 @@
       "filename": "shieldnova-full-aggressive.txt",
       "title": "Full + Aggressive Privacy",
       "description": "Full protection with stricter privacy rules. May affect some app functionality.",
-      "total": 1357,
+      "total": 1347,
       "breakdown": {
         "privacy_global": 64,
         "privacy_aggressive": 16,
         "ads": 77,
-        "security": 1202,
-        "deduped_total": 1357,
+        "security": 1192,
+        "deduped_total": 1347,
         "allowlist_removed": 0
       }
     }

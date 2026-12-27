@@ -2,8 +2,8 @@
 # Author: Harry (https://github.com/harryheros)
 # Homepage: https://github.com/harryheros/shieldnova
 # License: CC BY-NC-SA 4.0
-# Built: 2026-12-21 08:24:28 UTC
-# Total: 1357
+# Built: 2026-12-27 01:21:51 UTC
+# Total: 1347
 
 HOST-SUFFIX,google-analytics.com,reject
 HOST-SUFFIX,googletagmanager.com,reject
@@ -1186,8 +1186,6 @@ HOST-SUFFIX,aeros02.tk,reject
 HOST-SUFFIX,aeros12.tk,reject
 HOST-SUFFIX,analytics.blue,reject
 HOST-SUFFIX,andlache.com,reject
-HOST-SUFFIX,api.nyda.pro,reject
-HOST-SUFFIX,aptal.pro,reject
 HOST-SUFFIX,ashgrrwt.click,reject
 HOST-SUFFIX,bablace.com,reject
 HOST-SUFFIX,bafybeidravcab5p3acvthxtwosm4rfpl4yypwwm52s7sazgxaezfzn5xn4.ipfs.infura-ipfs.io,reject
@@ -1205,7 +1203,6 @@ HOST-SUFFIX,bitcoin-cashcard.com,reject
 HOST-SUFFIX,bmcm.pw,reject
 HOST-SUFFIX,bmnr.pw,reject
 HOST-SUFFIX,bmst.pw,reject
-HOST-SUFFIX,broadcastt.xyz,reject
 HOST-SUFFIX,brominer.com,reject
 HOST-SUFFIX,candid.zone,reject
 HOST-SUFFIX,cashbeet.com,reject
@@ -1232,7 +1229,6 @@ HOST-SUFFIX,cryptoloot.pro,reject
 HOST-SUFFIX,cryptonoter.com,reject
 HOST-SUFFIX,datasecu.download,reject
 HOST-SUFFIX,devphp.org.ua,reject
-HOST-SUFFIX,directprimal.com,reject
 HOST-SUFFIX,dontbeevils.de,reject
 HOST-SUFFIX,donttbeevils.de,reject
 HOST-SUFFIX,easyhash.de,reject
@@ -1263,10 +1259,8 @@ HOST-SUFFIX,jqwww.download,reject
 HOST-SUFFIX,js.nahnoji.cz,reject
 HOST-SUFFIX,jscdndel.com,reject
 HOST-SUFFIX,jscoinminer.com,reject
-HOST-SUFFIX,lags.win,reject
 HOST-SUFFIX,laserveradedomaina.com,reject
 HOST-SUFFIX,lightminer.co,reject
-HOST-SUFFIX,live.api.stream,reject
 HOST-SUFFIX,losital.ru,reject
 HOST-SUFFIX,machieved.com,reject
 HOST-SUFFIX,mail.ghmproperties.com,reject
@@ -1286,7 +1280,6 @@ HOST-SUFFIX,mining.best,reject
 HOST-SUFFIX,mutuza.win,reject
 HOST-SUFFIX,my.domain,reject
 HOST-SUFFIX,nablabee.com,reject
-HOST-SUFFIX,nahnoji.cz,reject
 HOST-SUFFIX,nametraff.com,reject
 HOST-SUFFIX,netflare.info,reject
 HOST-SUFFIX,nfwebminer.com,reject
@@ -1302,7 +1295,6 @@ HOST-SUFFIX,pool.supportxmr.com,reject
 HOST-SUFFIX,pr0gram.org,reject
 HOST-SUFFIX,premiumstats.xyz,reject
 HOST-SUFFIX,pzoifaum.info,reject
-HOST-SUFFIX,quiknode.pro,reject
 HOST-SUFFIX,reauthenticator.com,reject
 HOST-SUFFIX,roastedvolt.net,reject
 HOST-SUFFIX,rocks.io,reject
@@ -1310,7 +1302,6 @@ HOST-SUFFIX,scaleway.ovh,reject
 HOST-SUFFIX,serie-vostfr.com,reject
 HOST-SUFFIX,serv1swork.com,reject
 HOST-SUFFIX,silimbompom.com,reject
-HOST-SUFFIX,siteapi.idkfa.online,reject
 HOST-SUFFIX,sourcecode.pro,reject
 HOST-SUFFIX,spacepools.org,reject
 HOST-SUFFIX,sparechange.io,reject
@@ -1342,7 +1333,6 @@ HOST-SUFFIX,webminerpool.com,reject
 HOST-SUFFIX,webmining.co,reject
 HOST-SUFFIX,webxmr.com,reject
 HOST-SUFFIX,wordc.ga,reject
-HOST-SUFFIX,ws.webcaster.pro,reject
 HOST-SUFFIX,wtm.monitoringservice.co,reject
 HOST-SUFFIX,xmr.cool,reject
 HOST-SUFFIX,zlx.com.br,reject

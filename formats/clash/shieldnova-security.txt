@@ -1,7 +1,7 @@
 # ShieldNova - Security Protection
 # Homepage: https://github.com/harryheros/shieldnova
-# Built: 2026-12-21 08:24:28 UTC
-# Total: 1202
+# Built: 2026-12-27 01:21:51 UTC
+# Total: 1192
 payload:
   - DOMAIN-SUFFIX,16shop.co
   - DOMAIN-SUFFIX,logincdn.net
@@ -1045,8 +1045,6 @@ payload:
   - DOMAIN-SUFFIX,aeros12.tk
   - DOMAIN-SUFFIX,analytics.blue
   - DOMAIN-SUFFIX,andlache.com
-  - DOMAIN-SUFFIX,api.nyda.pro
-  - DOMAIN-SUFFIX,aptal.pro
   - DOMAIN-SUFFIX,ashgrrwt.click
   - DOMAIN-SUFFIX,bablace.com
   - DOMAIN-SUFFIX,bafybeidravcab5p3acvthxtwosm4rfpl4yypwwm52s7sazgxaezfzn5xn4.ipfs.infura-ipfs.io
@@ -1064,7 +1062,6 @@ payload:
   - DOMAIN-SUFFIX,bmcm.pw
   - DOMAIN-SUFFIX,bmnr.pw
   - DOMAIN-SUFFIX,bmst.pw
-  - DOMAIN-SUFFIX,broadcastt.xyz
   - DOMAIN-SUFFIX,brominer.com
   - DOMAIN-SUFFIX,candid.zone
   - DOMAIN-SUFFIX,cashbeet.com
@@ -1091,7 +1088,6 @@ payload:
   - DOMAIN-SUFFIX,cryptonoter.com
   - DOMAIN-SUFFIX,datasecu.download
   - DOMAIN-SUFFIX,devphp.org.ua
-  - DOMAIN-SUFFIX,directprimal.com
   - DOMAIN-SUFFIX,dontbeevils.de
   - DOMAIN-SUFFIX,donttbeevils.de
   - DOMAIN-SUFFIX,easyhash.de
@@ -1122,10 +1118,8 @@ payload:
   - DOMAIN-SUFFIX,js.nahnoji.cz
   - DOMAIN-SUFFIX,jscdndel.com
   - DOMAIN-SUFFIX,jscoinminer.com
-  - DOMAIN-SUFFIX,lags.win
   - DOMAIN-SUFFIX,laserveradedomaina.com
   - DOMAIN-SUFFIX,lightminer.co
-  - DOMAIN-SUFFIX,live.api.stream
   - DOMAIN-SUFFIX,losital.ru
   - DOMAIN-SUFFIX,machieved.com
   - DOMAIN-SUFFIX,mail.ghmproperties.com
@@ -1145,7 +1139,6 @@ payload:
   - DOMAIN-SUFFIX,mutuza.win
   - DOMAIN-SUFFIX,my.domain
   - DOMAIN-SUFFIX,nablabee.com
-  - DOMAIN-SUFFIX,nahnoji.cz
   - DOMAIN-SUFFIX,nametraff.com
   - DOMAIN-SUFFIX,netflare.info
   - DOMAIN-SUFFIX,nfwebminer.com
@@ -1161,7 +1154,6 @@ payload:
   - DOMAIN-SUFFIX,pr0gram.org
   - DOMAIN-SUFFIX,premiumstats.xyz
   - DOMAIN-SUFFIX,pzoifaum.info
-  - DOMAIN-SUFFIX,quiknode.pro
   - DOMAIN-SUFFIX,reauthenticator.com
   - DOMAIN-SUFFIX,roastedvolt.net
   - DOMAIN-SUFFIX,rocks.io
@@ -1169,7 +1161,6 @@ payload:
   - DOMAIN-SUFFIX,serie-vostfr.com
   - DOMAIN-SUFFIX,serv1swork.com
   - DOMAIN-SUFFIX,silimbompom.com
-  - DOMAIN-SUFFIX,siteapi.idkfa.online
   - DOMAIN-SUFFIX,sourcecode.pro
   - DOMAIN-SUFFIX,spacepools.org
   - DOMAIN-SUFFIX,sparechange.io
@@ -1201,7 +1192,6 @@ payload:
   - DOMAIN-SUFFIX,webmining.co
   - DOMAIN-SUFFIX,webxmr.com
   - DOMAIN-SUFFIX,wordc.ga
-  - DOMAIN-SUFFIX,ws.webcaster.pro
   - DOMAIN-SUFFIX,wtm.monitoringservice.co
   - DOMAIN-SUFFIX,xmr.cool
   - DOMAIN-SUFFIX,zlx.com.br

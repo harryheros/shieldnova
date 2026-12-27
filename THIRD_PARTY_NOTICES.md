@@ -41,9 +41,9 @@ ShieldNova does not and cannot relicense that data.
   reproduce the upstream copyright and permission notice when redistributing the
   derived entries.
 
-### Phishing.Database (mitchellkrogza)
+### Phishing.Database
 - **Used for:** confirmed active phishing domains (`src/security/phishing.txt`)
-- **URL:** https://github.com/mitchellkrogza/Phishing.Database
+- **URL:** https://github.com/Phishing-Database/Phishing.Database
 - **License:** MIT License. As with nocoin, the upstream MIT terms continue to
   govern these entries; they are not relicensed under ShieldNova's terms.
 

@@ -9,6 +9,10 @@ on:
         description: "Run threat intelligence fetch (yes/no)"
         required: false
         default: "yes"
+      allow_shrink:
+        description: "Publish even if a list lost 20% or more of its rules (yes/no)"
+        required: false
+        default: "no"
 
 # Never let two dataset builds race on the same branch (manual + scheduled).
 concurrency:
@@ -48,6 +52,7 @@ jobs:
           python3 scripts/test_dist_format.py
           python3 scripts/test_threat_parsing.py
           python3 scripts/test_rule_precision.py
+          python3 scripts/test_check_outputs.py
 
       # Threat intel fetch runs weekly since v2.2: the security lists are a
       # rolling window of *currently active* threats (see fetch_threat_intel.py),
@@ -70,6 +75,17 @@ jobs:
 
       - name: False positive gate
         run: python3 scripts/test_false_positives.py
+
+      # Reads the 49 finished lists back without the build's own code.
+      - name: Check the finished lists
+        env:
+          ALLOW_SHRINK: ${{ github.event.inputs.allow_shrink }}
+        run: |
+          if [ "$ALLOW_SHRINK" = "yes" ]; then
+            python3 scripts/check_outputs.py --allow-shrink
+          else
+            python3 scripts/check_outputs.py
+          fi
 
       - name: Generate release report
         run: python3 scripts/generate_release_report.py
@@ -112,6 +128,11 @@ jobs:
           echo "::error::failed to push after 3 attempts"
           exit 1
 
+      # After the lists are published: a feed down for two runs opens an issue.
+      - name: Check the threat feeds
+        if: github.event_name == 'schedule' || github.event.inputs.run_fetch != 'no'
+        run: python3 scripts/fetch_threat_intel.py --check-feeds
+
   notify-failure:
     runs-on: ubuntu-latest
     needs: update
@@ -135,9 +156,11 @@ jobs:
               `**Workflow run:** ${runUrl}`,
               '',
               'Possible causes:',
+              '- A threat feed failed two runs in a row (the lists were still published)',
               '- Unit tests failed',
               '- False positive gate found a critical-service domain in an output',
-              '- Build script validation failure',
+              '- A source file is missing, empty or has a line that is not a rule (build.py names it)',
+              '- The finished lists failed their check: they disagree, or one lost 20% of its rules',
               '- Git push conflict',
               '',
               'Please investigate the workflow logs and re-run manually if needed.',

@@ -2,7 +2,7 @@
 
 > Compatibility-first domain filter lists for privacy, ad blocking and security.
 
-[![Version](https://img.shields.io/badge/version-v2.2.6-blue.svg)](https://github.com/harryheros/shieldnova/releases)
+[![Version](https://img.shields.io/badge/version-v2.2.7-blue.svg)](https://github.com/harryheros/shieldnova/releases)
 [![License](https://img.shields.io/badge/license-CC%20BY--NC--SA%204.0-blue.svg)](#license)
 [![Weekly update](https://github.com/harryheros/shieldnova/actions/workflows/update.yml/badge.svg)](https://github.com/harryheros/shieldnova/actions/workflows/update.yml)
 
@@ -65,13 +65,15 @@ The ~1,300 rules are hand-curated privacy and ad rules plus a rolling window of 
 ```text
 src/  hand-curated privacy / ads / security rules + allowlist
   +   weekly threat intel: abuse.ch URLhaus & ThreatFox, Phishing.Database, NoCoin
-  →   validate → normalize → dedupe → allowlist → false-positive check
+  →   validate → normalize → dedupe → allowlist
   →   dist/ (AdGuard format) and formats/ (six apps)
+  →   false-positive check → all 49 files read back → published
 ```
 
-- **Security lists** are rolling windows of at most 500 auto-fetched domains per file, alongside hand-curated ones. A fetched entry is retired when its feed stops listing it, after 180 days, or to make room for fresh entries (up to 100 per file per run). Hand-curated rules are never touched, and a failed or truncated feed never triggers removals. Every change is logged in `dist/fetch_stats.json`.
+- **Security lists** are rolling windows of at most 500 auto-fetched domains per file, alongside hand-curated ones. A fetched entry is retired when its feed stops listing it, after 180 days, or to make room for fresh entries (up to 100 per file per run). Hand-curated rules are never touched, and a failed or truncated feed never triggers removals; one that fails two runs in a row opens a GitHub issue. Every change is logged in `dist/fetch_stats.json`.
 - **Hosts people use**: hosts that carry map tiles, push registration, media, package mirrors or cloud consoles are listed in `config/critical_domains.json`. No rule may block one, directly or through a domain above it; a build that would fails. Rules under a company name the tracker (`beacon.qq.com`), never the company (`qq.com`).
-- **Allowlist**: domains in `src/allowlist/core.txt` are removed from every output.
+- **Allowlist**: no output blocks a domain in `src/allowlist/core.txt`: rules for it, and for any domain above it, are left out.
+- **Checked before publishing**: a missing or empty source, or a line that is not a plain `||domain^` rule, stops the build. The finished lists are then read back: every app's file must hold the same domains as its sources, and none may have lost 20% or more of its rules (a manual run with `allow_shrink=yes` accepts that). Otherwise the last good lists stay online.
 - **Updates**: every Monday 02:00 UTC, or on demand. A failed run opens a GitHub issue. What each update changed: [`dist/updates.md`](dist/updates.md); release history: [CHANGELOG.md](./CHANGELOG.md).
 
 > [!IMPORTANT]

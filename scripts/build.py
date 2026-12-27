@@ -7,8 +7,9 @@ and generates multi-client output files under formats/.
 Design goals:
 - Conservative, compatibility-first output
 - Deterministic rule ordering
-- Syntax validation and duplicate checks
-- Optional allowlist guardrail
+- Every source is checked before anything is written: a missing or empty
+  file, or a line that is not a ||domain^ rule, stops the build
+- Allowlist guardrail
 - Per-bundle statistics for maintenance visibility
 """
 
@@ -26,6 +27,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from _common import (  # noqa: E402
     RULE_RE,
     is_valid_domain,
+    is_within,
 )
 
 HEADER_TEMPLATE = """! Title: ShieldNova - {title}
@@ -115,8 +117,9 @@ def rule_key(line):
 
 # ── File loading and validation ─────────────────────────────────────────────
 
-def read_rules(filepath):
-    """Read a rule file while stripping generated file-level metadata headers."""
+def read_rules(filepath, keep_lines=False):
+    """Read a rule file while stripping generated file-level metadata headers
+    (left blank with keep_lines, so that line numbers hold)."""
     rules = []
     if not os.path.exists(filepath):
         return rules
@@ -134,6 +137,8 @@ def read_rules(filepath):
         for line in f:
             line = line.rstrip('\n')
             if line.startswith(generated_headers):
+                if keep_lines:
+                    rules.append('')
                 continue
             rules.append(line)
     return rules
@@ -193,25 +198,62 @@ def normalize_rules(rules):
     return cleaned, invalid
 
 
+class SourceError(Exception):
+    """src/ cannot be built as it is; str(e) names every problem."""
+
+
+def source_problems(path, needs_rules=True):
+    """What keeps a source file from being built.
+
+    Only ||domain^ (with a note) has the same meaning in dist/ and in all
+    six formats. An option such as $third-party was dropped in formats/, so
+    the rule blocked more there than written; any other line was skipped
+    with a warning in the log, so a typo quietly removed a rule, or a name
+    from the allowlist."""
+    shown = os.path.relpath(path, os.path.join(SRC_DIR, '..'))
+    if not os.path.isfile(path):
+        return [f'{shown}: missing']
+    problems, rules = [], 0
+    for number, line in enumerate(read_rules(path, keep_lines=True), 1):
+        stripped = line.strip()
+        if not stripped or stripped.startswith(('!', '#')):
+            continue
+        parsed = parse_rule(stripped)
+        if not parsed:
+            problems.append(f'{shown}:{number}: not a ||domain^ rule: {stripped}')
+        elif parsed['options']:
+            problems.append(f'{shown}:{number}: options cannot be kept in every format: {stripped}')
+        else:
+            rules += 1
+    if needs_rules and not rules and not problems:
+        problems.append(f'{shown}: has no rules')
+    return problems
+
+
+def allowlist_paths():
+    """core.txt must exist, if only with comments; custom.txt is optional."""
+    core, custom = (os.path.join(SRC_DIR, 'allowlist', f'{n}.txt') for n in ('core', 'custom'))
+    return [core, custom] if os.path.exists(custom) else [core]
+
+
 def load_allowlist():
-    allow_rules = []
-    for candidate in [
-        os.path.join(SRC_DIR, 'allowlist', 'core.txt'),
-        os.path.join(SRC_DIR, 'allowlist', 'custom.txt'),
-    ]:
-        allow_rules += read_rules(candidate)
-    return {key for key in (rule_key(r) for r in allow_rules) if key}
+    """The domains no list may block."""
+    rules = [r for path in allowlist_paths() for r in read_rules(path)]
+    return {d for d in (extract_domain(r) for r in rules) if d}
 
 
-def apply_allowlist(rules, allow_rules):
-    if not allow_rules:
+def apply_allowlist(rules, allowed):
+    """Drop every rule that would block an allowlisted domain: the rule for
+    it and the rule for any domain above it (||example.com^ also blocks
+    login.example.com; 2.2.6 and before kept that one)."""
+    if not allowed:
         return rules, 0
 
     filtered = []
     removed = 0
     for rule in rules:
-        key = rule_key(rule)
-        if key and key in allow_rules:
+        domain = extract_domain(rule)
+        if domain and any(is_within(name, domain) for name in allowed):
             removed += 1
             continue
         filtered.append(rule)
@@ -419,11 +461,6 @@ def build():
     print('ShieldNova Build')
     print('=' * 50)
 
-    os.makedirs(DIST_DIR, exist_ok=True)
-    os.makedirs(FORMATS_DIR, exist_ok=True)
-
-    allow_rules = load_allowlist()
-
     source_paths = OrderedDict([
         ('privacy_core', os.path.join(SRC_DIR, 'privacy', 'core.txt')),
         ('privacy_aggressive', os.path.join(SRC_DIR, 'privacy', 'aggressive.txt')),
@@ -437,17 +474,25 @@ def build():
         ('sec_crypto', os.path.join(SRC_DIR, 'security', 'cryptojacking.txt')),
     ])
 
-    invalid_rules = []
+    # All of it before the first file is written: seven editions, always
+    # from complete sources. The published files stay as they are otherwise.
+    problems = [p for path in source_paths.values() for p in source_problems(path)]
+    problems += [p for path in allowlist_paths() for p in source_problems(path, needs_rules=False)]
+    if problems:
+        raise SourceError('\n'.join(problems))
+
+    os.makedirs(DIST_DIR, exist_ok=True)
+    os.makedirs(FORMATS_DIR, exist_ok=True)
+
+    allowed = load_allowlist()
+
     normalized_sources = {}
     for name, path in source_paths.items():
-        normalized, invalid = normalize_rules(read_rules(path))
-        normalized_sources[name] = normalized
-        invalid_rules.extend(f'{name}: {rule}' for rule in invalid)
-
-    if invalid_rules:
-        print('\nWARNING: invalid rules skipped:')
-        for item in invalid_rules:
-            print(f'  - {item}')
+        normalized_sources[name], _ = normalize_rules(read_rules(path))
+        for rule in active_rules_only(normalized_sources[name]):
+            kept = sorted(n for n in allowed if is_within(n, extract_domain(rule)))
+            if kept:
+                print(f'  Allowlist: {rule_key(rule)} ({name}) left out, it would block {", ".join(kept)}')
 
     privacy_core = normalized_sources['privacy_core']
     privacy_cn = normalized_sources['privacy_cn']
@@ -462,7 +507,7 @@ def build():
     bundles = []
 
     def finalize_rules(rules):
-        filtered, removed = apply_allowlist(rules, allow_rules)
+        filtered, removed = apply_allowlist(rules, allowed)
         compacted = compact_rule_block(filtered)
         return compacted, removed
 
@@ -546,34 +591,34 @@ def build():
     write_all_formats('shieldnova-full-hktw.txt', full_hktw_title, full_hktw_desc, hktw_rules, hktw_breakdown)
     bundles.append(bundle_stats('shieldnova-full-hktw.txt', full_hktw_title, full_hktw_desc, hktw_rules, hktw_breakdown))
 
-    # ── Optional: Aggressive Privacy profile ──────────────────────────────
+    # ── Aggressive Privacy profile ────────────────────────────────────────
     # src/privacy/aggressive.txt contains stricter rules that MAY break
-    # some app functionality. Kept as a separate optional output so users
-    # who want maximum privacy can opt in without affecting the default profile.
-    privacy_aggressive = normalized_sources.get('privacy_aggressive', [])
-    if privacy_aggressive:
-        agg_source = global_source + privacy_aggressive
-        agg_rules, agg_allow_removed = finalize_rules(agg_source)
-        agg_title = 'Full + Aggressive Privacy'
-        agg_desc = 'Full protection with stricter privacy rules. May affect some app functionality.'
-        agg_breakdown = OrderedDict([
-            ('privacy_global', count_unique_rules(privacy_core)),
-            ('privacy_aggressive', count_unique_rules(privacy_aggressive)),
-            ('ads', count_unique_rules(ads_core)),
-            ('security', count_active_rules(security_rules)),
-            ('deduped_total', count_active_rules(agg_rules)),
-            ('allowlist_removed', agg_allow_removed),
-        ])
-        write_dist('shieldnova-full-aggressive.txt', agg_title, agg_desc, agg_rules, agg_breakdown)
-        write_all_formats('shieldnova-full-aggressive.txt', agg_title, agg_desc, agg_rules, agg_breakdown)
-        bundles.append(bundle_stats('shieldnova-full-aggressive.txt', agg_title, agg_desc, agg_rules, agg_breakdown))
-        print('  Note: aggressive profile built as optional opt-in output')
+    # some app functionality. A list of its own, so users who want maximum
+    # privacy can opt in without affecting the default profile. Built like the
+    # others every time: skipped when its source was missing, the published
+    # list would stay and go stale.
+    privacy_aggressive = normalized_sources['privacy_aggressive']
+    agg_source = global_source + privacy_aggressive
+    agg_rules, agg_allow_removed = finalize_rules(agg_source)
+    agg_title = 'Full + Aggressive Privacy'
+    agg_desc = 'Full protection with stricter privacy rules. May affect some app functionality.'
+    agg_breakdown = OrderedDict([
+        ('privacy_global', count_unique_rules(privacy_core)),
+        ('privacy_aggressive', count_unique_rules(privacy_aggressive)),
+        ('ads', count_unique_rules(ads_core)),
+        ('security', count_active_rules(security_rules)),
+        ('deduped_total', count_active_rules(agg_rules)),
+        ('allowlist_removed', agg_allow_removed),
+    ])
+    write_dist('shieldnova-full-aggressive.txt', agg_title, agg_desc, agg_rules, agg_breakdown)
+    write_all_formats('shieldnova-full-aggressive.txt', agg_title, agg_desc, agg_rules, agg_breakdown)
+    bundles.append(bundle_stats('shieldnova-full-aggressive.txt', agg_title, agg_desc, agg_rules, agg_breakdown))
 
     report = OrderedDict([
         ('profile', 'Conservative / Compatibility-First'),
         ('built', utc_now()),
-        ('allowlist_entries', len(allow_rules)),
-        ('invalid_rules_skipped', len(invalid_rules)),
+        ('allowlist_entries', len(allowed)),
+        ('invalid_rules_skipped', 0),  # one stops the build since 2.2.7
         ('bundles', bundles),
     ])
     write_stats_report(report)
@@ -582,4 +627,10 @@ def build():
 
 
 if __name__ == '__main__':
-    build()
+    try:
+        build()
+    except SourceError as e:
+        for problem in str(e).splitlines():
+            print(f'::error::{problem}')
+        print('Build stopped; nothing was written.')
+        sys.exit(1)

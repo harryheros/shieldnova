@@ -3,6 +3,42 @@
 Releases, newest first. The weekly threat-intelligence refreshes are listed
 in [dist/updates.md](./dist/updates.md).
 
+## 2.2.7 (2026-12-26)
+
+- **Ten wrong blocks removed**. adblock-nocoin-list has exceptions
+  (`@@||domain^`) for services that must keep working; the fetcher read them
+  as blocks. Since 2026-05-01 the security list and every full edition
+  blocked `quiknode.pro` (QuickNode's blockchain API), `live.api.stream`,
+  `ws.webcaster.pro`, `api.nyda.pro`, `siteapi.idkfa.online`,
+  `broadcastt.xyz`, `lags.win` and `aptal.pro`. Two sites of which the feed
+  blocks only the WebSocket connections, `nahnoji.cz` and
+  `directprimal.com`, are no longer blocked whole.
+- **Phishing feed moved**: on 2026-12-21 Phishing.Database replaced its
+  list with a folder of parts, and the old address answers 404. The fetcher
+  now reads the parts (all of them, or none), and the project's own site when
+  they cannot be had.
+- **A feed that stays down is reported**: after two runs in a row an issue is
+  opened, and `dist/updates.md` says how many feeds were not refreshed. A
+  failed download was only a line in the log of a successful run.
+- **The allowlist covers the domains above a name**: with
+  `||login.example.com^` in it, a `||example.com^` rule is now left out as
+  well. It stayed, and blocked the login host anyway.
+- **Sources are checked before anything is written**. A missing or empty
+  source file, or a line that is not a plain `||domain^` rule, stops the
+  build and is named in the log. Before, a missing file built an empty
+  module, a missing `aggressive.txt` left the old aggressive lists online, a
+  typo removed its rule (or its allowlist entry) without notice, and a rule
+  with options such as `$third-party` lost them in `formats/`. No published
+  list was affected.
+- **The finished lists are read back** (`scripts/check_outputs.py`): all 49
+  files must be there, each app's file must hold the domains its sources
+  say, and none may have lost 20% or more of its rules since the last commit
+  (a manual run with `allow_shrink` set to `yes` accepts that).
+- **`dist/updates.md` has every week again**: since 2.2.3 a run that left the
+  totals unchanged replaced the entry of an earlier week. The lost entries
+  are restored from the history.
+- New test: `scripts/test_check_outputs.py` (runs in CI).
+
 ## 2.2.6 (2026-12-08)
 
 - **Video playback fixed**: in some apps, video stopped after a few

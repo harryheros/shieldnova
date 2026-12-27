@@ -1,7 +1,7 @@
 ! ============================================================================
 ! ShieldNova - Allowlist / Core
-! Optional compatibility guardrail. Domains listed here are removed from all
-! generated outputs even if they appear in source modules.
+! Optional compatibility guardrail. No generated output blocks a domain listed
+! here: rules for it, and for any domain above it, are left out.
 !
 ! Leave empty by default. Add only domains you explicitly want to preserve.
 ! Syntax: ||domain.com^

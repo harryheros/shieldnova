@@ -1,10 +1,10 @@
 ! Title: ShieldNova - Full (China Mainland)
 ! Description: Complete protection with additional China mainland trackers and ad domains.
-! Version: 2026-12-21 08:24:28 UTC
+! Version: 2026-12-27 01:21:51 UTC
 ! Author: Harry (https://github.com/harryheros)
 ! Homepage: https://github.com/harryheros/shieldnova
 ! License: CC BY-NC-SA 4.0
-! Total: 1396
+! Total: 1386
 
 ||google-analytics.com^
 ||googletagmanager.com^
@@ -1187,8 +1187,6 @@
 ||aeros12.tk^
 ||analytics.blue^
 ||andlache.com^
-||api.nyda.pro^
-||aptal.pro^
 ||ashgrrwt.click^
 ||bablace.com^
 ||bafybeidravcab5p3acvthxtwosm4rfpl4yypwwm52s7sazgxaezfzn5xn4.ipfs.infura-ipfs.io^
@@ -1206,7 +1204,6 @@
 ||bmcm.pw^
 ||bmnr.pw^
 ||bmst.pw^
-||broadcastt.xyz^
 ||brominer.com^
 ||candid.zone^
 ||cashbeet.com^
@@ -1233,7 +1230,6 @@
 ||cryptonoter.com^
 ||datasecu.download^
 ||devphp.org.ua^
-||directprimal.com^
 ||dontbeevils.de^
 ||donttbeevils.de^
 ||easyhash.de^
@@ -1264,10 +1260,8 @@
 ||js.nahnoji.cz^
 ||jscdndel.com^
 ||jscoinminer.com^
-||lags.win^
 ||laserveradedomaina.com^
 ||lightminer.co^
-||live.api.stream^
 ||losital.ru^
 ||machieved.com^
 ||mail.ghmproperties.com^
@@ -1287,7 +1281,6 @@
 ||mutuza.win^
 ||my.domain^
 ||nablabee.com^
-||nahnoji.cz^
 ||nametraff.com^
 ||netflare.info^
 ||nfwebminer.com^
@@ -1303,7 +1296,6 @@
 ||pr0gram.org^
 ||premiumstats.xyz^
 ||pzoifaum.info^
-||quiknode.pro^
 ||reauthenticator.com^
 ||roastedvolt.net^
 ||rocks.io^
@@ -1311,7 +1303,6 @@
 ||serie-vostfr.com^
 ||serv1swork.com^
 ||silimbompom.com^
-||siteapi.idkfa.online^
 ||sourcecode.pro^
 ||spacepools.org^
 ||sparechange.io^
@@ -1343,7 +1334,6 @@
 ||webmining.co^
 ||webxmr.com^
 ||wordc.ga^
-||ws.webcaster.pro^
 ||wtm.monitoringservice.co^
 ||xmr.cool^
 ||zlx.com.br^

@@ -25,7 +25,8 @@ import generate_release_report as grr  # noqa: E402
 
 def report(day, new=5, retired=5, passed=True):
     return {
-        'build': {'built_at': f'{day} 02:00:00 UTC'},
+        'generated_at': f'{day} 02:00:00 UTC',
+        'build': {'built_at': '2026-03-02 02:00:00 UTC'},  # of the last change in the totals
         'rule_delta': {'delta': 0, 'total_rules_now': 1000},
         'false_positive_gate': {'passed': passed},
         'fetch': {'total_new_domains': new, 'total_retired_domains': retired, 'total_platform_skipped': 0},
@@ -57,7 +58,7 @@ class TestUpdateLog(unittest.TestCase):
 
     def test_newest_first_and_same_day_replaced(self):
         self.write(report('2026-03-02'))
-        self.write(report('2026-03-09', new=7, retired=7))
+        self.write(report('2026-03-09', new=7, retired=7))  # same totals: once replaced the entry above
         self.write(report('2026-03-09', new=8, retired=8))  # a second run that day
         text = self.log.read_text(encoding='utf-8')
         self.assertLess(text.index('## 2026-03-09'), text.index('## 2026-03-02'))

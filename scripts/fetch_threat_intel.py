@@ -39,10 +39,12 @@ Design principles:
 
 Usage:
   python3 scripts/fetch_threat_intel.py [--dry-run]
+  python3 scripts/fetch_threat_intel.py --check-feeds   (1 if a feed stays down)
 """
 
 import csv
 import hashlib
+import http.client
 import io
 import json
 import os
@@ -99,8 +101,13 @@ MIN_FEED_SIZE = {
     'urlhaus': 100,
     'threatfox': 0,
     'nocoin': 50,
-    'phishing_database': 10000,
+    'phishing_database': 100000,  # some 390,000 in Dec 2026
 }
+
+# A feed that fails this many runs in a row fails the job after the lists are
+# published, so that an issue is opened. A failure used to be a line in the
+# log of a green run.
+FEED_DOWN_RUNS = 2
 
 # v2.1 tagged auto entries with the target name ("! auto: malware") rather
 # than the source. Map those legacy tags to the feed they came from.
@@ -139,7 +146,13 @@ SOURCES = {
         'description': 'adblock-nocoin-list - actively maintained cryptojacking domain list',
     },
     'phishing_database': {
-        'url': 'https://raw.githubusercontent.com/mitchellkrogza/Phishing.Database/master/phishing-domains-ACTIVE.txt',
+        # On 2026-12-21 the single file was replaced by a folder of parts,
+        # named by a manifest. The project's own site has the whole file, but
+        # limits downloads per address, which CI runners share.
+        'url': 'https://raw.githubusercontent.com/Phishing-Database/Phishing.Database/master/'
+               'phishing-domains-ACTIVE/phishing-domains-ACTIVE.manifest.txt',
+        'manifest': True,
+        'fallback': 'https://phish.co.za/latest/phishing-domains-ACTIVE.txt',
         'target': 'phishing',
         'description': 'Phishing.Database - confirmed active phishing domains',
     },
@@ -494,9 +507,47 @@ def fetch_url(url: str, timeout: int = 30) -> str:
         req = urllib.request.Request(url, headers={'User-Agent': USER_AGENT})
         with urllib.request.urlopen(req, timeout=timeout) as resp:
             return decode_payload(resp.read())
-    except (urllib.error.URLError, OSError, TimeoutError) as e:
+    except (urllib.error.URLError, http.client.HTTPException, OSError, TimeoutError) as e:
         log(mask_secret(f'  WARN: failed to fetch {url}: {e}'))
         return ''
+
+
+def fetch_manifest(url: str) -> str:
+    """A feed split into parts, from the manifest that names them. All parts
+    or nothing: with one missing, the entries in it would look retired."""
+    names = list(dict.fromkeys(fetch_url(url).split()))
+    if not names or not all(re.fullmatch(r'[A-Za-z0-9_-]+\.txt', n) for n in names):
+        log(f'  WARN: no usable list of parts at {url}')
+        return ''
+    parts = []
+    for name in names:
+        part = fetch_url(urllib.parse.urljoin(url, name), timeout=120)
+        if not part:
+            return ''
+        parts.append(part)
+    return '\n'.join(parts)
+
+
+def fetch_feed(cfg: dict, url: str) -> str:
+    content = fetch_manifest(url) if cfg.get('manifest') else fetch_url(url)
+    if not content and cfg.get('fallback'):
+        log(f"  Trying {cfg['fallback']}")
+        content = fetch_url(cfg['fallback'], timeout=120)
+    return content
+
+
+def previous_failures() -> dict[str, int]:
+    """Runs in a row each feed had failed before this one."""
+    try:
+        sources = json.loads(STATS_FILE.read_text(encoding='utf-8'))['sources']
+        return {name: int(s.get('failed_runs', 0)) for name, s in sources.items()}
+    except (OSError, ValueError, KeyError, TypeError, AttributeError):
+        return {}
+
+
+def feeds_down(sources: dict) -> list[str]:
+    return [f"{name}: {s['status']} {s['failed_runs']} runs in a row"
+            for name, s in sources.items() if s.get('failed_runs', 0) >= FEED_DOWN_RUNS]
 
 
 def strip_rule_syntax(value: str) -> str:
@@ -512,9 +563,8 @@ def strip_rule_syntax(value: str) -> str:
     if ' ' in line or '\t' in line:
         tokens = [t for t in re.split(r'\s+', line) if t]
         line = tokens[-1] if tokens else ''
-    for prefix in ('@@||', '||'):
-        if line.startswith(prefix):
-            line = line[len(prefix):]
+    if line.startswith('||'):
+        line = line[2:]
     if line.startswith('*.'):
         line = line[2:]
     if '://' in line:
@@ -532,6 +582,8 @@ def extract_domain(url_or_line: str) -> str:
     line = url_or_line.strip()
     if not line or line.startswith(('#', '//', ';', '!')):
         return ''
+    if line.startswith('@@'):
+        return ''  # an exception: the feed allows this name
     domain = strip_rule_syntax(line)
     if is_valid_domain(domain):
         return domain
@@ -764,8 +816,8 @@ def parse_threatfox(content: str) -> tuple[set, dict]:
     return domains, skipped_by_platform
 
 
-# ||domain^ with nothing after it but options ($third-party, $websocket, ...).
-WHOLE_DOMAIN_RULE_RE = re.compile(r'^\|\|([^\^/*$|]+)\^(?:\$.*)?$')
+# ||domain^ with nothing after it but options.
+WHOLE_DOMAIN_RULE_RE = re.compile(r'^\|\|([^\^/*$|]+)\^(?:\$(.*))?$')
 
 
 def nocoin_rule_domain(line: str) -> str:
@@ -773,9 +825,26 @@ def nocoin_rule_domain(line: str) -> str:
     blocks only some addresses on it. `||ddns.net^*=ws://$third-party`
     blocks mining proxies' websocket URLs on a dynamic DNS service, not the
     service; 2.2.3 and before blocked all of ddns.net and myeffect.net
-    (every No-IP user), kinokongo.cc, wallpoper.com and dekoder.ws."""
+    (every No-IP user), kinokongo.cc, wallpoper.com and dekoder.ws.
+
+    The same goes for options that leave part of the domain alone, such as
+    $websocket (2.2.6 and before blocked nahnoji.cz and directprimal.com
+    whole). $third-party stays: most of the feed's miners carry it, a domain
+    list cannot express it, and the feed means the miner's own domain. So
+    does domain=~a.com, which only spares one site.
+
+    A line that is not ||domain^ is never a rule for a domain. Exceptions
+    (@@||) name what the feed wants to work: 2.2.6 and before read them as
+    blocks, quiknode.pro among them."""
     m = WHOLE_DOMAIN_RULE_RE.match(line.strip())
-    return m.group(1).strip('.') if m else ''
+    if not m:
+        return ''
+    for option in (m.group(2) or 'third-party').split(','):
+        spares_sites = option.startswith('domain=') and all(
+            site.startswith('~') for site in option[len('domain='):].split('|'))
+        if option != 'third-party' and not spares_sites:
+            return ''
+    return m.group(1).strip('.')
 
 
 def parse_nocoin(content: str) -> tuple[set, dict]:
@@ -784,8 +853,8 @@ def parse_nocoin(content: str) -> tuple[set, dict]:
 
     Cryptojacking domains are almost always purpose-built malicious
     infrastructure, not hosted on legitimate platforms. Platform-hosting
-    check is still applied for correctness. Rules that block only some
-    URLs on a domain (a path after the ^) are left out.
+    check is still applied for correctness. Which rules count:
+    nocoin_rule_domain().
     """
     domains: set = set()
     skipped_by_platform: dict[str, int] = {}
@@ -793,10 +862,7 @@ def parse_nocoin(content: str) -> tuple[set, dict]:
         line = line.strip()
         if not line or line.startswith('!') or line.startswith('#'):
             continue
-        if line.startswith('||'):
-            domain = nocoin_rule_domain(line)
-        else:
-            domain = extract_domain(line)
+        domain = nocoin_rule_domain(line)
         if not domain:
             continue
         if is_hosting_platform(domain):
@@ -845,7 +911,7 @@ def live_domains(content: str, source: str = '') -> set:
     out = set()
     lines = urlhaus_online_urls(content) if source == 'urlhaus' else content.splitlines()
     for line in lines:
-        if source == 'nocoin' and line.strip().startswith('||'):
+        if source == 'nocoin':
             d = nocoin_rule_domain(line)  # as parse_nocoin reads it
             d = d if is_valid_domain(d) else ''
         else:
@@ -1074,6 +1140,7 @@ def main():
         'targets': {},
     }
 
+    failed_before = previous_failures()
     fetched: dict[str, dict] = {}
     for source_name, source_config in SOURCES.items():
         url = source_config['url']
@@ -1089,10 +1156,12 @@ def main():
                 continue
             url = url.format(auth_key=urllib.parse.quote(ABUSECH_AUTH_KEY, safe=''))
         log(mask_secret(f'  URL: {url}'))
-        content = fetch_url(url)
+        content = fetch_feed(source_config, url)
         if not content:
             fetched[source_name] = {'ok': False, 'sane': False, 'eligible': set(), 'live': set()}
-            stats['sources'][source_name] = {'status': 'fetch_failed', 'new': 0}
+            stats['sources'][source_name] = {
+                'status': 'fetch_failed', 'new': 0, 'failed_runs': failed_before.get(source_name, 0) + 1}
+            print(f'::warning::{source_name} could not be downloaded; its entries stay as they are')
             continue
         eligible, platform_skipped = PARSERS[source_name](content)
         eligible, suffixes = drop_public_suffixes(eligible)
@@ -1109,8 +1178,10 @@ def main():
                 'no liveness eviction for this source this run')
         fetched[source_name] = {'ok': True, 'sane': sane, 'eligible': eligible, 'live': live}
         log(f'  Parsed: {len(eligible)} eligible domains (hosting-platform URLs already discarded)')
+        good = sane and bool(eligible)  # a feed with nothing to use has changed its format
         stats['sources'][source_name] = {
-            'status': 'ok' if sane else 'feed_incomplete',
+            'status': 'ok' if good else 'feed_incomplete',
+            'failed_runs': 0 if good else failed_before.get(source_name, 0) + 1,
             'raw': len(eligible),
             'platform_skipped': sum(platform_skipped.values()),
             'platform_skipped_by_apex': platform_skipped,
@@ -1156,5 +1227,13 @@ def main():
     return 0
 
 
+def check_feeds() -> int:
+    sources = json.loads(STATS_FILE.read_text(encoding='utf-8')).get('sources', {})
+    down = feeds_down(sources)
+    for line in down:
+        print(f'::error::threat feed {line}; the lists were published without it')
+    return 1 if down else 0
+
+
 if __name__ == '__main__':
-    sys.exit(main())
+    sys.exit(check_feeds() if '--check-feeds' in sys.argv else main())

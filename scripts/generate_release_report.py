@@ -275,6 +275,13 @@ def build_report(stats, fetch_stats, audit_report) -> dict:
 
 # ── Human-readable release notes ──────────────────────────────────────────────
 
+def run_date(report: dict) -> str:
+    """The day of this run. Not the build time in stats.json: that stays as it
+    is while the totals do (build.write_stable), so from 2.2.3 to 2.2.6 a
+    week with +200/-200 replaced the entry of an earlier one."""
+    return str(report.get('generated_at') or utc_now())[:10]
+
+
 def _change_lines(report: dict) -> list[str]:
     """Public, results-only summary of what changed in this build."""
     diff  = (report.get('rule_delta') or {}).get('delta')
@@ -287,6 +294,9 @@ def _change_lines(report: dict) -> list[str]:
     if diff:
         sign = '+' if diff > 0 else ''
         lines.append(f'- Total rules: {sign}{diff}')
+    down = fetch.get('failed_sources', 0)
+    if down:
+        lines.append(f'- Threat feeds not refreshed: {down}')
     if not lines:
         lines.append('- Rebuilt; no rule changes')
     return lines
@@ -301,7 +311,7 @@ def build_release_notes(report: dict) -> str:
     classifications, rule boundaries, or any detail that could
     serve as an attack map or competitive intelligence.
     """
-    date_str  = report['build'].get('built_at', utc_now())[:10]
+    date_str  = run_date(report)
     passed    = (report.get('false_positive_gate') or {}).get('passed', False)
 
     lines = [
@@ -331,7 +341,7 @@ def update_log(report: dict):
     Principle: results only, no internal process detail.
     """
     log_path = DIST_DIR / 'updates.md'
-    date_str = report['build'].get('built_at', utc_now())[:10]
+    date_str = run_date(report)
     passed   = (report.get('false_positive_gate') or {}).get('passed', False)
 
     lines = [f'## {date_str}', '']

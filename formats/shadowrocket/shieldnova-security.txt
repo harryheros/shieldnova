@@ -2,8 +2,8 @@
 # Author: Harry (https://github.com/harryheros)
 # Homepage: https://github.com/harryheros/shieldnova
 # License: CC BY-NC-SA 4.0
-# Built: 2026-12-21 08:24:28 UTC
-# Total: 1202
+# Built: 2026-12-27 01:21:51 UTC
+# Total: 1192
 
 DOMAIN-SUFFIX,16shop.co,REJECT
 DOMAIN-SUFFIX,logincdn.net,REJECT
@@ -1047,8 +1047,6 @@ DOMAIN-SUFFIX,aeros02.tk,REJECT
 DOMAIN-SUFFIX,aeros12.tk,REJECT
 DOMAIN-SUFFIX,analytics.blue,REJECT
 DOMAIN-SUFFIX,andlache.com,REJECT
-DOMAIN-SUFFIX,api.nyda.pro,REJECT
-DOMAIN-SUFFIX,aptal.pro,REJECT
 DOMAIN-SUFFIX,ashgrrwt.click,REJECT
 DOMAIN-SUFFIX,bablace.com,REJECT
 DOMAIN-SUFFIX,bafybeidravcab5p3acvthxtwosm4rfpl4yypwwm52s7sazgxaezfzn5xn4.ipfs.infura-ipfs.io,REJECT
@@ -1066,7 +1064,6 @@ DOMAIN-SUFFIX,bitcoin-cashcard.com,REJECT
 DOMAIN-SUFFIX,bmcm.pw,REJECT
 DOMAIN-SUFFIX,bmnr.pw,REJECT
 DOMAIN-SUFFIX,bmst.pw,REJECT
-DOMAIN-SUFFIX,broadcastt.xyz,REJECT
 DOMAIN-SUFFIX,brominer.com,REJECT
 DOMAIN-SUFFIX,candid.zone,REJECT
 DOMAIN-SUFFIX,cashbeet.com,REJECT
@@ -1093,7 +1090,6 @@ DOMAIN-SUFFIX,cryptoloot.pro,REJECT
 DOMAIN-SUFFIX,cryptonoter.com,REJECT
 DOMAIN-SUFFIX,datasecu.download,REJECT
 DOMAIN-SUFFIX,devphp.org.ua,REJECT
-DOMAIN-SUFFIX,directprimal.com,REJECT
 DOMAIN-SUFFIX,dontbeevils.de,REJECT
 DOMAIN-SUFFIX,donttbeevils.de,REJECT
 DOMAIN-SUFFIX,easyhash.de,REJECT
@@ -1124,10 +1120,8 @@ DOMAIN-SUFFIX,jqwww.download,REJECT
 DOMAIN-SUFFIX,js.nahnoji.cz,REJECT
 DOMAIN-SUFFIX,jscdndel.com,REJECT
 DOMAIN-SUFFIX,jscoinminer.com,REJECT
-DOMAIN-SUFFIX,lags.win,REJECT
 DOMAIN-SUFFIX,laserveradedomaina.com,REJECT
 DOMAIN-SUFFIX,lightminer.co,REJECT
-DOMAIN-SUFFIX,live.api.stream,REJECT
 DOMAIN-SUFFIX,losital.ru,REJECT
 DOMAIN-SUFFIX,machieved.com,REJECT
 DOMAIN-SUFFIX,mail.ghmproperties.com,REJECT
@@ -1147,7 +1141,6 @@ DOMAIN-SUFFIX,mining.best,REJECT
 DOMAIN-SUFFIX,mutuza.win,REJECT
 DOMAIN-SUFFIX,my.domain,REJECT
 DOMAIN-SUFFIX,nablabee.com,REJECT
-DOMAIN-SUFFIX,nahnoji.cz,REJECT
 DOMAIN-SUFFIX,nametraff.com,REJECT
 DOMAIN-SUFFIX,netflare.info,REJECT
 DOMAIN-SUFFIX,nfwebminer.com,REJECT
@@ -1163,7 +1156,6 @@ DOMAIN-SUFFIX,pool.supportxmr.com,REJECT
 DOMAIN-SUFFIX,pr0gram.org,REJECT
 DOMAIN-SUFFIX,premiumstats.xyz,REJECT
 DOMAIN-SUFFIX,pzoifaum.info,REJECT
-DOMAIN-SUFFIX,quiknode.pro,REJECT
 DOMAIN-SUFFIX,reauthenticator.com,REJECT
 DOMAIN-SUFFIX,roastedvolt.net,REJECT
 DOMAIN-SUFFIX,rocks.io,REJECT
@@ -1171,7 +1163,6 @@ DOMAIN-SUFFIX,scaleway.ovh,REJECT
 DOMAIN-SUFFIX,serie-vostfr.com,REJECT
 DOMAIN-SUFFIX,serv1swork.com,REJECT
 DOMAIN-SUFFIX,silimbompom.com,REJECT
-DOMAIN-SUFFIX,siteapi.idkfa.online,REJECT
 DOMAIN-SUFFIX,sourcecode.pro,REJECT
 DOMAIN-SUFFIX,spacepools.org,REJECT
 DOMAIN-SUFFIX,sparechange.io,REJECT
@@ -1203,7 +1194,6 @@ DOMAIN-SUFFIX,webminerpool.com,REJECT
 DOMAIN-SUFFIX,webmining.co,REJECT
 DOMAIN-SUFFIX,webxmr.com,REJECT
 DOMAIN-SUFFIX,wordc.ga,REJECT
-DOMAIN-SUFFIX,ws.webcaster.pro,REJECT
 DOMAIN-SUFFIX,wtm.monitoringservice.co,REJECT
 DOMAIN-SUFFIX,xmr.cool,REJECT
 DOMAIN-SUFFIX,zlx.com.br,REJECT
