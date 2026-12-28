@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-27 02:05:41 UTC",
+  "fetched_at": "2026-12-28 09:18:47 UTC",
   "dry_run": false,
   "policy": {
     "max_per_source": 250,
@@ -9,30 +9,47 @@
   },
   "sources": {
     "urlhaus": {
-      "status": "fetch_failed",
-      "new": 0,
-      "failed_runs": 1
-    },
-    "threatfox": {
       "status": "ok",
       "failed_runs": 0,
-      "raw": 1185,
-      "platform_skipped": 101,
+      "raw": 209,
+      "platform_skipped": 248984,
       "platform_skipped_by_apex": {
-        "pages.dev": 23,
-        "github.com": 4,
-        "netlify.app": 2,
-        "vercel.app": 2,
-        "workers.dev": 56,
-        "fly.dev": 7,
-        "cloudapp.azure.com": 1,
-        "gitlab.com": 2,
-        "registry.npmjs.org": 1,
-        "raw.githubusercontent.com": 3
+        "raw.githubusercontent.com": 245368,
+        "netlify.app": 3,
+        "amazonaws.com": 2,
+        "github.com": 3563,
+        "discordapp.com": 2,
+        "vercel.app": 3,
+        "pages.dev": 13,
+        "github.io": 1,
+        "gitlab.com": 25,
+        "s3.amazonaws.com": 1,
+        "firebasestorage.googleapis.com": 1,
+        "jsdelivr.net": 2
       },
       "public_suffix_skipped": [],
       "functional_host_skipped": [],
       "new": 100
+    },
+    "threatfox": {
+      "status": "ok",
+      "failed_runs": 0,
+      "raw": 1312,
+      "platform_skipped": 101,
+      "platform_skipped_by_apex": {
+        "workers.dev": 61,
+        "t.me": 1,
+        "pastebin.com": 3,
+        "pages.dev": 16,
+        "netlify.app": 8,
+        "amazonaws.com": 1,
+        "drive.google.com": 5,
+        "vercel.app": 4,
+        "github.com": 2
+      },
+      "public_suffix_skipped": [],
+      "functional_host_skipped": [],
+      "new": 0
     },
     "nocoin": {
       "status": "ok",
@@ -144,9 +161,11 @@
   "targets": {
     "malware": {
       "evicted_age": 0,
-      "evicted_not_in_feed": 0,
-      "evicted_fifo": 100,
-      "liveness_checked_sources": [],
+      "evicted_not_in_feed": 73,
+      "evicted_fifo": 27,
+      "liveness_checked_sources": [
+        "urlhaus"
+      ],
       "added": 100,
       "total_after": 500
     },
